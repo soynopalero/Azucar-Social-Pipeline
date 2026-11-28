@@ -1973,16 +1973,17 @@
       "scheduled_for_utc": "2026-11-28T19:00:00+00:00",
       "image_url": "https://soynopalero.github.io/Azucar-Social-Pipeline/media/cadence/13495491962_0.jpg",
       "caption": "Here's everything you need to know 📋 Azucar's Lounge is hosting Build Your Own Carabiner Night — beads, charms, and Christmas sparkle galore, with Jayme hosting and a cocktail definitely involved. Grab your $10 ticket, show up, and build your own carabiner or bracelet from scratch. All proceeds go toward upcoming sapphic events, so your craft project is doing double duty. Doors open at 7PM and the beading goes till 10PM — plenty of time to perfect your masterpiece and sip something good while you do it 🍸✨ Easy night, cute payoff, great cause. Don't miss it.\n\n🗓️ Sunday, December 6 • 7PM–10PM\n📍 Azucar at Out & About — 327 W Lewis St, Pasco WA\n💵 $10 Tickets\n#AzucarPasco #OutAndAbout #CarabinerNight #CraftNight #PascoWA #TriCities #HolidayVibes #SupportLocal",
-      "status": "pending",
+      "status": "posted",
       "created_at": "2026-11-07T10:00:59.075568+00:00",
-      "posted_at": null,
-      "result": null,
+      "posted_at": "2026-11-28T20:21:06.389125+00:00",
+      "result": "Instagram media id: 18123613517108778",
       "campaign": "cadence_build_your_own_carabiner_night",
       "monday_event_id": "13495491962",
       "event_date": "2026-12-06",
       "slot": "morning",
       "tier": "marquee",
-      "release_at_utc": "2026-11-28T20:16:00+00:00"
+      "release_at_utc": "2026-11-28T20:16:00+00:00",
+      "permalink": "https://www.instagram.com/p/DgTGaSUjlmN/"
     },
     {
       "id": "20261128_190000_2a9b1e",
@@ -1990,16 +1991,17 @@
       "scheduled_for_utc": "2026-11-28T19:00:00+00:00",
       "image_url": "https://soynopalero.github.io/Azucar-Social-Pipeline/media/cadence/13495491962_0.jpg",
       "caption": "Here's everything you need to know 📋 Azucar's Lounge is hosting Build Your Own Carabiner Night — beads, charms, and Christmas sparkle galore, with Jayme hosting and a cocktail definitely involved. Grab your $10 ticket, show up, and build your own carabiner or bracelet from scratch. All proceeds go toward upcoming sapphic events, so your craft project is doing double duty. Doors open at 7PM and the beading goes till 10PM — plenty of time to perfect your masterpiece and sip something good while you do it 🍸✨ Easy night, cute payoff, great cause. Don't miss it.\n\n🗓️ Sunday, December 6 • 7PM–10PM\n📍 Azucar at Out & About — 327 W Lewis St, Pasco WA\n💵 $10 Tickets\n#AzucarPasco #OutAndAbout #CarabinerNight #CraftNight #PascoWA #TriCities #HolidayVibes #SupportLocal",
-      "status": "pending",
+      "status": "posted",
       "created_at": "2026-11-07T10:00:59.075568+00:00",
-      "posted_at": null,
-      "result": null,
+      "posted_at": "2026-11-28T20:20:52.675076+00:00",
+      "result": "Facebook post id: 1777220911072699",
       "campaign": "cadence_build_your_own_carabiner_night",
       "monday_event_id": "13495491962",
       "event_date": "2026-12-06",
       "slot": "morning",
       "tier": "marquee",
-      "release_at_utc": "2026-11-28T20:16:00+00:00"
+      "release_at_utc": "2026-11-28T20:16:00+00:00",
+      "permalink": "https://www.facebook.com/201644454280/posts/1777220927739364"
     },
     {
       "id": "20261202_030000_cc5879",
