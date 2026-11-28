@@ -1,15 +1,8 @@
 # Social cadence - dry-run preview
 
-Generated 2026-11-27 15:51 PST - **nothing posted, queue untouched**
+Generated 2026-11-28 14:19 PST - **nothing posted, queue untouched**
 
-Eligible events: **10** - Skipped: **131**
-
-## Reggaeton 2000’s - 2026-11-27  (Marquee)
-1 posts x 2 platforms = **2** queue entries
-
-| When (Pacific) | Slot |
-|---|---|
-| Fri Nov 27, 7:00 PM | evening |
+Eligible events: **9** - Skipped: **132**
 
 ## My Little Drag Show - 2026-12-03  (Marquee)
 3 posts x 2 platforms = **6** queue entries
@@ -39,21 +32,19 @@ Eligible events: **10** - Skipped: **131**
 | Sat Dec 5, 7:00 PM | evening |
 
 ## Build Your Own Carabiner Night - 2026-12-06  (Marquee)
-4 posts x 2 platforms = **8** queue entries
+3 posts x 2 platforms = **6** queue entries
 
 | When (Pacific) | Slot |
 |---|---|
-| Sat Nov 28, 11:00 AM | morning |
 | Tue Dec 1, 7:00 PM | evening |
 | Thu Dec 3, 11:00 AM | morning |
 | Sun Dec 6, 7:00 PM | evening |
 
 ## Sip and Paint with ArtwithAubrey - 2026-12-06  (Marquee)
-4 posts x 2 platforms = **8** queue entries
+3 posts x 2 platforms = **6** queue entries
 
 | When (Pacific) | Slot |
 |---|---|
-| Sat Nov 28, 11:00 AM | morning |
 | Tue Dec 1, 7:00 PM | evening |
 | Thu Dec 3, 11:00 AM | morning |
 | Sun Dec 6, 7:00 PM | evening |
@@ -126,13 +117,13 @@ Eligible events: **10** - Skipped: **131**
 - **Candy Shop** - phase = Cancelled, cadence = Off
 - **Candy Shop** - phase = Cancelled, cadence = Off
 - **Candy Shop** - phase = Cancelled, cadence = Off
-- **Candy Shop** - phase = Cancelled, cadence = Off
 - **Candy Shop** - date in the past, tier 'every week' — covered by the weekly round-up
 - **Candy Shop** - date in the past
 - **Candy Shop** - date in the past
 - **Candy Shop** - date in the past
 - **Candy Shop** - date in the past
 - **Candy Shop** - date in the past
+- **Candy Shop** - date in the past, phase = Cancelled, cadence = Off
 - **Candy Shop** - date in the past, phase = Cancelled, cadence = Off
 - **Candy Shop** - date in the past, phase = Cancelled, cadence = Off
 - **Candy Shop** - date in the past, phase = Cancelled, cadence = Off
@@ -204,6 +195,7 @@ Eligible events: **10** - Skipped: **131**
 - **Pride Karaoke** - date in the past, no cadence set, no flyer, no price, no description
 - **Pumpkin Painting Night** - date in the past
 - **Queersgiving** - date in the past
+- **Reggaeton 2000’s** - date in the past
 - **Rocky horror picture drag show** - date in the past
 - **Rop Jams & Kinky Kareoke** - date in the past, no cadence set, no flyer, no price, no description
 - **Rope Jam** - date in the past
@@ -239,4 +231,4 @@ Eligible events: **10** - Skipped: **131**
 - **Y2K Drag Show** - date in the past, phase = Cancelled
 - **🌿 JOTERÍA: La Plant House Edition 🌿** - date in the past
 
-**Total queue entries that would be created: 78**
+**Total queue entries that would be created: 72**
