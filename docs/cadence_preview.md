@@ -1,15 +1,14 @@
 # Social cadence - dry-run preview
 
-Generated 2026-11-28 14:19 PST - **nothing posted, queue untouched**
+Generated 2026-11-29 14:24 PST - **nothing posted, queue untouched**
 
 Eligible events: **9** - Skipped: **132**
 
 ## My Little Drag Show - 2026-12-03  (Marquee)
-3 posts x 2 platforms = **6** queue entries
+2 posts x 2 platforms = **4** queue entries
 
 | When (Pacific) | Slot |
 |---|---|
-| Sat Nov 28, 7:00 PM | evening |
 | Mon Nov 30, 11:00 AM | morning |
 | Thu Dec 3, 7:00 PM | evening |
 
@@ -231,4 +230,4 @@ Eligible events: **9** - Skipped: **132**
 - **Y2K Drag Show** - date in the past, phase = Cancelled
 - **🌿 JOTERÍA: La Plant House Edition 🌿** - date in the past
 
-**Total queue entries that would be created: 72**
+**Total queue entries that would be created: 70**
