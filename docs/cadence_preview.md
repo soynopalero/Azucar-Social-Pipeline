@@ -1,8 +1,8 @@
 # Social cadence - dry-run preview
 
-Generated 2026-11-29 14:24 PST - **nothing posted, queue untouched**
+Generated 2026-11-29 18:15 PST - **nothing posted, queue untouched**
 
-Eligible events: **9** - Skipped: **132**
+Eligible events: **10** - Skipped: **132**
 
 ## My Little Drag Show - 2026-12-03  (Marquee)
 2 posts x 2 platforms = **4** queue entries
@@ -47,6 +47,16 @@ Eligible events: **9** - Skipped: **132**
 | Tue Dec 1, 7:00 PM | evening |
 | Thu Dec 3, 11:00 AM | morning |
 | Sun Dec 6, 7:00 PM | evening |
+
+## Christmas Plant Bingo - 2026-12-10  (Marquee)
+4 posts x 2 platforms = **8** queue entries
+
+| When (Pacific) | Slot |
+|---|---|
+| Wed Dec 2, 11:00 AM | morning |
+| Sat Dec 5, 7:00 PM | evening |
+| Mon Dec 7, 11:00 AM | morning |
+| Thu Dec 10, 7:00 PM | evening |
 
 ## The Brick Who Stole Christmas: Drag Show - 2026-12-11  (Marquee)
 5 posts x 2 platforms = **10** queue entries
@@ -230,4 +240,4 @@ Eligible events: **9** - Skipped: **132**
 - **Y2K Drag Show** - date in the past, phase = Cancelled
 - **🌿 JOTERÍA: La Plant House Edition 🌿** - date in the past
 
-**Total queue entries that would be created: 70**
+**Total queue entries that would be created: 78**
