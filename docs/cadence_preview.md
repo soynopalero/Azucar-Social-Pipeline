@@ -1,8 +1,8 @@
 # Social cadence - dry-run preview
 
-Generated 2026-11-29 18:17 PST - **nothing posted, queue untouched**
+Generated 2026-11-29 18:44 PST - **nothing posted, queue untouched**
 
-Eligible events: **10** - Skipped: **132**
+Eligible events: **11** - Skipped: **132**
 
 ## My Little Drag Show - 2026-12-03  (Marquee)
 2 posts x 2 platforms = **4** queue entries
@@ -40,6 +40,15 @@ Eligible events: **10** - Skipped: **132**
 | Sun Dec 6, 7:00 PM | evening |
 
 ## Sip and Paint with ArtwithAubrey - 2026-12-06  (Marquee)
+3 posts x 2 platforms = **6** queue entries
+
+| When (Pacific) | Slot |
+|---|---|
+| Tue Dec 1, 7:00 PM | evening |
+| Thu Dec 3, 11:00 AM | morning |
+| Sun Dec 6, 7:00 PM | evening |
+
+## Sunday Smash Down - 2026-12-06  (Marquee)
 3 posts x 2 platforms = **6** queue entries
 
 | When (Pacific) | Slot |
@@ -240,4 +249,4 @@ Eligible events: **10** - Skipped: **132**
 - **Y2K Drag Show** - date in the past, phase = Cancelled
 - **🌿 JOTERÍA: La Plant House Edition 🌿** - date in the past
 
-**Total queue entries that would be created: 78**
+**Total queue entries that would be created: 84**
