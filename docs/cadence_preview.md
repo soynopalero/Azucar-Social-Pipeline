@@ -1,8 +1,8 @@
 # Social cadence - dry-run preview
 
-Generated 2026-11-29 21:43 PST - **nothing posted, queue untouched**
+Generated 2026-11-29 21:48 PST - **nothing posted, queue untouched**
 
-Eligible events: **12** - Skipped: **132**
+Eligible events: **13** - Skipped: **132**
 
 ## Christmas Classics Karaoke - 2026-12-02  (Marquee)
 1 posts x 2 platforms = **2** queue entries
@@ -103,6 +103,18 @@ Eligible events: **12** - Skipped: **132**
 | Sat Dec 12, 7:00 PM | evening |
 | Mon Dec 14, 11:00 AM | morning |
 | Thu Dec 17, 7:00 PM | evening |
+
+## Rope Jam - 2026-12-19  (Marquee)
+6 posts x 2 platforms = **12** queue entries
+
+| When (Pacific) | Slot |
+|---|---|
+| Wed Dec 2, 11:00 AM | morning |
+| Mon Dec 7, 7:00 PM | evening |
+| Fri Dec 11, 11:00 AM | morning |
+| Mon Dec 14, 7:00 PM | evening |
+| Wed Dec 16, 11:00 AM | morning |
+| Sat Dec 19, 7:00 PM | evening |
 
 ## Magic Hunks - 2027-02-19  (Marquee)
 7 posts x 2 platforms = **14** queue entries
@@ -254,4 +266,4 @@ Eligible events: **12** - Skipped: **132**
 - **Y2K Drag Show** - date in the past, phase = Cancelled
 - **🌿 JOTERÍA: La Plant House Edition 🌿** - date in the past
 
-**Total queue entries that would be created: 82**
+**Total queue entries that would be created: 94**
