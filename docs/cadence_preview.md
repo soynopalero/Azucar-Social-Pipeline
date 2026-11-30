@@ -1,8 +1,15 @@
 # Social cadence - dry-run preview
 
-Generated 2026-11-29 19:00 PST - **nothing posted, queue untouched**
+Generated 2026-11-29 21:42 PST - **nothing posted, queue untouched**
 
-Eligible events: **11** - Skipped: **132**
+Eligible events: **12** - Skipped: **132**
+
+## Christmas Classics Karaoke - 2026-12-02  (Marquee)
+1 posts x 2 platforms = **2** queue entries
+
+| When (Pacific) | Slot |
+|---|---|
+| Wed Dec 2, 7:00 PM | evening |
 
 ## My Little Drag Show - 2026-12-03  (Marquee)
 2 posts x 2 platforms = **4** queue entries
@@ -247,4 +254,4 @@ Eligible events: **11** - Skipped: **132**
 - **Y2K Drag Show** - date in the past, phase = Cancelled
 - **🌿 JOTERÍA: La Plant House Edition 🌿** - date in the past
 
-**Total queue entries that would be created: 80**
+**Total queue entries that would be created: 82**
