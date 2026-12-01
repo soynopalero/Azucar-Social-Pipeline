@@ -1,6 +1,6 @@
 # Social cadence - dry-run preview
 
-Generated 2026-11-29 21:49 PST - **nothing posted, queue untouched**
+Generated 2026-11-30 22:21 PST - **nothing posted, queue untouched**
 
 Eligible events: **13** - Skipped: **132**
 
@@ -12,11 +12,10 @@ Eligible events: **13** - Skipped: **132**
 | Wed Dec 2, 7:00 PM | evening |
 
 ## My Little Drag Show - 2026-12-03  (Marquee)
-2 posts x 2 platforms = **4** queue entries
+1 posts x 2 platforms = **2** queue entries
 
 | When (Pacific) | Slot |
 |---|---|
-| Mon Nov 30, 11:00 AM | morning |
 | Thu Dec 3, 7:00 PM | evening |
 
 ## Speed Friending With Rosie and Michael - 2026-12-04  (Marquee)
@@ -28,11 +27,10 @@ Eligible events: **13** - Skipped: **132**
 | Fri Dec 4, 7:00 PM | evening |
 
 ## Drag Me To Christmas - 2026-12-05  (Marquee)
-3 posts x 2 platforms = **6** queue entries
+2 posts x 2 platforms = **4** queue entries
 
 | When (Pacific) | Slot |
 |---|---|
-| Mon Nov 30, 7:00 PM | evening |
 | Wed Dec 2, 11:00 AM | morning |
 | Sat Dec 5, 7:00 PM | evening |
 
@@ -93,11 +91,10 @@ Eligible events: **13** - Skipped: **132**
 | Sun Dec 13, 7:00 PM | evening |
 
 ## Sex Ed Loteria Con Las Reinas - 2026-12-17  (Marquee)
-6 posts x 2 platforms = **12** queue entries
+5 posts x 2 platforms = **10** queue entries
 
 | When (Pacific) | Slot |
 |---|---|
-| Mon Nov 30, 11:00 AM | morning |
 | Sat Dec 5, 7:00 PM | evening |
 | Wed Dec 9, 11:00 AM | morning |
 | Sat Dec 12, 7:00 PM | evening |
@@ -266,4 +263,4 @@ Eligible events: **13** - Skipped: **132**
 - **Y2K Drag Show** - date in the past, phase = Cancelled
 - **🌿 JOTERÍA: La Plant House Edition 🌿** - date in the past
 
-**Total queue entries that would be created: 94**
+**Total queue entries that would be created: 88**
