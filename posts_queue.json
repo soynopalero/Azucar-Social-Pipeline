@@ -769,16 +769,17 @@
       "scheduled_for_utc": "2026-12-02T03:00:00+00:00",
       "image_url": "https://soynopalero.github.io/Azucar-Social-Pipeline/media/cadence/13495491962_0.jpg",
       "caption": "Mark it down 🚨 Build Your Own Carabiner Night is coming to Azucar and it's giving craft-table meets cocktail hour. Beads, charms, a little Christmas sparkle, and Jayme hosting the whole glittery affair 🎄✨ Grab a drink, pick your charms, and build something that's 100% you — snowmen, little gift boxes, hearts, snowflakes, all of it fair game. This is the kind of night that sneaks up on you as a favorite, so don't sleep on it. Tickets are $10 and all proceeds go toward upcoming sapphic events, so you're crafting for a cause while you're at it 💕 Save the date, bring a friend, and let's get bedazzling.\n\n🗓️ Sunday, December 6 • 7PM–10PM\n📍 Azucar at Out & About — 327 W Lewis St, Pasco WA\n💵 $10 Tickets\n#AzucarPasco #OutAndAbout #CarabinerNight #CraftNight #PascoWA #TriCities #LatinxCommunity #HolidayVibes",
-      "status": "pending",
+      "status": "posted",
       "created_at": "2026-11-07T10:00:59.075568+00:00",
-      "posted_at": null,
-      "result": null,
+      "posted_at": "2026-12-02T03:46:20.015620+00:00",
+      "result": "Instagram media id: 18172068562470673",
       "campaign": "cadence_build_your_own_carabiner_night",
       "monday_event_id": "13495491962",
       "event_date": "2026-12-06",
       "slot": "evening",
       "tier": "marquee",
-      "release_at_utc": "2026-12-02T03:41:00+00:00"
+      "release_at_utc": "2026-12-02T03:41:00+00:00",
+      "permalink": "https://www.instagram.com/p/Dgbnvk1F50v/"
     },
     {
       "id": "20261202_030000_376665",
@@ -786,16 +787,17 @@
       "scheduled_for_utc": "2026-12-02T03:00:00+00:00",
       "image_url": "https://soynopalero.github.io/Azucar-Social-Pipeline/media/cadence/13495491962_0.jpg",
       "caption": "Mark it down 🚨 Build Your Own Carabiner Night is coming to Azucar and it's giving craft-table meets cocktail hour. Beads, charms, a little Christmas sparkle, and Jayme hosting the whole glittery affair 🎄✨ Grab a drink, pick your charms, and build something that's 100% you — snowmen, little gift boxes, hearts, snowflakes, all of it fair game. This is the kind of night that sneaks up on you as a favorite, so don't sleep on it. Tickets are $10 and all proceeds go toward upcoming sapphic events, so you're crafting for a cause while you're at it 💕 Save the date, bring a friend, and let's get bedazzling.\n\n🗓️ Sunday, December 6 • 7PM–10PM\n📍 Azucar at Out & About — 327 W Lewis St, Pasco WA\n💵 $10 Tickets\n#AzucarPasco #OutAndAbout #CarabinerNight #CraftNight #PascoWA #TriCities #LatinxCommunity #HolidayVibes",
-      "status": "pending",
+      "status": "posted",
       "created_at": "2026-11-07T10:00:59.075568+00:00",
-      "posted_at": null,
-      "result": null,
+      "posted_at": "2026-12-02T03:46:04.348342+00:00",
+      "result": "Facebook post id: 1781127187348738",
       "campaign": "cadence_build_your_own_carabiner_night",
       "monday_event_id": "13495491962",
       "event_date": "2026-12-06",
       "slot": "evening",
       "tier": "marquee",
-      "release_at_utc": "2026-12-02T03:41:00+00:00"
+      "release_at_utc": "2026-12-02T03:41:00+00:00",
+      "permalink": "https://www.facebook.com/201644454280/posts/1781127204015403"
     },
     {
       "id": "20261203_190000_e9d30b",
