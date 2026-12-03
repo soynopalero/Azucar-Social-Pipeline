@@ -1,8 +1,8 @@
 # Social cadence - dry-run preview
 
-Generated 2026-12-03 09:43 PST - **nothing posted, queue untouched**
+Generated 2026-12-03 11:26 PST - **nothing posted, queue untouched**
 
-Eligible events: **12** - Skipped: **133**
+Eligible events: **13** - Skipped: **133**
 
 ## My Little Drag Show - 2026-12-03  (Marquee)
 1 posts x 2 platforms = **2** queue entries
@@ -26,27 +26,24 @@ Eligible events: **12** - Skipped: **133**
 | Sat Dec 5, 7:00 PM | evening |
 
 ## Build Your Own Carabiner Night - 2026-12-06  (Marquee)
-2 posts x 2 platforms = **4** queue entries
+1 posts x 2 platforms = **2** queue entries
 
 | When (Pacific) | Slot |
 |---|---|
-| Thu Dec 3, 11:00 AM | morning |
 | Sun Dec 6, 7:00 PM | evening |
 
 ## Sip and Paint with ArtwithAubrey - 2026-12-06  (Marquee)
-2 posts x 2 platforms = **4** queue entries
+1 posts x 2 platforms = **2** queue entries
 
 | When (Pacific) | Slot |
 |---|---|
-| Thu Dec 3, 11:00 AM | morning |
 | Sun Dec 6, 7:00 PM | evening |
 
 ## Sunday Smash Down - 2026-12-06  (Marquee)
-2 posts x 2 platforms = **4** queue entries
+1 posts x 2 platforms = **2** queue entries
 
 | When (Pacific) | Slot |
 |---|---|
-| Thu Dec 3, 11:00 AM | morning |
 | Sun Dec 6, 7:00 PM | evening |
 
 ## Christmas Plant Bingo - 2026-12-10  (Marquee)
@@ -59,21 +56,19 @@ Eligible events: **12** - Skipped: **133**
 | Thu Dec 10, 7:00 PM | evening |
 
 ## The Brick Who Stole Christmas: Drag Show - 2026-12-11  (Marquee)
-4 posts x 2 platforms = **8** queue entries
+3 posts x 2 platforms = **6** queue entries
 
 | When (Pacific) | Slot |
 |---|---|
-| Thu Dec 3, 11:00 AM | morning |
 | Sun Dec 6, 7:00 PM | evening |
 | Tue Dec 8, 11:00 AM | morning |
 | Fri Dec 11, 7:00 PM | evening |
 
 ## Lesbians Playing Uno - 2026-12-13  (One-time)
-3 posts x 2 platforms = **6** queue entries
+2 posts x 2 platforms = **4** queue entries
 
 | When (Pacific) | Slot |
 |---|---|
-| Thu Dec 3, 11:00 AM | morning |
 | Thu Dec 10, 7:00 PM | evening |
 | Sun Dec 13, 7:00 PM | evening |
 
@@ -89,6 +84,17 @@ Eligible events: **12** - Skipped: **133**
 | Thu Dec 17, 7:00 PM | evening |
 
 ## Rope Jam - 2026-12-19  (Marquee)
+5 posts x 2 platforms = **10** queue entries
+
+| When (Pacific) | Slot |
+|---|---|
+| Mon Dec 7, 7:00 PM | evening |
+| Fri Dec 11, 11:00 AM | morning |
+| Mon Dec 14, 7:00 PM | evening |
+| Wed Dec 16, 11:00 AM | morning |
+| Sat Dec 19, 7:00 PM | evening |
+
+## Vida Amore Divas Show - Red Party - 2026-12-19  (Marquee)
 5 posts x 2 platforms = **10** queue entries
 
 | When (Pacific) | Slot |
