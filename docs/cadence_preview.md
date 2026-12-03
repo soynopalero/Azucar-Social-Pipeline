@@ -1,15 +1,8 @@
 # Social cadence - dry-run preview
 
-Generated 2026-12-02 05:27 PST - **nothing posted, queue untouched**
+Generated 2026-12-03 09:43 PST - **nothing posted, queue untouched**
 
-Eligible events: **13** - Skipped: **132**
-
-## Christmas Classics Karaoke - 2026-12-02  (Marquee)
-1 posts x 2 platforms = **2** queue entries
-
-| When (Pacific) | Slot |
-|---|---|
-| Wed Dec 2, 7:00 PM | evening |
+Eligible events: **12** - Skipped: **133**
 
 ## My Little Drag Show - 2026-12-03  (Marquee)
 1 posts x 2 platforms = **2** queue entries
@@ -26,11 +19,10 @@ Eligible events: **13** - Skipped: **132**
 | Fri Dec 4, 7:00 PM | evening |
 
 ## Drag Me To Christmas - 2026-12-05  (Marquee)
-2 posts x 2 platforms = **4** queue entries
+1 posts x 2 platforms = **2** queue entries
 
 | When (Pacific) | Slot |
 |---|---|
-| Wed Dec 2, 11:00 AM | morning |
 | Sat Dec 5, 7:00 PM | evening |
 
 ## Build Your Own Carabiner Night - 2026-12-06  (Marquee)
@@ -58,11 +50,10 @@ Eligible events: **13** - Skipped: **132**
 | Sun Dec 6, 7:00 PM | evening |
 
 ## Christmas Plant Bingo - 2026-12-10  (Marquee)
-4 posts x 2 platforms = **8** queue entries
+3 posts x 2 platforms = **6** queue entries
 
 | When (Pacific) | Slot |
 |---|---|
-| Wed Dec 2, 11:00 AM | morning |
 | Sat Dec 5, 7:00 PM | evening |
 | Mon Dec 7, 11:00 AM | morning |
 | Thu Dec 10, 7:00 PM | evening |
@@ -98,11 +89,10 @@ Eligible events: **13** - Skipped: **132**
 | Thu Dec 17, 7:00 PM | evening |
 
 ## Rope Jam - 2026-12-19  (Marquee)
-6 posts x 2 platforms = **12** queue entries
+5 posts x 2 platforms = **10** queue entries
 
 | When (Pacific) | Slot |
 |---|---|
-| Wed Dec 2, 11:00 AM | morning |
 | Mon Dec 7, 7:00 PM | evening |
 | Fri Dec 11, 11:00 AM | morning |
 | Mon Dec 14, 7:00 PM | evening |
@@ -156,6 +146,7 @@ Eligible events: **13** - Skipped: **132**
 - **Candy Shop** - date in the past, phase = Cancelled, cadence = Off
 - **Candy Shop** - date in the past, phase = Cancelled, cadence = Off
 - **Cartoon Chaos Drag Show** - date in the past
+- **Christmas Classics Karaoke** - date in the past
 - **CrossFaded** - date in the past, no cadence set, no flyer, no price, no description
 - **Dolly Parton; A drag Tribute Night** - date in the past
 - **Drag Brunch de Reinas** - date in the past, phase = Cancelled
@@ -259,4 +250,4 @@ Eligible events: **13** - Skipped: **132**
 - **Y2K Drag Show** - date in the past, phase = Cancelled
 - **🌿 JOTERÍA: La Plant House Edition 🌿** - date in the past
 
-**Total queue entries that would be created: 80**
+**Total queue entries that would be created: 72**
