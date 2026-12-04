@@ -1,15 +1,8 @@
 # Social cadence - dry-run preview
 
-Generated 2026-12-03 11:29 PST - **nothing posted, queue untouched**
+Generated 2026-12-04 14:56 PST - **nothing posted, queue untouched**
 
-Eligible events: **13** - Skipped: **133**
-
-## My Little Drag Show - 2026-12-03  (Marquee)
-1 posts x 2 platforms = **2** queue entries
-
-| When (Pacific) | Slot |
-|---|---|
-| Thu Dec 3, 7:00 PM | evening |
+Eligible events: **12** - Skipped: **134**
 
 ## Speed Friending With Rosie and Michael - 2026-12-04  (Marquee)
 1 posts x 2 platforms = **2** queue entries
@@ -202,6 +195,7 @@ Eligible events: **13** - Skipped: **133**
 - **Magic Hunks (touring)** - date in the past, no cadence set, no flyer, no price, no description
 - **Magic hunks** - date in the past
 - **Mosh Night** - date in the past
+- **My Little Drag Show** - date in the past
 - **Naughty Drag Bingo** - date in the past, phase = Cancelled
 - **Next Gen Brunch** - date in the past, phase = Completed, no cadence set, no flyer, no price, no description
 - **Night Of Kings** - date in the past
@@ -256,4 +250,4 @@ Eligible events: **13** - Skipped: **133**
 - **Y2K Drag Show** - date in the past, phase = Cancelled
 - **🌿 JOTERÍA: La Plant House Edition 🌿** - date in the past
 
-**Total queue entries that would be created: 72**
+**Total queue entries that would be created: 70**
