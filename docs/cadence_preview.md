@@ -1,14 +1,8 @@
 # Social cadence - dry-run preview
 
-Generated 2026-12-04 23:10 PST - **nothing posted, queue untouched**
+Generated 2026-12-05 14:33 PST - **nothing posted, queue untouched**
 
-Eligible events: **16** - Skipped: **134**
-
-## Speed Friending With Rosie and Michael - 2026-12-04  (Marquee)
-0 posts x 2 platforms = **0** queue entries
-
-| When (Pacific) | Slot |
-|---|---|
+Eligible events: **15** - Skipped: **135**
 
 ## Drag Me To Christmas - 2026-12-05  (Marquee)
 1 posts x 2 platforms = **2** queue entries
@@ -176,13 +170,13 @@ Eligible events: **16** - Skipped: **134**
 - **Cabana Bass - Casting Call** - date in the past
 - **Candy Shop** - phase = Cancelled, cadence = Off
 - **Candy Shop** - phase = Cancelled, cadence = Off
-- **Candy Shop** - phase = Cancelled, cadence = Off
 - **Candy Shop** - date in the past, tier 'every week' — covered by the weekly round-up
 - **Candy Shop** - date in the past
 - **Candy Shop** - date in the past
 - **Candy Shop** - date in the past
 - **Candy Shop** - date in the past
 - **Candy Shop** - date in the past
+- **Candy Shop** - date in the past, phase = Cancelled, cadence = Off
 - **Candy Shop** - date in the past, phase = Cancelled, cadence = Off
 - **Candy Shop** - date in the past, phase = Cancelled, cadence = Off
 - **Candy Shop** - date in the past, phase = Cancelled, cadence = Off
@@ -271,6 +265,7 @@ Eligible events: **16** - Skipped: **134**
 - **Sip & Strut Dance Class with Frankie** - date in the past, no cadence set, no flyer, no price, no description
 - **Sip and Paint with ArtWithAubrey** - date in the past
 - **Speed Friending** - date in the past
+- **Speed Friending With Rosie and Michael** - date in the past
 - **Speed friending** - date in the past
 - **Spring into frienship; Diamond Art night** - date in the past, phase = Completed, no cadence set, no flyer, no price, no description
 - **Stuff Your Bass** - date in the past
