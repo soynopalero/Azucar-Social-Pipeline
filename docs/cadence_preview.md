@@ -1,8 +1,8 @@
 # Social cadence - dry-run preview
 
-Generated 2026-12-04 22:51 PST - **nothing posted, queue untouched**
+Generated 2026-12-04 22:54 PST - **nothing posted, queue untouched**
 
-Eligible events: **14** - Skipped: **134**
+Eligible events: **15** - Skipped: **134**
 
 ## Speed Friending With Rosie and Michael - 2026-12-04  (Marquee)
 0 posts x 2 platforms = **0** queue entries
@@ -71,6 +71,16 @@ Eligible events: **14** - Skipped: **134**
 |---|---|
 | Thu Dec 10, 7:00 PM | evening |
 | Sun Dec 13, 7:00 PM | evening |
+
+## Ugly Sweater Kareoke - 2026-12-16  (Marquee)
+4 posts x 2 platforms = **8** queue entries
+
+| When (Pacific) | Slot |
+|---|---|
+| Tue Dec 8, 11:00 AM | morning |
+| Fri Dec 11, 7:00 PM | evening |
+| Sun Dec 13, 11:00 AM | morning |
+| Wed Dec 16, 7:00 PM | evening |
 
 ## Sex Ed Loteria Con Las Reinas - 2026-12-17  (Marquee)
 5 posts x 2 platforms = **10** queue entries
@@ -270,4 +280,4 @@ Eligible events: **14** - Skipped: **134**
 - **Y2K Drag Show** - date in the past, phase = Cancelled
 - **🌿 JOTERÍA: La Plant House Edition 🌿** - date in the past
 
-**Total queue entries that would be created: 86**
+**Total queue entries that would be created: 94**
