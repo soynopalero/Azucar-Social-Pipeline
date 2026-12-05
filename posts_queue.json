@@ -2367,16 +2367,17 @@
       "scheduled_for_utc": "2026-12-05T03:00:00+00:00",
       "image_url": "https://soynopalero.github.io/Azucar-Social-Pipeline/media/cadence/13552542261_0.jpg",
       "caption": "Picture this: string lights glowing, pajama prints everywhere you look, laughter bouncing off the Ranchero Room walls like it's a sleepover that got way out of hand 🎅✨ Rosie & Michael keep the energy warm and easy all night — mini games breaking the ice, drink specials in hand, strangers turning into story-worthy new friends one conversation at a time. It's soft holiday chaos, the kind where you walk in not knowing a soul and walk out with three new numbers in your phone. Cozy, cute, a little flirty if you let it be. This is what December in Pasco should feel like.\n\n📅 Friday, December 4, 2026 | 9PM\n📍 Azucar at Out & About — 327 W Lewis St, Pasco WA\n🎟️ Free Entry\n#AzucarPasco #OutAndAbout #HolidayVibes #SpeedFriending #PascoWA #LatinxNightlife #CozyNights",
-      "status": "pending",
+      "status": "posted",
       "created_at": "2026-11-15T05:55:14.003040+00:00",
-      "posted_at": null,
-      "result": null,
+      "posted_at": "2026-12-05T04:31:03.052272+00:00",
+      "result": "Instagram media id: 18123480931970564",
       "campaign": "cadence_speed_friending_with_rosie_and_michael",
       "monday_event_id": "13552542261",
       "event_date": "2026-12-04",
       "slot": "evening",
       "tier": "marquee",
-      "release_at_utc": "2026-12-05T04:28:00+00:00"
+      "release_at_utc": "2026-12-05T04:28:00+00:00",
+      "permalink": "https://www.instagram.com/p/DgjbPwxDg8J/"
     },
     {
       "id": "20261205_030000_a537d9",
@@ -2384,16 +2385,17 @@
       "scheduled_for_utc": "2026-12-05T03:00:00+00:00",
       "image_url": "https://soynopalero.github.io/Azucar-Social-Pipeline/media/cadence/13552542261_0.jpg",
       "caption": "Picture this: string lights glowing, pajama prints everywhere you look, laughter bouncing off the Ranchero Room walls like it's a sleepover that got way out of hand 🎅✨ Rosie & Michael keep the energy warm and easy all night — mini games breaking the ice, drink specials in hand, strangers turning into story-worthy new friends one conversation at a time. It's soft holiday chaos, the kind where you walk in not knowing a soul and walk out with three new numbers in your phone. Cozy, cute, a little flirty if you let it be. This is what December in Pasco should feel like.\n\n📅 Friday, December 4, 2026 | 9PM\n📍 Azucar at Out & About — 327 W Lewis St, Pasco WA\n🎟️ Free Entry\n#AzucarPasco #OutAndAbout #HolidayVibes #SpeedFriending #PascoWA #LatinxNightlife #CozyNights",
-      "status": "pending",
+      "status": "posted",
       "created_at": "2026-11-15T05:55:14.003040+00:00",
-      "posted_at": null,
-      "result": null,
+      "posted_at": "2026-12-05T04:31:11.108655+00:00",
+      "result": "Facebook post id: 1784781173650006",
       "campaign": "cadence_speed_friending_with_rosie_and_michael",
       "monday_event_id": "13552542261",
       "event_date": "2026-12-04",
       "slot": "evening",
       "tier": "marquee",
-      "release_at_utc": "2026-12-05T04:28:00+00:00"
+      "release_at_utc": "2026-12-05T04:28:00+00:00",
+      "permalink": "https://www.facebook.com/201644454280/posts/1784781216983335"
     },
     {
       "id": "20261115_190000_c9fdf8",
