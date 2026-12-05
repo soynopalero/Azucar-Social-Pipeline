@@ -1,15 +1,14 @@
 # Social cadence - dry-run preview
 
-Generated 2026-12-04 14:56 PST - **nothing posted, queue untouched**
+Generated 2026-12-04 22:46 PST - **nothing posted, queue untouched**
 
-Eligible events: **12** - Skipped: **134**
+Eligible events: **13** - Skipped: **134**
 
 ## Speed Friending With Rosie and Michael - 2026-12-04  (Marquee)
-1 posts x 2 platforms = **2** queue entries
+0 posts x 2 platforms = **0** queue entries
 
 | When (Pacific) | Slot |
 |---|---|
-| Fri Dec 4, 7:00 PM | evening |
 
 ## Drag Me To Christmas - 2026-12-05  (Marquee)
 1 posts x 2 platforms = **2** queue entries
@@ -97,6 +96,19 @@ Eligible events: **12** - Skipped: **134**
 | Mon Dec 14, 7:00 PM | evening |
 | Wed Dec 16, 11:00 AM | morning |
 | Sat Dec 19, 7:00 PM | evening |
+
+## The hour of Slay and Judgment drag show - 2027-01-09  (Marquee)
+7 posts x 2 platforms = **14** queue entries
+
+| When (Pacific) | Slot |
+|---|---|
+| Wed Dec 16, 7:00 PM | evening |
+| Wed Dec 23, 11:00 AM | morning |
+| Mon Dec 28, 7:00 PM | evening |
+| Fri Jan 1, 11:00 AM | morning |
+| Mon Jan 4, 7:00 PM | evening |
+| Wed Jan 6, 11:00 AM | morning |
+| Sat Jan 9, 7:00 PM | evening |
 
 ## Magic Hunks - 2027-02-19  (Marquee)
 7 posts x 2 platforms = **14** queue entries
@@ -250,4 +262,4 @@ Eligible events: **12** - Skipped: **134**
 - **Y2K Drag Show** - date in the past, phase = Cancelled
 - **🌿 JOTERÍA: La Plant House Edition 🌿** - date in the past
 
-**Total queue entries that would be created: 70**
+**Total queue entries that would be created: 82**
