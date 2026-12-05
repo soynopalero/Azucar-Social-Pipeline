@@ -1,8 +1,8 @@
 # Social cadence - dry-run preview
 
-Generated 2026-12-04 22:55 PST - **nothing posted, queue untouched**
+Generated 2026-12-04 22:57 PST - **nothing posted, queue untouched**
 
-Eligible events: **15** - Skipped: **134**
+Eligible events: **16** - Skipped: **134**
 
 ## Speed Friending With Rosie and Michael - 2026-12-04  (Marquee)
 0 posts x 2 platforms = **0** queue entries
@@ -114,6 +114,19 @@ Eligible events: **15** - Skipped: **134**
 | Mon Dec 14, 7:00 PM | evening |
 | Wed Dec 16, 11:00 AM | morning |
 | Sat Dec 19, 7:00 PM | evening |
+
+## Rupaul Season 19 Viewing Party - 2027-01-08  (Marquee)
+7 posts x 2 platforms = **14** queue entries
+
+| When (Pacific) | Slot |
+|---|---|
+| Tue Dec 15, 7:00 PM | evening |
+| Tue Dec 22, 11:00 AM | morning |
+| Sun Dec 27, 7:00 PM | evening |
+| Thu Dec 31, 11:00 AM | morning |
+| Sun Jan 3, 7:00 PM | evening |
+| Tue Jan 5, 11:00 AM | morning |
+| Fri Jan 8, 7:00 PM | evening |
 
 ## The hour of Slay and Judgment drag show - 2027-01-09  (Marquee)
 7 posts x 2 platforms = **14** queue entries
@@ -280,4 +293,4 @@ Eligible events: **15** - Skipped: **134**
 - **Y2K Drag Show** - date in the past, phase = Cancelled
 - **🌿 JOTERÍA: La Plant House Edition 🌿** - date in the past
 
-**Total queue entries that would be created: 94**
+**Total queue entries that would be created: 108**
