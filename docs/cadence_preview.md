@@ -1,8 +1,8 @@
 # Social cadence - dry-run preview
 
-Generated 2026-12-04 22:48 PST - **nothing posted, queue untouched**
+Generated 2026-12-04 22:50 PST - **nothing posted, queue untouched**
 
-Eligible events: **13** - Skipped: **134**
+Eligible events: **14** - Skipped: **134**
 
 ## Speed Friending With Rosie and Michael - 2026-12-04  (Marquee)
 0 posts x 2 platforms = **0** queue entries
@@ -37,6 +37,14 @@ Eligible events: **13** - Skipped: **134**
 | When (Pacific) | Slot |
 |---|---|
 | Sun Dec 6, 7:00 PM | evening |
+
+## Drag Queen Kareoke - 2026-12-09  (Marquee)
+2 posts x 2 platforms = **4** queue entries
+
+| When (Pacific) | Slot |
+|---|---|
+| Sun Dec 6, 11:00 AM | morning |
+| Wed Dec 9, 7:00 PM | evening |
 
 ## Christmas Plant Bingo - 2026-12-10  (Marquee)
 3 posts x 2 platforms = **6** queue entries
@@ -262,4 +270,4 @@ Eligible events: **13** - Skipped: **134**
 - **Y2K Drag Show** - date in the past, phase = Cancelled
 - **🌿 JOTERÍA: La Plant House Edition 🌿** - date in the past
 
-**Total queue entries that would be created: 82**
+**Total queue entries that would be created: 86**
