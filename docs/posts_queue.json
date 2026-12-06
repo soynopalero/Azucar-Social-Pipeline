@@ -3797,16 +3797,17 @@
       "scheduled_for_utc": "2026-12-06T03:00:00+00:00",
       "image_url": "https://soynopalero.github.io/Azucar-Social-Pipeline/media/cadence/13670098131_0.jpg",
       "caption": "Close your eyes and picture it — twinkle lights, bingo daubers clicking, somebody two squares away and sweating it 🌿✨ That's the energy at Christmas Plant Bingo. Alejandro's calling numbers, the room's buzzing between every round, and the air smells like fresh dirt and holiday cheer in the best possible way. Two rounds, two winners each, building up to a grand prize reveal that gets a full-room gasp — a Constellation Monstera nobody's ready to lose. Every ticket sends you home with greenery either way, so there's no such thing as losing tonight, only degrees of winning. Azucar glowing green and gold, la pista full of plant parents in the making — this is jueves done right 🪴🔥\n\nThursday, December 10 | 7 PM\n📍 Azucar at Out & About — 327 W Lewis St, Pasco WA\n🎟️ $30 — online & at the door\n#AzucarPasco #OutAndAbout #PlantBingo #AzucarVibes #PascoWA #TriCities #HolidayNights",
-      "status": "pending",
+      "status": "posted",
       "created_at": "2026-11-30T03:00:45.145311+00:00",
-      "posted_at": null,
-      "result": null,
+      "posted_at": "2026-12-06T03:31:06.363388+00:00",
+      "result": "Instagram media id: 18002054516865844",
       "campaign": "cadence_christmas_plant_bingo",
       "monday_event_id": "13670098131",
       "event_date": "2026-12-10",
       "slot": "evening",
       "tier": "marquee",
-      "release_at_utc": "2026-12-06T03:28:00+00:00"
+      "release_at_utc": "2026-12-06T03:28:00+00:00",
+      "permalink": "https://www.instagram.com/p/Dgl5Lu_Dkgd/"
     },
     {
       "id": "20261206_030000_4f9a3a",
@@ -3814,16 +3815,17 @@
       "scheduled_for_utc": "2026-12-06T03:00:00+00:00",
       "image_url": "https://soynopalero.github.io/Azucar-Social-Pipeline/media/cadence/13670098131_0.jpg",
       "caption": "Close your eyes and picture it — twinkle lights, bingo daubers clicking, somebody two squares away and sweating it 🌿✨ That's the energy at Christmas Plant Bingo. Alejandro's calling numbers, the room's buzzing between every round, and the air smells like fresh dirt and holiday cheer in the best possible way. Two rounds, two winners each, building up to a grand prize reveal that gets a full-room gasp — a Constellation Monstera nobody's ready to lose. Every ticket sends you home with greenery either way, so there's no such thing as losing tonight, only degrees of winning. Azucar glowing green and gold, la pista full of plant parents in the making — this is jueves done right 🪴🔥\n\nThursday, December 10 | 7 PM\n📍 Azucar at Out & About — 327 W Lewis St, Pasco WA\n🎟️ $30 — online & at the door\n#AzucarPasco #OutAndAbout #PlantBingo #AzucarVibes #PascoWA #TriCities #HolidayNights",
-      "status": "pending",
+      "status": "posted",
       "created_at": "2026-11-30T03:00:45.145311+00:00",
-      "posted_at": null,
-      "result": null,
+      "posted_at": "2026-12-06T03:30:52.353932+00:00",
+      "result": "Facebook post id: 1785982216863235",
       "campaign": "cadence_christmas_plant_bingo",
       "monday_event_id": "13670098131",
       "event_date": "2026-12-10",
       "slot": "evening",
       "tier": "marquee",
-      "release_at_utc": "2026-12-06T03:28:00+00:00"
+      "release_at_utc": "2026-12-06T03:28:00+00:00",
+      "permalink": "https://www.facebook.com/201644454280/posts/1785982250196565"
     },
     {
       "id": "20261207_190000_868f8e",
