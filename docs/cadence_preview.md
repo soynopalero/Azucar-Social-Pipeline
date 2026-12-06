@@ -1,15 +1,8 @@
 # Social cadence - dry-run preview
 
-Generated 2026-12-05 14:33 PST - **nothing posted, queue untouched**
+Generated 2026-12-06 14:34 PST - **nothing posted, queue untouched**
 
-Eligible events: **15** - Skipped: **135**
-
-## Drag Me To Christmas - 2026-12-05  (Marquee)
-1 posts x 2 platforms = **2** queue entries
-
-| When (Pacific) | Slot |
-|---|---|
-| Sat Dec 5, 7:00 PM | evening |
+Eligible events: **14** - Skipped: **136**
 
 ## Build Your Own Carabiner Night - 2026-12-06  (Marquee)
 1 posts x 2 platforms = **2** queue entries
@@ -33,19 +26,17 @@ Eligible events: **15** - Skipped: **135**
 | Sun Dec 6, 7:00 PM | evening |
 
 ## Drag Queen Kareoke - 2026-12-09  (Marquee)
+1 posts x 2 platforms = **2** queue entries
+
+| When (Pacific) | Slot |
+|---|---|
+| Wed Dec 9, 7:00 PM | evening |
+
+## Christmas Plant Bingo - 2026-12-10  (Marquee)
 2 posts x 2 platforms = **4** queue entries
 
 | When (Pacific) | Slot |
 |---|---|
-| Sun Dec 6, 11:00 AM | morning |
-| Wed Dec 9, 7:00 PM | evening |
-
-## Christmas Plant Bingo - 2026-12-10  (Marquee)
-3 posts x 2 platforms = **6** queue entries
-
-| When (Pacific) | Slot |
-|---|---|
-| Sat Dec 5, 7:00 PM | evening |
 | Mon Dec 7, 11:00 AM | morning |
 | Thu Dec 10, 7:00 PM | evening |
 
@@ -77,11 +68,10 @@ Eligible events: **15** - Skipped: **135**
 | Wed Dec 16, 7:00 PM | evening |
 
 ## Sex Ed Loteria Con Las Reinas - 2026-12-17  (Marquee)
-5 posts x 2 platforms = **10** queue entries
+4 posts x 2 platforms = **8** queue entries
 
 | When (Pacific) | Slot |
 |---|---|
-| Sat Dec 5, 7:00 PM | evening |
 | Wed Dec 9, 11:00 AM | morning |
 | Sat Dec 12, 7:00 PM | evening |
 | Mon Dec 14, 11:00 AM | morning |
@@ -187,6 +177,7 @@ Eligible events: **15** - Skipped: **135**
 - **Dolly Parton; A drag Tribute Night** - date in the past
 - **Drag Brunch de Reinas** - date in the past, phase = Cancelled
 - **Drag King Kareoke** - date in the past
+- **Drag Me To Christmas** - date in the past
 - **Drag Queen Kareoke** - date in the past
 - **Drag Wheel of Pride — Anthem Edition (All Ages)** - date in the past, phase = Completed, no cadence set, no flyer, no price, no description
 - **Drag me to brunch** - date in the past, phase = Cancelled
@@ -288,4 +279,4 @@ Eligible events: **15** - Skipped: **135**
 - **Y2K Drag Show** - date in the past, phase = Cancelled
 - **🌿 JOTERÍA: La Plant House Edition 🌿** - date in the past
 
-**Total queue entries that would be created: 108**
+**Total queue entries that would be created: 100**
