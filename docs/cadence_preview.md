@@ -1,29 +1,26 @@
 # Social cadence - dry-run preview
 
-Generated 2026-12-06 14:34 PST - **nothing posted, queue untouched**
+Generated 2026-12-06 21:29 PST - **nothing posted, queue untouched**
 
-Eligible events: **14** - Skipped: **136**
+Eligible events: **15** - Skipped: **136**
 
 ## Build Your Own Carabiner Night - 2026-12-06  (Marquee)
-1 posts x 2 platforms = **2** queue entries
+0 posts x 2 platforms = **0** queue entries
 
 | When (Pacific) | Slot |
 |---|---|
-| Sun Dec 6, 7:00 PM | evening |
 
 ## Sip and Paint with ArtwithAubrey - 2026-12-06  (Marquee)
-1 posts x 2 platforms = **2** queue entries
+0 posts x 2 platforms = **0** queue entries
 
 | When (Pacific) | Slot |
 |---|---|
-| Sun Dec 6, 7:00 PM | evening |
 
 ## Sunday Smash Down - 2026-12-06  (Marquee)
-1 posts x 2 platforms = **2** queue entries
+0 posts x 2 platforms = **0** queue entries
 
 | When (Pacific) | Slot |
 |---|---|
-| Sun Dec 6, 7:00 PM | evening |
 
 ## Drag Queen Kareoke - 2026-12-09  (Marquee)
 1 posts x 2 platforms = **2** queue entries
@@ -41,11 +38,10 @@ Eligible events: **14** - Skipped: **136**
 | Thu Dec 10, 7:00 PM | evening |
 
 ## The Brick Who Stole Christmas: Drag Show - 2026-12-11  (Marquee)
-3 posts x 2 platforms = **6** queue entries
+2 posts x 2 platforms = **4** queue entries
 
 | When (Pacific) | Slot |
 |---|---|
-| Sun Dec 6, 7:00 PM | evening |
 | Tue Dec 8, 11:00 AM | morning |
 | Fri Dec 11, 7:00 PM | evening |
 
@@ -76,6 +72,16 @@ Eligible events: **14** - Skipped: **136**
 | Sat Dec 12, 7:00 PM | evening |
 | Mon Dec 14, 11:00 AM | morning |
 | Thu Dec 17, 7:00 PM | evening |
+
+## A Very Un-merry Christmas - 2026-12-18  (Marquee)
+4 posts x 2 platforms = **8** queue entries
+
+| When (Pacific) | Slot |
+|---|---|
+| Thu Dec 10, 11:00 AM | morning |
+| Sun Dec 13, 7:00 PM | evening |
+| Tue Dec 15, 11:00 AM | morning |
+| Fri Dec 18, 7:00 PM | evening |
 
 ## Rope Jam - 2026-12-19  (Marquee)
 5 posts x 2 platforms = **10** queue entries
