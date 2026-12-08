@@ -142,6 +142,19 @@ def _is_story(p: dict) -> bool:
     return p.get("format") == "story"
 
 
+def is_pinned(p: dict) -> bool:
+    """A hand-placed entry the cap must leave alone (`"pinned": true`).
+
+    The cap is the engine arguing with itself; a human overruling it for one
+    show is a different thing. A pinned entry is neither dropped nor counted,
+    so it sits on top of the day's budget rather than inside it (first use:
+    Vida Amore Red Party, 2026-12-08, Pedro's call). Nothing sets this
+    automatically — it is for posts added by hand, and the person adding one
+    takes on the audience-fatigue trade-off the cap normally makes for them.
+    """
+    return bool(p.get("pinned"))
+
+
 def plan(posts: list[dict], cap: int, stories: bool = False) -> tuple[set, dict]:
     """Decide which slot keys survive. Returns (keep_keys, per_day_report).
 
@@ -154,7 +167,7 @@ def plan(posts: list[dict], cap: int, stories: bool = False) -> tuple[set, dict]
     """
     slots: dict[tuple, list] = defaultdict(list)
     for p in posts:
-        if p.get("status") == "pending" and _is_story(p) == stories:
+        if p.get("status") == "pending" and _is_story(p) == stories and not is_pinned(p):
             slots[slot_key(p)].append(p)
 
     by_day: dict[dt.date, list] = defaultdict(list)
@@ -215,7 +228,7 @@ def apply_cap(posts: list[dict], cap: int = DEFAULT_CAP) -> tuple[list, list]:
     keep, _ = plan(posts, cap)
     kept, dropped = [], []
     for p in posts:
-        if p.get("status") != "pending" or _is_story(p) or slot_key(p) in keep:
+        if p.get("status") != "pending" or _is_story(p) or is_pinned(p) or slot_key(p) in keep:
             kept.append(p)
         else:
             dropped.append(p)
@@ -231,7 +244,7 @@ def apply_story_cap(posts: list[dict], cap: int = STORY_CAP) -> tuple[list, list
     keep, _ = plan(posts, cap, stories=True)
     kept, dropped = [], []
     for p in posts:
-        if p.get("status") != "pending" or not _is_story(p) or slot_key(p) in keep:
+        if p.get("status") != "pending" or not _is_story(p) or is_pinned(p) or slot_key(p) in keep:
             kept.append(p)
         else:
             dropped.append(p)
@@ -386,6 +399,21 @@ def selftest() -> int:
     old = [story("z", when, "2026-10-17", status="posted")] * 1 + burst[:4]
     kept_o, dropped_o = apply_story_cap(old, cap=4)
     assert kept_o == old and dropped_o == []
+
+    # A pinned entry (added by hand, "pinned": true) is neither dropped nor
+    # counted: with cap 1 the pinned far-out post survives alongside the one
+    # the cap picks, and it does not cost the day its slot.
+    when = "2026-12-11T03:00:00+00:00"   # Dec 10, 19:00 PT
+    pin = entry("hand", when, None, "2026-12-19", tier="marquee"); pin["pinned"] = True
+    pin_fb = entry("hand", when, None, "2026-12-19", platform="facebook", tier="marquee"); pin_fb["pinned"] = True
+    crowd = [entry("near", when, "evening", "2026-12-10", tier="marquee"),
+             entry("far", when, "evening", "2026-12-18", tier="marquee"), pin, pin_fb]
+    kept_p, dropped_p = apply_cap(crowd, cap=1)
+    assert [p["campaign"] for p in dropped_p] == ["far"], dropped_p
+    assert {p["campaign"] for p in kept_p} == {"near", "hand"}, kept_p
+    spin = story("hand", when, "2026-12-19"); spin["pinned"] = True
+    kept_sp, dropped_sp = apply_story_cap(burst + [spin], cap=4)
+    assert spin in kept_sp and spin not in dropped_sp
 
     print("selftest: all checks passed")
     return 0

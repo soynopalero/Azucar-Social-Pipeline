@@ -847,8 +847,11 @@ def enqueue_event(e, captions, now):
     queue = qu.load_queue()
     # Replace any pending entries for this event (re-approval refreshes cleanly;
     # already-posted entries are never touched).
+    # Hand-pinned entries (cap_queue.is_pinned) are a person's decision, not
+    # the engine's — a re-approval keeps them.
     queue["posts"] = [p for p in queue["posts"]
-                      if not (p.get("monday_event_id") == e["id"] and p.get("status") == "pending")]
+                      if not (p.get("monday_event_id") == e["id"] and p.get("status") == "pending"
+                              and not p.get("pinned"))]
 
     days_out = [(ed - d).days for d, _ in slots]
     assigned = (launch_assign(captions, days_out) if resolve_tier(e["cadence"]) == "launch" else None) \

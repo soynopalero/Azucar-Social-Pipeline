@@ -35,6 +35,12 @@ trade-off is deliberate.
 slot per Mon-Sun week in each tray — the one nearest the night — whatever
 else was queued for it. Both rules run inside the same `cap_queue.py` pass.
 
+**Overruling the cap for one show.** A hand-added queue entry with
+`"pinned": true` is left alone by both caps: it is neither dropped nor counted
+toward the day, and a caption re-approval does not wipe it. Use it when a show
+must get more than the ladder gives it (first used for the Vida Amore Red
+Party, 2026-12-08). Nothing sets it automatically.
+
 Run it by hand any time: `python code/cap_queue.py --dry-run`
 
 ## 2. Tiers — the board's Cadence column
