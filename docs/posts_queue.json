@@ -2880,16 +2880,17 @@
       "scheduled_for_utc": "2026-12-08T19:00:00+00:00",
       "image_url": "https://soynopalero.github.io/Azucar-Social-Pipeline/media/cadence/13573631413_0.jpg",
       "caption": "A moon-blue Whoville sky, red ornaments glowing, snow falling outside while the heat builds inside 🎅✨ The lights hit, the first look drops, and the Ranchero Room becomes the warmest, wildest corner of Pasco for one night only. Feel the bass in your chest, the gasp of the crowd, the glitter in the air like fake snow — Tahboo and the Who Queens are turning Christmas carols into full-blown chaos. This is holiday sensory overload, wrapped in red velvet and served with a wink 🔥🎄\n\n📅 Friday, December 11 | Doors 8PM, Show 9PM\n📍 Azucar at Out & About — 327 W Lewis St, Pasco WA\n💵 $10 online / $15 at door\n🔞 18+\n#AzucarPasco #OutAndAbout #TheBrickStoleChristmas #DragShow #Tahboo #PascoWA #TriCities #HolidayVibes",
-      "status": "pending",
+      "status": "posted",
       "created_at": "2026-11-17T20:34:52.411073+00:00",
-      "posted_at": null,
-      "result": null,
+      "posted_at": "2026-12-08T20:01:05.245144+00:00",
+      "result": "Instagram media id: 18137148652802772",
       "campaign": "cadence_the_brick_who_stole_christmas__drag_show",
       "monday_event_id": "13573631413",
       "event_date": "2026-12-11",
       "slot": "morning",
       "tier": "marquee",
-      "release_at_utc": "2026-12-08T19:40:00+00:00"
+      "release_at_utc": "2026-12-08T19:40:00+00:00",
+      "permalink": "https://www.instagram.com/p/Dgs0EbuCfgr/"
     },
     {
       "id": "20261208_190000_84d731",
@@ -2897,16 +2898,17 @@
       "scheduled_for_utc": "2026-12-08T19:00:00+00:00",
       "image_url": "https://soynopalero.github.io/Azucar-Social-Pipeline/media/cadence/13573631413_0.jpg",
       "caption": "A moon-blue Whoville sky, red ornaments glowing, snow falling outside while the heat builds inside 🎅✨ The lights hit, the first look drops, and the Ranchero Room becomes the warmest, wildest corner of Pasco for one night only. Feel the bass in your chest, the gasp of the crowd, the glitter in the air like fake snow — Tahboo and the Who Queens are turning Christmas carols into full-blown chaos. This is holiday sensory overload, wrapped in red velvet and served with a wink 🔥🎄\n\n📅 Friday, December 11 | Doors 8PM, Show 9PM\n📍 Azucar at Out & About — 327 W Lewis St, Pasco WA\n💵 $10 online / $15 at door\n🔞 18+\n#AzucarPasco #OutAndAbout #TheBrickStoleChristmas #DragShow #Tahboo #PascoWA #TriCities #HolidayVibes",
-      "status": "pending",
+      "status": "posted",
       "created_at": "2026-11-17T20:34:52.411073+00:00",
-      "posted_at": null,
-      "result": null,
+      "posted_at": "2026-12-08T20:00:51.736898+00:00",
+      "result": "Facebook post id: 1789454159849374",
       "campaign": "cadence_the_brick_who_stole_christmas__drag_show",
       "monday_event_id": "13573631413",
       "event_date": "2026-12-11",
       "slot": "morning",
       "tier": "marquee",
-      "release_at_utc": "2026-12-08T19:40:00+00:00"
+      "release_at_utc": "2026-12-08T19:40:00+00:00",
+      "permalink": "https://www.facebook.com/201644454280/posts/1789454199849370"
     },
     {
       "id": "20261212_030000_de31cc",
