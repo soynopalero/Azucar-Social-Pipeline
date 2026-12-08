@@ -48979,32 +48979,32 @@
         "page_fan_removes"
       ],
       "page_daily_follows_unique": {
-        "2026-12-07T08:00:00+0000": 0,
-        "2026-12-08T08:00:00+0000": 1
+        "2026-12-08T08:00:00+0000": 1,
+        "2026-12-09T08:00:00+0000": 2
       },
       "page_daily_unfollows_unique": {
-        "2026-12-07T08:00:00+0000": 0,
-        "2026-12-08T08:00:00+0000": 0
+        "2026-12-08T08:00:00+0000": 0,
+        "2026-12-09T08:00:00+0000": 0
       },
       "page_follows": {
-        "2026-12-07T08:00:00+0000": 8955,
-        "2026-12-08T08:00:00+0000": 8956
+        "2026-12-08T08:00:00+0000": 8956,
+        "2026-12-09T08:00:00+0000": 8958
       },
       "page_media_view": {
-        "2026-12-07T08:00:00+0000": 1297,
-        "2026-12-08T08:00:00+0000": 818
+        "2026-12-08T08:00:00+0000": 1026,
+        "2026-12-09T08:00:00+0000": 682
       },
       "page_post_engagements": {
-        "2026-12-07T08:00:00+0000": 36,
-        "2026-12-08T08:00:00+0000": 12
+        "2026-12-08T08:00:00+0000": 20,
+        "2026-12-09T08:00:00+0000": 22
       },
       "page_total_media_view_unique": {
-        "2026-12-07T08:00:00+0000": 559,
-        "2026-12-08T08:00:00+0000": 288
+        "2026-12-08T08:00:00+0000": 355,
+        "2026-12-09T08:00:00+0000": 371
       },
       "page_views_total": {
-        "2026-12-07T08:00:00+0000": 50,
-        "2026-12-08T08:00:00+0000": 34
+        "2026-12-08T08:00:00+0000": 44,
+        "2026-12-09T08:00:00+0000": 22
       }
     },
     "facebook_fans_online": {
@@ -49017,12 +49017,12 @@
     "instagram": {
       "_unsupported": [],
       "follower_count": {
-        "2026-12-06T08:00:00+0000": 3,
-        "2026-12-07T08:00:00+0000": 0
+        "2026-12-07T08:00:00+0000": 8,
+        "2026-12-08T08:00:00+0000": 0
       },
       "reach": {
-        "2026-12-06T08:00:00+0000": 661,
-        "2026-12-07T08:00:00+0000": 264
+        "2026-12-07T08:00:00+0000": 498,
+        "2026-12-08T08:00:00+0000": 430
       }
     },
     "instagram_demographics": {
@@ -49042,25 +49042,25 @@
               "dimension_values": [
                 "18-24"
               ],
-              "value": 450
+              "value": 449
             },
             {
               "dimension_values": [
                 "25-34"
               ],
-              "value": 1311
+              "value": 1315
             },
             {
               "dimension_values": [
                 "35-44"
               ],
-              "value": 954
+              "value": 953
             },
             {
               "dimension_values": [
                 "45-54"
               ],
-              "value": 369
+              "value": 370
             },
             {
               "dimension_values": [
@@ -49087,13 +49087,7 @@
               "dimension_values": [
                 "Burbank, Washington"
               ],
-              "value": 13
-            },
-            {
-              "dimension_values": [
-                "Wapato, Washington"
-              ],
-              "value": 8
+              "value": 14
             },
             {
               "dimension_values": [
@@ -49105,7 +49099,7 @@
               "dimension_values": [
                 "Seattle, Washington"
               ],
-              "value": 85
+              "value": 86
             },
             {
               "dimension_values": [
@@ -49135,13 +49129,13 @@
               "dimension_values": [
                 "Sunnyside, Washington"
               ],
-              "value": 46
+              "value": 47
             },
             {
               "dimension_values": [
                 "Richland, Washington"
               ],
-              "value": 408
+              "value": 409
             },
             {
               "dimension_values": [
@@ -49177,13 +49171,13 @@
               "dimension_values": [
                 "Pasco, Washington"
               ],
-              "value": 508
+              "value": 506
             },
             {
               "dimension_values": [
                 "Zillah, Washington"
               ],
-              "value": 10
+              "value": 9
             },
             {
               "dimension_values": [
@@ -49201,7 +49195,7 @@
               "dimension_values": [
                 "Los Angeles, California"
               ],
-              "value": 15
+              "value": 16
             },
             {
               "dimension_values": [
@@ -49225,25 +49219,25 @@
               "dimension_values": [
                 "Spokane, Washington"
               ],
-              "value": 52
+              "value": 51
             },
             {
               "dimension_values": [
                 "Bellingham, Washington"
               ],
-              "value": 14
+              "value": 13
             },
             {
               "dimension_values": [
                 "Spokane Valley, Washington"
               ],
-              "value": 16
+              "value": 17
             },
             {
               "dimension_values": [
                 "Walla Walla, Washington"
               ],
-              "value": 61
+              "value": 63
             },
             {
               "dimension_values": [
@@ -49265,9 +49259,15 @@
             },
             {
               "dimension_values": [
+                "Coeur d'Alene, Idaho"
+              ],
+              "value": 7
+            },
+            {
+              "dimension_values": [
                 "Pendleton, Oregon"
               ],
-              "value": 10
+              "value": 9
             },
             {
               "dimension_values": [
@@ -49279,7 +49279,7 @@
               "dimension_values": [
                 "Port Of Kennewick, Washington"
               ],
-              "value": 22
+              "value": 24
             },
             {
               "dimension_values": [
@@ -49291,7 +49291,7 @@
               "dimension_values": [
                 "College Place, Washington"
               ],
-              "value": 13
+              "value": 12
             },
             {
               "dimension_values": [
@@ -49315,7 +49315,7 @@
               "dimension_values": [
                 "Portland, Oregon"
               ],
-              "value": 39
+              "value": 40
             },
             {
               "dimension_values": [
@@ -49394,6 +49394,12 @@
             },
             {
               "dimension_values": [
+                "HR"
+              ],
+              "value": 1
+            },
+            {
+              "dimension_values": [
                 "NZ"
               ],
               "value": 1
@@ -49438,7 +49444,7 @@
               "dimension_values": [
                 "US"
               ],
-              "value": 3172
+              "value": 3174
             },
             {
               "dimension_values": [
@@ -49502,13 +49508,13 @@
             },
             {
               "dimension_values": [
-                "VE"
+                "CR"
               ],
               "value": 1
             },
             {
               "dimension_values": [
-                "CR"
+                "VE"
               ],
               "value": 1
             },
@@ -49579,19 +49585,19 @@
               "dimension_values": [
                 "F"
               ],
-              "value": 1648
+              "value": 1651
             },
             {
               "dimension_values": [
                 "M"
               ],
-              "value": 1000
+              "value": 1001
             },
             {
               "dimension_values": [
                 "U"
               ],
-              "value": 595
+              "value": 594
             }
           ]
         }
@@ -49600,21 +49606,21 @@
     "instagram_online_followers": {
       "days_added": 1,
       "days_filled": 28,
-      "days_on_file": 102
+      "days_on_file": 103
     },
     "instagram_totals": {
       "_unsupported": [],
-      "accounts_engaged": 12,
-      "comments": 0,
-      "likes": 12,
-      "profile_views": 32,
-      "reach": 264,
-      "saves": 2,
-      "shares": 4,
-      "total_interactions": 22,
-      "views": 1434,
+      "accounts_engaged": 26,
+      "comments": 1,
+      "likes": 14,
+      "profile_views": 13,
+      "reach": 430,
+      "saves": 0,
+      "shares": 15,
+      "total_interactions": 48,
+      "views": 1842,
       "website_clicks": 0
     },
-    "pulled_at": "2026-12-08T02:44:20+00:00"
+    "pulled_at": "2026-12-08T23:53:08+00:00"
   }
 }
