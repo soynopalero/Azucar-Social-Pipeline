@@ -6603,6 +6603,40 @@
       "slot": "morning",
       "tier": "marquee",
       "release_at_utc": "2026-12-18T23:44:00+00:00"
+    },
+    {
+      "id": "20270106_190000_51c0fd",
+      "platform": "instagram",
+      "format": "story",
+      "scheduled_for_utc": "2027-01-06T19:00:00+00:00",
+      "image_url": "https://soynopalero.github.io/Azucar-Social-Pipeline/media/stories/13722608339.jpg",
+      "caption": "",
+      "status": "pending",
+      "created_at": "2026-12-08T04:45:08.557659+00:00",
+      "posted_at": null,
+      "result": null,
+      "campaign": "story_rupaul_season_19_viewing_party",
+      "monday_event_id": "13722608339",
+      "event_date": "2027-01-08",
+      "slot": "morning",
+      "tier": "marquee"
+    },
+    {
+      "id": "20270106_190000_326d40",
+      "platform": "facebook",
+      "format": "story",
+      "scheduled_for_utc": "2027-01-06T19:00:00+00:00",
+      "image_url": "https://soynopalero.github.io/Azucar-Social-Pipeline/media/stories/13722608339.jpg",
+      "caption": "",
+      "status": "pending",
+      "created_at": "2026-12-08T04:45:08.557659+00:00",
+      "posted_at": null,
+      "result": null,
+      "campaign": "story_rupaul_season_19_viewing_party",
+      "monday_event_id": "13722608339",
+      "event_date": "2027-01-08",
+      "slot": "morning",
+      "tier": "marquee"
     }
   ]
 }

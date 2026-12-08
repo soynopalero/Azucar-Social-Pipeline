@@ -1,26 +1,8 @@
 # Social cadence - dry-run preview
 
-Generated 2026-12-06 21:31 PST - **nothing posted, queue untouched**
+Generated 2026-12-07 20:45 PST - **nothing posted, queue untouched**
 
-Eligible events: **15** - Skipped: **136**
-
-## Build Your Own Carabiner Night - 2026-12-06  (Marquee)
-0 posts x 2 platforms = **0** queue entries
-
-| When (Pacific) | Slot |
-|---|---|
-
-## Sip and Paint with ArtwithAubrey - 2026-12-06  (Marquee)
-0 posts x 2 platforms = **0** queue entries
-
-| When (Pacific) | Slot |
-|---|---|
-
-## Sunday Smash Down - 2026-12-06  (Marquee)
-0 posts x 2 platforms = **0** queue entries
-
-| When (Pacific) | Slot |
-|---|---|
+Eligible events: **12** - Skipped: **139**
 
 ## Drag Queen Kareoke - 2026-12-09  (Marquee)
 1 posts x 2 platforms = **2** queue entries
@@ -30,11 +12,10 @@ Eligible events: **15** - Skipped: **136**
 | Wed Dec 9, 7:00 PM | evening |
 
 ## Christmas Plant Bingo - 2026-12-10  (Marquee)
-2 posts x 2 platforms = **4** queue entries
+1 posts x 2 platforms = **2** queue entries
 
 | When (Pacific) | Slot |
 |---|---|
-| Mon Dec 7, 11:00 AM | morning |
 | Thu Dec 10, 7:00 PM | evening |
 
 ## The Brick Who Stole Christmas: Drag Show - 2026-12-11  (Marquee)
@@ -84,22 +65,20 @@ Eligible events: **15** - Skipped: **136**
 | Fri Dec 18, 7:00 PM | evening |
 
 ## Rope Jam - 2026-12-19  (Marquee)
-5 posts x 2 platforms = **10** queue entries
+4 posts x 2 platforms = **8** queue entries
 
 | When (Pacific) | Slot |
 |---|---|
-| Mon Dec 7, 7:00 PM | evening |
 | Fri Dec 11, 11:00 AM | morning |
 | Mon Dec 14, 7:00 PM | evening |
 | Wed Dec 16, 11:00 AM | morning |
 | Sat Dec 19, 7:00 PM | evening |
 
 ## Vida Amore Divas Show - Red Party - 2026-12-19  (Marquee)
-5 posts x 2 platforms = **10** queue entries
+4 posts x 2 platforms = **8** queue entries
 
 | When (Pacific) | Slot |
 |---|---|
-| Mon Dec 7, 7:00 PM | evening |
 | Fri Dec 11, 11:00 AM | morning |
 | Mon Dec 14, 7:00 PM | evening |
 | Wed Dec 16, 11:00 AM | morning |
@@ -159,6 +138,7 @@ Eligible events: **15** - Skipped: **136**
 - **Azúcar House Party — DJ Lalique Debut** - date in the past, phase = Completed, no cadence set, no flyer, no price, no description
 - **Bachata class & social dance** - date in the past
 - **Beyoncés birthday party drag show** - date in the past
+- **Build Your Own Carabiner Night** - date in the past
 - **Build you own carabiner** - date in the past
 - **Build your own Carabiner** - date in the past
 - **Build your own carabiner night** - date in the past
@@ -261,11 +241,13 @@ Eligible events: **15** - Skipped: **136**
 - **Seven Deadly sins** - date in the past
 - **Sip & Strut Dance Class with Frankie** - date in the past, no cadence set, no flyer, no price, no description
 - **Sip and Paint with ArtWithAubrey** - date in the past
+- **Sip and Paint with ArtwithAubrey** - date in the past
 - **Speed Friending** - date in the past
 - **Speed Friending With Rosie and Michael** - date in the past
 - **Speed friending** - date in the past
 - **Spring into frienship; Diamond Art night** - date in the past, phase = Completed, no cadence set, no flyer, no price, no description
 - **Stuff Your Bass** - date in the past
+- **Sunday Smash Down** - date in the past
 - **Teen Heart Throb: An All Kings Drag Show** - date in the past
 - **Testing for your life** - date in the past, phase = Cancelled, tier 'every week' — covered by the weekly round-up
 - **Testing out the name** - date in the past, tier 'every week' — covered by the weekly round-up, no flyer
@@ -285,4 +267,4 @@ Eligible events: **15** - Skipped: **136**
 - **Y2K Drag Show** - date in the past, phase = Cancelled
 - **🌿 JOTERÍA: La Plant House Edition 🌿** - date in the past
 
-**Total queue entries that would be created: 100**
+**Total queue entries that would be created: 94**
