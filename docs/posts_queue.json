@@ -3243,16 +3243,17 @@
       "scheduled_for_utc": "2026-12-09T19:00:00+00:00",
       "image_url": "https://soynopalero.github.io/Azucar-Social-Pipeline/media/cadence/13574586316_0.jpg",
       "caption": "Save the date, write it on your cards ✍️ — Sex-Ed Lotería con las Reinas lands este jueves at Azucar. Hosted by Abelle Fantasy, this Planned Parenthood collab turns HIV Awareness Month into a night of drag, games, prizes, and honest conversation. Half of proceeds go straight to Planned Parenthood, so every dollar you spend does double duty — fun AND impact. Doors open, cards get called, reinas work the room. No excuses, no tickets left behind. 💜\n\nDecember 17, 2026 — 6:30 PM\n📍 Azucar at Out & About — 327 W Lewis St, Pasco WA\n🎟️ $10-$15\n🔞 18+\n#AzucarPasco #OutAndAbout #SexEdLoteria #PlannedParenthood #HIVAwarenessMonth #PascoWA #LatinxPasco #SupportTheCause",
-      "status": "pending",
+      "status": "posted",
       "created_at": "2026-11-17T20:38:48.006468+00:00",
-      "posted_at": null,
-      "result": null,
+      "posted_at": "2026-12-09T19:11:11.650601+00:00",
+      "result": "Instagram media id: 18652085923028315",
       "campaign": "cadence_sex_ed_loteria_con_las_reinas",
       "monday_event_id": "13574586316",
       "event_date": "2026-12-17",
       "slot": "morning",
       "tier": "marquee",
-      "release_at_utc": "2026-12-09T19:08:00+00:00"
+      "release_at_utc": "2026-12-09T19:08:00+00:00",
+      "permalink": "https://www.instagram.com/p/DgvTJuJD4i5/"
     },
     {
       "id": "20261209_190000_348b95",
@@ -3260,16 +3261,17 @@
       "scheduled_for_utc": "2026-12-09T19:00:00+00:00",
       "image_url": "https://soynopalero.github.io/Azucar-Social-Pipeline/media/cadence/13574586316_0.jpg",
       "caption": "Save the date, write it on your cards ✍️ — Sex-Ed Lotería con las Reinas lands este jueves at Azucar. Hosted by Abelle Fantasy, this Planned Parenthood collab turns HIV Awareness Month into a night of drag, games, prizes, and honest conversation. Half of proceeds go straight to Planned Parenthood, so every dollar you spend does double duty — fun AND impact. Doors open, cards get called, reinas work the room. No excuses, no tickets left behind. 💜\n\nDecember 17, 2026 — 6:30 PM\n📍 Azucar at Out & About — 327 W Lewis St, Pasco WA\n🎟️ $10-$15\n🔞 18+\n#AzucarPasco #OutAndAbout #SexEdLoteria #PlannedParenthood #HIVAwarenessMonth #PascoWA #LatinxPasco #SupportTheCause",
-      "status": "pending",
+      "status": "posted",
       "created_at": "2026-11-17T20:38:48.006468+00:00",
-      "posted_at": null,
-      "result": null,
+      "posted_at": "2026-12-09T19:11:16.419357+00:00",
+      "result": "Facebook post id: 1790681326393324",
       "campaign": "cadence_sex_ed_loteria_con_las_reinas",
       "monday_event_id": "13574586316",
       "event_date": "2026-12-17",
       "slot": "morning",
       "tier": "marquee",
-      "release_at_utc": "2026-12-09T19:08:00+00:00"
+      "release_at_utc": "2026-12-09T19:08:00+00:00",
+      "permalink": "https://www.facebook.com/201644454280/posts/1790681349726655"
     },
     {
       "id": "20261213_030000_278f7d",
