@@ -1,6 +1,6 @@
 # Social cadence - dry-run preview
 
-Generated 2026-12-07 20:45 PST - **nothing posted, queue untouched**
+Generated 2026-12-08 17:35 PST - **nothing posted, queue untouched**
 
 Eligible events: **12** - Skipped: **139**
 
@@ -19,11 +19,10 @@ Eligible events: **12** - Skipped: **139**
 | Thu Dec 10, 7:00 PM | evening |
 
 ## The Brick Who Stole Christmas: Drag Show - 2026-12-11  (Marquee)
-2 posts x 2 platforms = **4** queue entries
+1 posts x 2 platforms = **2** queue entries
 
 | When (Pacific) | Slot |
 |---|---|
-| Tue Dec 8, 11:00 AM | morning |
 | Fri Dec 11, 7:00 PM | evening |
 
 ## Lesbians Playing Uno - 2026-12-13  (One-time)
@@ -35,11 +34,10 @@ Eligible events: **12** - Skipped: **139**
 | Sun Dec 13, 7:00 PM | evening |
 
 ## Ugly Sweater Kareoke - 2026-12-16  (Marquee)
-4 posts x 2 platforms = **8** queue entries
+3 posts x 2 platforms = **6** queue entries
 
 | When (Pacific) | Slot |
 |---|---|
-| Tue Dec 8, 11:00 AM | morning |
 | Fri Dec 11, 7:00 PM | evening |
 | Sun Dec 13, 11:00 AM | morning |
 | Wed Dec 16, 7:00 PM | evening |
@@ -267,4 +265,4 @@ Eligible events: **12** - Skipped: **139**
 - **Y2K Drag Show** - date in the past, phase = Cancelled
 - **🌿 JOTERÍA: La Plant House Edition 🌿** - date in the past
 
-**Total queue entries that would be created: 94**
+**Total queue entries that would be created: 90**
