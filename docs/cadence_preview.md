@@ -1,15 +1,14 @@
 # Social cadence - dry-run preview
 
-Generated 2026-12-08 17:35 PST - **nothing posted, queue untouched**
+Generated 2026-12-09 22:01 PST - **nothing posted, queue untouched**
 
 Eligible events: **12** - Skipped: **139**
 
 ## Drag Queen Kareoke - 2026-12-09  (Marquee)
-1 posts x 2 platforms = **2** queue entries
+0 posts x 2 platforms = **0** queue entries
 
 | When (Pacific) | Slot |
 |---|---|
-| Wed Dec 9, 7:00 PM | evening |
 
 ## Christmas Plant Bingo - 2026-12-10  (Marquee)
 1 posts x 2 platforms = **2** queue entries
@@ -43,11 +42,10 @@ Eligible events: **12** - Skipped: **139**
 | Wed Dec 16, 7:00 PM | evening |
 
 ## Sex Ed Loteria Con Las Reinas - 2026-12-17  (Marquee)
-4 posts x 2 platforms = **8** queue entries
+3 posts x 2 platforms = **6** queue entries
 
 | When (Pacific) | Slot |
 |---|---|
-| Wed Dec 9, 11:00 AM | morning |
 | Sat Dec 12, 7:00 PM | evening |
 | Mon Dec 14, 11:00 AM | morning |
 | Thu Dec 17, 7:00 PM | evening |
@@ -265,4 +263,4 @@ Eligible events: **12** - Skipped: **139**
 - **Y2K Drag Show** - date in the past, phase = Cancelled
 - **🌿 JOTERÍA: La Plant House Edition 🌿** - date in the past
 
-**Total queue entries that would be created: 90**
+**Total queue entries that would be created: 86**
