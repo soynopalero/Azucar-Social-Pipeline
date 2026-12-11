@@ -1,21 +1,14 @@
 # Social cadence - dry-run preview
 
-Generated 2026-12-09 22:01 PST - **nothing posted, queue untouched**
+Generated 2026-12-10 23:53 PST - **nothing posted, queue untouched**
 
-Eligible events: **12** - Skipped: **139**
+Eligible events: **11** - Skipped: **140**
 
-## Drag Queen Kareoke - 2026-12-09  (Marquee)
+## Christmas Plant Bingo - 2026-12-10  (Marquee)
 0 posts x 2 platforms = **0** queue entries
 
 | When (Pacific) | Slot |
 |---|---|
-
-## Christmas Plant Bingo - 2026-12-10  (Marquee)
-1 posts x 2 platforms = **2** queue entries
-
-| When (Pacific) | Slot |
-|---|---|
-| Thu Dec 10, 7:00 PM | evening |
 
 ## The Brick Who Stole Christmas: Drag Show - 2026-12-11  (Marquee)
 1 posts x 2 platforms = **2** queue entries
@@ -25,11 +18,10 @@ Eligible events: **12** - Skipped: **139**
 | Fri Dec 11, 7:00 PM | evening |
 
 ## Lesbians Playing Uno - 2026-12-13  (One-time)
-2 posts x 2 platforms = **4** queue entries
+1 posts x 2 platforms = **2** queue entries
 
 | When (Pacific) | Slot |
 |---|---|
-| Thu Dec 10, 7:00 PM | evening |
 | Sun Dec 13, 7:00 PM | evening |
 
 ## Ugly Sweater Kareoke - 2026-12-16  (Marquee)
@@ -51,11 +43,10 @@ Eligible events: **12** - Skipped: **139**
 | Thu Dec 17, 7:00 PM | evening |
 
 ## A Very Un-merry Christmas - 2026-12-18  (Marquee)
-4 posts x 2 platforms = **8** queue entries
+3 posts x 2 platforms = **6** queue entries
 
 | When (Pacific) | Slot |
 |---|---|
-| Thu Dec 10, 11:00 AM | morning |
 | Sun Dec 13, 7:00 PM | evening |
 | Tue Dec 15, 11:00 AM | morning |
 | Fri Dec 18, 7:00 PM | evening |
@@ -161,6 +152,7 @@ Eligible events: **12** - Skipped: **139**
 - **Drag King Kareoke** - date in the past
 - **Drag Me To Christmas** - date in the past
 - **Drag Queen Kareoke** - date in the past
+- **Drag Queen Kareoke** - date in the past
 - **Drag Wheel of Pride — Anthem Edition (All Ages)** - date in the past, phase = Completed, no cadence set, no flyer, no price, no description
 - **Drag me to brunch** - date in the past, phase = Cancelled
 - **Drag me to brunch** - date in the past, phase = Cancelled
@@ -263,4 +255,4 @@ Eligible events: **12** - Skipped: **139**
 - **Y2K Drag Show** - date in the past, phase = Cancelled
 - **🌿 JOTERÍA: La Plant House Edition 🌿** - date in the past
 
-**Total queue entries that would be created: 86**
+**Total queue entries that would be created: 80**
