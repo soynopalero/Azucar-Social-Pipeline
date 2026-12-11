@@ -3435,16 +3435,17 @@
       "scheduled_for_utc": "2026-12-11T03:00:00+00:00",
       "image_url": "https://soynopalero.github.io/Azucar-Social-Pipeline/media/cadence/13670098131_0.jpg",
       "caption": "Here's the rundown so you can plan your jueves right 📋🌿 Christmas Plant Bingo hits Azucar with Alejandro hosting, and every ticket includes a plant — win or lose. Format's simple: 2 rounds, 2 winners each, then a grand prize round for a Constellation Monstera from Sun & Moon Mercantile. Tickets are $30, grab them online or at the door, and table reservations are completely free so get your group locked in early. Doors open and the first numbers drop at 7 PM sharp — don't wander in late and miss a round. Easiest holiday plant shopping you'll do all season, and the best excuse to get your friends out on a Thursday 🪴🎄\n\nThursday, December 10 | 7 PM\n📍 Azucar at Out & About — 327 W Lewis St, Pasco WA\n🎟️ $30 — online & at the door\n#AzucarPasco #OutAndAbout #PlantBingo #ChristmasBingo #SunAndMoonMercantile #PascoWA #TriCities #AzucarVibes",
-      "status": "pending",
+      "status": "posted",
       "created_at": "2026-11-30T03:00:45.145311+00:00",
-      "posted_at": null,
-      "result": null,
+      "posted_at": "2026-12-11T04:16:08.060443+00:00",
+      "result": "Instagram media id: 17919923583520817",
       "campaign": "cadence_christmas_plant_bingo",
       "monday_event_id": "13670098131",
       "event_date": "2026-12-10",
       "slot": "evening",
       "tier": "marquee",
-      "release_at_utc": "2026-12-11T04:13:00+00:00"
+      "release_at_utc": "2026-12-11T04:13:00+00:00",
+      "permalink": "https://www.instagram.com/p/Dgy2UlWD7JI/"
     },
     {
       "id": "20261211_030000_571469",
@@ -3452,16 +3453,17 @@
       "scheduled_for_utc": "2026-12-11T03:00:00+00:00",
       "image_url": "https://soynopalero.github.io/Azucar-Social-Pipeline/media/cadence/13670098131_0.jpg",
       "caption": "Here's the rundown so you can plan your jueves right 📋🌿 Christmas Plant Bingo hits Azucar with Alejandro hosting, and every ticket includes a plant — win or lose. Format's simple: 2 rounds, 2 winners each, then a grand prize round for a Constellation Monstera from Sun & Moon Mercantile. Tickets are $30, grab them online or at the door, and table reservations are completely free so get your group locked in early. Doors open and the first numbers drop at 7 PM sharp — don't wander in late and miss a round. Easiest holiday plant shopping you'll do all season, and the best excuse to get your friends out on a Thursday 🪴🎄\n\nThursday, December 10 | 7 PM\n📍 Azucar at Out & About — 327 W Lewis St, Pasco WA\n🎟️ $30 — online & at the door\n#AzucarPasco #OutAndAbout #PlantBingo #ChristmasBingo #SunAndMoonMercantile #PascoWA #TriCities #AzucarVibes",
-      "status": "pending",
+      "status": "posted",
       "created_at": "2026-11-30T03:00:45.145311+00:00",
-      "posted_at": null,
-      "result": null,
+      "posted_at": "2026-12-11T04:16:12.112338+00:00",
+      "result": "Facebook post id: 1792317456229711",
       "campaign": "cadence_christmas_plant_bingo",
       "monday_event_id": "13670098131",
       "event_date": "2026-12-10",
       "slot": "evening",
       "tier": "marquee",
-      "release_at_utc": "2026-12-11T04:13:00+00:00"
+      "release_at_utc": "2026-12-11T04:13:00+00:00",
+      "permalink": "https://www.facebook.com/201644454280/posts/1792317492896374"
     },
     {
       "id": "20261201_190000_4af19e",
