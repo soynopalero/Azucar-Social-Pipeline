@@ -4503,16 +4503,17 @@
       "scheduled_for_utc": "2026-12-12T03:00:00+00:00",
       "image_url": "https://soynopalero.github.io/Azucar-Social-Pipeline/media/cadence/13722607156_0.jpg",
       "caption": "Picture the room: string lights buzzing red and green, somebody's grandma-core sweater glowing under them, and Alejandro easing the mic into your shaky hands. 🎶 The first notes are nervous, the chorus turns into a full-room singalong, and by the second round nobody remembers they were ever shy. Drink specials are flowing, the vibe is pure holiday chaos, and when 10:30 hits the whole place erupts voting on the ugliest sweater in the building. This is what karaoke season sounds like at Azucar. 🔥🎄\n\n📅 Wednesday, December 16th — 7PM\n📍 Azucar at Out & About — 327 W Lewis St, Pasco WA\n💵 Free Entry\n#AzucarPasco #OutAndAbout #KaraokeNight #LaPista #PascoWA #LatinxVibes",
-      "status": "pending",
+      "status": "posted",
       "created_at": "2026-12-05T06:55:28.586343+00:00",
-      "posted_at": null,
-      "result": null,
+      "posted_at": "2026-12-12T04:06:01.950696+00:00",
+      "result": "Instagram media id: 17918846313489077",
       "campaign": "cadence_ugly_sweater_kareoke",
       "monday_event_id": "13722607156",
       "event_date": "2026-12-16",
       "slot": "evening",
       "tier": "marquee",
-      "release_at_utc": "2026-12-12T04:05:00+00:00"
+      "release_at_utc": "2026-12-12T04:05:00+00:00",
+      "permalink": "https://www.instagram.com/p/Dg1Z8yDllRI/"
     },
     {
       "id": "20261212_030000_e20c5c",
@@ -4520,16 +4521,17 @@
       "scheduled_for_utc": "2026-12-12T03:00:00+00:00",
       "image_url": "https://soynopalero.github.io/Azucar-Social-Pipeline/media/cadence/13722607156_0.jpg",
       "caption": "Picture the room: string lights buzzing red and green, somebody's grandma-core sweater glowing under them, and Alejandro easing the mic into your shaky hands. 🎶 The first notes are nervous, the chorus turns into a full-room singalong, and by the second round nobody remembers they were ever shy. Drink specials are flowing, the vibe is pure holiday chaos, and when 10:30 hits the whole place erupts voting on the ugliest sweater in the building. This is what karaoke season sounds like at Azucar. 🔥🎄\n\n📅 Wednesday, December 16th — 7PM\n📍 Azucar at Out & About — 327 W Lewis St, Pasco WA\n💵 Free Entry\n#AzucarPasco #OutAndAbout #KaraokeNight #LaPista #PascoWA #LatinxVibes",
-      "status": "pending",
+      "status": "posted",
       "created_at": "2026-12-05T06:55:28.586343+00:00",
-      "posted_at": null,
-      "result": null,
+      "posted_at": "2026-12-12T04:06:05.429645+00:00",
+      "result": "Facebook post id: 1793534889441301",
       "campaign": "cadence_ugly_sweater_kareoke",
       "monday_event_id": "13722607156",
       "event_date": "2026-12-16",
       "slot": "evening",
       "tier": "marquee",
-      "release_at_utc": "2026-12-12T04:05:00+00:00"
+      "release_at_utc": "2026-12-12T04:05:00+00:00",
+      "permalink": "https://www.facebook.com/201644454280/posts/1793534919441298"
     },
     {
       "id": "20261213_190000_7e09c8",
