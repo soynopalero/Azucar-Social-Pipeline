@@ -4106,16 +4106,17 @@
       "scheduled_for_utc": "2026-12-13T19:00:00+00:00",
       "image_url": "https://soynopalero.github.io/Azucar-Social-Pipeline/media/cadence/13722607156_0.jpg",
       "caption": "Doesn't matter if you can actually sing or if you're just here for the free mic and the hideous sweater contest — Azucar's got room for all of it. 🧶🎤 Alejandro's running karaoke, the Christmas classics are fair game right alongside your shower-song anthem, and the uglier your sweater the better your odds come voting time. Come as the most extra, most tacky, most unapologetic version of yourself — this is a holiday night built for every single one of us. 💚✨\n\n📅 Wednesday, December 16th — 7PM\n📍 Azucar at Out & About — 327 W Lewis St, Pasco WA\n💵 Free Entry\n#AzucarPasco #OutAndAbout #ComeAsYouAre #LatinxJoy #PascoVibes #HolidayKaraoke",
-      "status": "pending",
+      "status": "posted",
       "created_at": "2026-12-05T06:55:28.586343+00:00",
-      "posted_at": null,
-      "result": null,
+      "posted_at": "2026-12-13T20:16:06.096261+00:00",
+      "result": "Instagram media id: 17999900010100013",
       "campaign": "cadence_ugly_sweater_kareoke",
       "monday_event_id": "13722607156",
       "event_date": "2026-12-16",
       "slot": "morning",
       "tier": "marquee",
-      "release_at_utc": "2026-12-13T20:14:00+00:00"
+      "release_at_utc": "2026-12-13T20:14:00+00:00",
+      "permalink": "https://www.instagram.com/p/Dg5tww4Ghib/"
     },
     {
       "id": "20261213_190000_66dd7d",
@@ -4123,16 +4124,17 @@
       "scheduled_for_utc": "2026-12-13T19:00:00+00:00",
       "image_url": "https://soynopalero.github.io/Azucar-Social-Pipeline/media/cadence/13722607156_0.jpg",
       "caption": "Doesn't matter if you can actually sing or if you're just here for the free mic and the hideous sweater contest — Azucar's got room for all of it. 🧶🎤 Alejandro's running karaoke, the Christmas classics are fair game right alongside your shower-song anthem, and the uglier your sweater the better your odds come voting time. Come as the most extra, most tacky, most unapologetic version of yourself — this is a holiday night built for every single one of us. 💚✨\n\n📅 Wednesday, December 16th — 7PM\n📍 Azucar at Out & About — 327 W Lewis St, Pasco WA\n💵 Free Entry\n#AzucarPasco #OutAndAbout #ComeAsYouAre #LatinxJoy #PascoVibes #HolidayKaraoke",
-      "status": "pending",
+      "status": "posted",
       "created_at": "2026-12-05T06:55:28.586343+00:00",
-      "posted_at": null,
-      "result": null,
+      "posted_at": "2026-12-13T20:15:52.686540+00:00",
+      "result": "Facebook post id: 1795701502557973",
       "campaign": "cadence_ugly_sweater_kareoke",
       "monday_event_id": "13722607156",
       "event_date": "2026-12-16",
       "slot": "morning",
       "tier": "marquee",
-      "release_at_utc": "2026-12-13T20:14:00+00:00"
+      "release_at_utc": "2026-12-13T20:14:00+00:00",
+      "permalink": "https://www.facebook.com/201644454280/posts/1795701519224638"
     },
     {
       "id": "20261217_030000_ebc693",
