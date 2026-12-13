@@ -1,14 +1,8 @@
 # Social cadence - dry-run preview
 
-Generated 2026-12-11 23:58 PST - **nothing posted, queue untouched**
+Generated 2026-12-12 22:10 PST - **nothing posted, queue untouched**
 
-Eligible events: **10** - Skipped: **141**
-
-## The Brick Who Stole Christmas: Drag Show - 2026-12-11  (Marquee)
-0 posts x 2 platforms = **0** queue entries
-
-| When (Pacific) | Slot |
-|---|---|
+Eligible events: **9** - Skipped: **142**
 
 ## Lesbians Playing Uno - 2026-12-13  (One-time)
 1 posts x 2 platforms = **2** queue entries
@@ -26,11 +20,10 @@ Eligible events: **10** - Skipped: **141**
 | Wed Dec 16, 7:00 PM | evening |
 
 ## Sex Ed Loteria Con Las Reinas - 2026-12-17  (Marquee)
-3 posts x 2 platforms = **6** queue entries
+2 posts x 2 platforms = **4** queue entries
 
 | When (Pacific) | Slot |
 |---|---|
-| Sat Dec 12, 7:00 PM | evening |
 | Mon Dec 14, 11:00 AM | morning |
 | Thu Dec 17, 7:00 PM | evening |
 
@@ -122,13 +115,13 @@ Eligible events: **10** - Skipped: **141**
 - **Burlesque Dance Workshop** - date in the past
 - **Cabana Bass - Casting Call** - date in the past
 - **Candy Shop** - phase = Cancelled, cadence = Off
-- **Candy Shop** - phase = Cancelled, cadence = Off
 - **Candy Shop** - date in the past, tier 'every week' — covered by the weekly round-up
 - **Candy Shop** - date in the past
 - **Candy Shop** - date in the past
 - **Candy Shop** - date in the past
 - **Candy Shop** - date in the past
 - **Candy Shop** - date in the past
+- **Candy Shop** - date in the past, phase = Cancelled, cadence = Off
 - **Candy Shop** - date in the past, phase = Cancelled, cadence = Off
 - **Candy Shop** - date in the past, phase = Cancelled, cadence = Off
 - **Candy Shop** - date in the past, phase = Cancelled, cadence = Off
@@ -232,6 +225,7 @@ Eligible events: **10** - Skipped: **141**
 - **Testing out the name** - date in the past, tier 'every week' — covered by the weekly round-up, no flyer
 - **Tha Cookout** - date in the past, phase = Cancelled, no cadence set, no flyer, no price, no description
 - **The Bikini Bottoms** - date in the past
+- **The Brick Who Stole Christmas: Drag Show** - date in the past
 - **The Sweet Spot** - date in the past
 - **Tricities After Party — Rohla** - date in the past, phase = Completed, no cadence set, no flyer, no price, no description
 - **Tricities Pride Beer Garden (off-site)** - date in the past, phase = Completed, no cadence set, no flyer, no price, no description
@@ -246,4 +240,4 @@ Eligible events: **10** - Skipped: **141**
 - **Y2K Drag Show** - date in the past, phase = Cancelled
 - **🌿 JOTERÍA: La Plant House Edition 🌿** - date in the past
 
-**Total queue entries that would be created: 72**
+**Total queue entries that would be created: 70**
