@@ -1,22 +1,20 @@
 # Social cadence - dry-run preview
 
-Generated 2026-12-12 22:10 PST - **nothing posted, queue untouched**
+Generated 2026-12-13 22:00 PST - **nothing posted, queue untouched**
 
 Eligible events: **9** - Skipped: **142**
 
 ## Lesbians Playing Uno - 2026-12-13  (One-time)
+0 posts x 2 platforms = **0** queue entries
+
+| When (Pacific) | Slot |
+|---|---|
+
+## Ugly Sweater Kareoke - 2026-12-16  (Marquee)
 1 posts x 2 platforms = **2** queue entries
 
 | When (Pacific) | Slot |
 |---|---|
-| Sun Dec 13, 7:00 PM | evening |
-
-## Ugly Sweater Kareoke - 2026-12-16  (Marquee)
-2 posts x 2 platforms = **4** queue entries
-
-| When (Pacific) | Slot |
-|---|---|
-| Sun Dec 13, 11:00 AM | morning |
 | Wed Dec 16, 7:00 PM | evening |
 
 ## Sex Ed Loteria Con Las Reinas - 2026-12-17  (Marquee)
@@ -28,11 +26,10 @@ Eligible events: **9** - Skipped: **142**
 | Thu Dec 17, 7:00 PM | evening |
 
 ## A Very Un-merry Christmas - 2026-12-18  (Marquee)
-3 posts x 2 platforms = **6** queue entries
+2 posts x 2 platforms = **4** queue entries
 
 | When (Pacific) | Slot |
 |---|---|
-| Sun Dec 13, 7:00 PM | evening |
 | Tue Dec 15, 11:00 AM | morning |
 | Fri Dec 18, 7:00 PM | evening |
 
@@ -240,4 +237,4 @@ Eligible events: **9** - Skipped: **142**
 - **Y2K Drag Show** - date in the past, phase = Cancelled
 - **🌿 JOTERÍA: La Plant House Edition 🌿** - date in the past
 
-**Total queue entries that would be created: 70**
+**Total queue entries that would be created: 64**
