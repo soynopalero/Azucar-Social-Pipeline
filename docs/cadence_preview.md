@@ -1,14 +1,8 @@
 # Social cadence - dry-run preview
 
-Generated 2026-12-13 22:00 PST - **nothing posted, queue untouched**
+Generated 2026-12-15 04:23 PST - **nothing posted, queue untouched**
 
-Eligible events: **9** - Skipped: **142**
-
-## Lesbians Playing Uno - 2026-12-13  (One-time)
-0 posts x 2 platforms = **0** queue entries
-
-| When (Pacific) | Slot |
-|---|---|
+Eligible events: **8** - Skipped: **143**
 
 ## Ugly Sweater Kareoke - 2026-12-16  (Marquee)
 1 posts x 2 platforms = **2** queue entries
@@ -18,11 +12,10 @@ Eligible events: **9** - Skipped: **142**
 | Wed Dec 16, 7:00 PM | evening |
 
 ## Sex Ed Loteria Con Las Reinas - 2026-12-17  (Marquee)
-2 posts x 2 platforms = **4** queue entries
+1 posts x 2 platforms = **2** queue entries
 
 | When (Pacific) | Slot |
 |---|---|
-| Mon Dec 14, 11:00 AM | morning |
 | Thu Dec 17, 7:00 PM | evening |
 
 ## A Very Un-merry Christmas - 2026-12-18  (Marquee)
@@ -34,20 +27,18 @@ Eligible events: **9** - Skipped: **142**
 | Fri Dec 18, 7:00 PM | evening |
 
 ## Rope Jam - 2026-12-19  (Marquee)
-3 posts x 2 platforms = **6** queue entries
+2 posts x 2 platforms = **4** queue entries
 
 | When (Pacific) | Slot |
 |---|---|
-| Mon Dec 14, 7:00 PM | evening |
 | Wed Dec 16, 11:00 AM | morning |
 | Sat Dec 19, 7:00 PM | evening |
 
 ## Vida Amore Divas Show - Red Party - 2026-12-19  (Marquee)
-3 posts x 2 platforms = **6** queue entries
+2 posts x 2 platforms = **4** queue entries
 
 | When (Pacific) | Slot |
 |---|---|
-| Mon Dec 14, 7:00 PM | evening |
 | Wed Dec 16, 11:00 AM | morning |
 | Sat Dec 19, 7:00 PM | evening |
 
@@ -167,6 +158,7 @@ Eligible events: **9** - Skipped: **142**
 - **Les-Be-Emo Drag Show** - date in the past
 - **Lesbian Pride** - date in the past, no cadence set, no flyer, no price, no description
 - **Lesbians Playing Uno** - date in the past
+- **Lesbians Playing Uno** - date in the past
 - **Lesmeets - Wiener for Fathersday** - date in the past, no cadence set, no flyer, no price, no description
 - **Link up** - date in the past
 - **Lollipop Rave (Aug 7) — sign BoldSign amendment** - date in the past, no cadence set, no flyer, no price, no description
@@ -237,4 +229,4 @@ Eligible events: **9** - Skipped: **142**
 - **Y2K Drag Show** - date in the past, phase = Cancelled
 - **🌿 JOTERÍA: La Plant House Edition 🌿** - date in the past
 
-**Total queue entries that would be created: 64**
+**Total queue entries that would be created: 58**
