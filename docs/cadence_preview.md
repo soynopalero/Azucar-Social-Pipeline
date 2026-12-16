@@ -1,6 +1,6 @@
 # Social cadence - dry-run preview
 
-Generated 2026-12-15 23:35 PST - **nothing posted, queue untouched**
+Generated 2026-12-16 14:50 PST - **nothing posted, queue untouched**
 
 Eligible events: **8** - Skipped: **143**
 
@@ -26,19 +26,17 @@ Eligible events: **8** - Skipped: **143**
 | Fri Dec 18, 7:00 PM | evening |
 
 ## Rope Jam - 2026-12-19  (Marquee)
-2 posts x 2 platforms = **4** queue entries
+1 posts x 2 platforms = **2** queue entries
 
 | When (Pacific) | Slot |
 |---|---|
-| Wed Dec 16, 11:00 AM | morning |
 | Sat Dec 19, 7:00 PM | evening |
 
 ## Vida Amore Divas Show - Red Party - 2026-12-19  (Marquee)
-2 posts x 2 platforms = **4** queue entries
+1 posts x 2 platforms = **2** queue entries
 
 | When (Pacific) | Slot |
 |---|---|
-| Wed Dec 16, 11:00 AM | morning |
 | Sat Dec 19, 7:00 PM | evening |
 
 ## Rupaul Season 19 Viewing Party - 2027-01-08  (Marquee)
@@ -227,4 +225,4 @@ Eligible events: **8** - Skipped: **143**
 - **Y2K Drag Show** - date in the past, phase = Cancelled
 - **🌿 JOTERÍA: La Plant House Edition 🌿** - date in the past
 
-**Total queue entries that would be created: 54**
+**Total queue entries that would be created: 50**
