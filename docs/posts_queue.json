@@ -3450,16 +3450,17 @@
       "scheduled_for_utc": "2026-12-16T03:00:00+00:00",
       "image_url": "https://soynopalero.github.io/Azucar-Social-Pipeline/media/cadence/13722608339_0.jpg",
       "caption": "🚨 SHE'S BACK, HENNY 🚨 RuPaul's Drag Race Season 19 just dropped into the werk room and Azucar's Lounge is where you watch it unfold. Every Friday, every episode, host Jayme is serving commentary hotter than the runway looks — and the surprise local queens? They might just sashay through that door before the credits roll. Gags, reads, lip syncs for your life — all on the big screen with your people around you. Food & drink specials kick off at 8PM so come hungry, come thirsty, come ready to scream at the TV with a room full of strangers who feel like family by episode's end. Free entry, zero reason to miss it. 💅🔥\n\n📅 Friday, January 8, 2027 — Specials start 8PM\n📍 Azucar at Out & About — 327 W Lewis St, Pasco WA\n🎟️ Free Entry\n#AzucarPasco #OutAndAbout #DragRaceViewingParty #RuPaulsDragRace #HostJayme #PascoNightlife #LatinxCommunity #TriCitiesWA",
-      "status": "pending",
+      "status": "posted",
       "created_at": "2026-12-05T07:10:58.784361+00:00",
-      "posted_at": null,
-      "result": null,
+      "posted_at": "2026-12-16T03:46:09.622746+00:00",
+      "result": "Instagram media id: 18123800780470984",
       "campaign": "cadence_rupaul_season_19_viewing_party",
       "monday_event_id": "13722608339",
       "event_date": "2027-01-08",
       "slot": "evening",
       "tier": "marquee",
-      "release_at_utc": "2026-12-16T03:41:00+00:00"
+      "release_at_utc": "2026-12-16T03:41:00+00:00",
+      "permalink": "https://www.instagram.com/p/Dg_q2yDDRry/"
     },
     {
       "id": "20261216_030000_233548",
@@ -3467,16 +3468,17 @@
       "scheduled_for_utc": "2026-12-16T03:00:00+00:00",
       "image_url": "https://soynopalero.github.io/Azucar-Social-Pipeline/media/cadence/13722608339_0.jpg",
       "caption": "🚨 SHE'S BACK, HENNY 🚨 RuPaul's Drag Race Season 19 just dropped into the werk room and Azucar's Lounge is where you watch it unfold. Every Friday, every episode, host Jayme is serving commentary hotter than the runway looks — and the surprise local queens? They might just sashay through that door before the credits roll. Gags, reads, lip syncs for your life — all on the big screen with your people around you. Food & drink specials kick off at 8PM so come hungry, come thirsty, come ready to scream at the TV with a room full of strangers who feel like family by episode's end. Free entry, zero reason to miss it. 💅🔥\n\n📅 Friday, January 8, 2027 — Specials start 8PM\n📍 Azucar at Out & About — 327 W Lewis St, Pasco WA\n🎟️ Free Entry\n#AzucarPasco #OutAndAbout #DragRaceViewingParty #RuPaulsDragRace #HostJayme #PascoNightlife #LatinxCommunity #TriCitiesWA",
-      "status": "pending",
+      "status": "posted",
       "created_at": "2026-12-05T07:10:58.784361+00:00",
-      "posted_at": null,
-      "result": null,
+      "posted_at": "2026-12-16T03:45:55.726017+00:00",
+      "result": "Facebook post id: 1798549882273135",
       "campaign": "cadence_rupaul_season_19_viewing_party",
       "monday_event_id": "13722608339",
       "event_date": "2027-01-08",
       "slot": "evening",
       "tier": "marquee",
-      "release_at_utc": "2026-12-16T03:41:00+00:00"
+      "release_at_utc": "2026-12-16T03:41:00+00:00",
+      "permalink": "https://www.facebook.com/201644454280/posts/1798549908939799"
     },
     {
       "id": "20261222_190000_d22995",
