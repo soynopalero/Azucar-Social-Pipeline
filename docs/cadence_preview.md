@@ -1,8 +1,8 @@
 # Social cadence - dry-run preview
 
-Generated 2026-12-17 12:13 PST - **nothing posted, queue untouched**
+Generated 2026-12-17 13:47 PST - **nothing posted, queue untouched**
 
-Eligible events: **7** - Skipped: **144**
+Eligible events: **8** - Skipped: **144**
 
 ## Sex Ed Loteria Con Las Reinas - 2026-12-17  (Marquee)
 1 posts x 2 platforms = **2** queue entries
@@ -31,6 +31,17 @@ Eligible events: **7** - Skipped: **144**
 | When (Pacific) | Slot |
 |---|---|
 | Sat Dec 19, 7:00 PM | evening |
+
+## Build your own Carabiner Night - 2027-01-03  (Marquee)
+5 posts x 2 platforms = **10** queue entries
+
+| When (Pacific) | Slot |
+|---|---|
+| Tue Dec 22, 7:00 PM | evening |
+| Sat Dec 26, 11:00 AM | morning |
+| Tue Dec 29, 7:00 PM | evening |
+| Thu Dec 31, 11:00 AM | morning |
+| Sun Jan 3, 7:00 PM | evening |
 
 ## Rupaul Season 19 Viewing Party - 2027-01-08  (Marquee)
 6 posts x 2 platforms = **12** queue entries
@@ -218,4 +229,4 @@ Eligible events: **7** - Skipped: **144**
 - **Y2K Drag Show** - date in the past, phase = Cancelled
 - **🌿 JOTERÍA: La Plant House Edition 🌿** - date in the past
 
-**Total queue entries that would be created: 46**
+**Total queue entries that would be created: 56**
