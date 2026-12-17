@@ -1,15 +1,8 @@
 # Social cadence - dry-run preview
 
-Generated 2026-12-16 14:50 PST - **nothing posted, queue untouched**
+Generated 2026-12-17 12:13 PST - **nothing posted, queue untouched**
 
-Eligible events: **8** - Skipped: **143**
-
-## Ugly Sweater Kareoke - 2026-12-16  (Marquee)
-1 posts x 2 platforms = **2** queue entries
-
-| When (Pacific) | Slot |
-|---|---|
-| Wed Dec 16, 7:00 PM | evening |
+Eligible events: **7** - Skipped: **144**
 
 ## Sex Ed Loteria Con Las Reinas - 2026-12-17  (Marquee)
 1 posts x 2 platforms = **2** queue entries
@@ -52,11 +45,10 @@ Eligible events: **8** - Skipped: **143**
 | Fri Jan 8, 7:00 PM | evening |
 
 ## The hour of Slay and Judgment drag show - 2027-01-09  (Marquee)
-7 posts x 2 platforms = **14** queue entries
+6 posts x 2 platforms = **12** queue entries
 
 | When (Pacific) | Slot |
 |---|---|
-| Wed Dec 16, 7:00 PM | evening |
 | Wed Dec 23, 11:00 AM | morning |
 | Mon Dec 28, 7:00 PM | evening |
 | Fri Jan 1, 11:00 AM | morning |
@@ -214,6 +206,7 @@ Eligible events: **8** - Skipped: **143**
 - **The Sweet Spot** - date in the past
 - **Tricities After Party — Rohla** - date in the past, phase = Completed, no cadence set, no flyer, no price, no description
 - **Tricities Pride Beer Garden (off-site)** - date in the past, phase = Completed, no cadence set, no flyer, no price, no description
+- **Ugly Sweater Kareoke** - date in the past
 - **VIDA AMORE DIVAS SHOW: LA MAS DRAGA** - date in the past
 - **Vida Amore Divas Show Fiesta Patrias** - date in the past
 - **Vida Amore Divas Show: Fiesta Semaforo** - date in the past
@@ -225,4 +218,4 @@ Eligible events: **8** - Skipped: **143**
 - **Y2K Drag Show** - date in the past, phase = Cancelled
 - **🌿 JOTERÍA: La Plant House Edition 🌿** - date in the past
 
-**Total queue entries that would be created: 50**
+**Total queue entries that would be created: 46**
