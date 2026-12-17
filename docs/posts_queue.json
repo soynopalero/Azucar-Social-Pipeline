@@ -3051,16 +3051,17 @@
       "scheduled_for_utc": "2026-12-17T03:00:00+00:00",
       "image_url": "https://soynopalero.github.io/Azucar-Social-Pipeline/media/cadence/13722607156_0.jpg",
       "caption": "Here's the lineup for your Wednesday: ugly sweaters, Alejandro on the mic, and food & drink specials to keep you fueled all night. 🎄🍹 Queue your song, sing it loud, and stick around till 10:30 when the room votes on the top 3 ugliest sweaters for prizes. Free entry, zero reasons to skip it, every reason to show up in your worst holiday fit. Bring your people — Azucar's hosting the whole thing.\n\n📅 Wednesday, December 16th — 7PM\n📍 Azucar at Out & About — 327 W Lewis St, Pasco WA\n💵 Free Entry\n#AzucarPasco #OutAndAbout #UglySweaterKaraoke #Alejandro #PascoWA #TriCities #LatinxNightlife",
-      "status": "pending",
+      "status": "posted",
       "created_at": "2026-12-05T06:55:28.586343+00:00",
-      "posted_at": null,
-      "result": null,
+      "posted_at": "2026-12-17T04:56:13.761031+00:00",
+      "result": "Instagram media id: 17979746570944653",
       "campaign": "cadence_ugly_sweater_kareoke",
       "monday_event_id": "13722607156",
       "event_date": "2026-12-16",
       "slot": "evening",
       "tier": "marquee",
-      "release_at_utc": "2026-12-17T04:53:00+00:00"
+      "release_at_utc": "2026-12-17T04:53:00+00:00",
+      "permalink": "https://www.instagram.com/p/DhCXrLtjj9x/"
     },
     {
       "id": "20261217_030000_7c3754",
@@ -3068,16 +3069,17 @@
       "scheduled_for_utc": "2026-12-17T03:00:00+00:00",
       "image_url": "https://soynopalero.github.io/Azucar-Social-Pipeline/media/cadence/13722607156_0.jpg",
       "caption": "Here's the lineup for your Wednesday: ugly sweaters, Alejandro on the mic, and food & drink specials to keep you fueled all night. 🎄🍹 Queue your song, sing it loud, and stick around till 10:30 when the room votes on the top 3 ugliest sweaters for prizes. Free entry, zero reasons to skip it, every reason to show up in your worst holiday fit. Bring your people — Azucar's hosting the whole thing.\n\n📅 Wednesday, December 16th — 7PM\n📍 Azucar at Out & About — 327 W Lewis St, Pasco WA\n💵 Free Entry\n#AzucarPasco #OutAndAbout #UglySweaterKaraoke #Alejandro #PascoWA #TriCities #LatinxNightlife",
-      "status": "pending",
+      "status": "posted",
       "created_at": "2026-12-05T06:55:28.586343+00:00",
-      "posted_at": null,
-      "result": null,
+      "posted_at": "2026-12-17T04:56:01.845912+00:00",
+      "result": "Facebook post id: 1799780892150034",
       "campaign": "cadence_ugly_sweater_kareoke",
       "monday_event_id": "13722607156",
       "event_date": "2026-12-16",
       "slot": "evening",
       "tier": "marquee",
-      "release_at_utc": "2026-12-17T04:53:00+00:00"
+      "release_at_utc": "2026-12-17T04:53:00+00:00",
+      "permalink": "https://www.facebook.com/201644454280/posts/1799780912150032"
     },
     {
       "id": "20261207_190000_130aee",
