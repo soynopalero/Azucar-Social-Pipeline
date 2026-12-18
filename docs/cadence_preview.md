@@ -1,15 +1,8 @@
 # Social cadence - dry-run preview
 
-Generated 2026-12-17 13:47 PST - **nothing posted, queue untouched**
+Generated 2026-12-18 12:16 PST - **nothing posted, queue untouched**
 
-Eligible events: **8** - Skipped: **144**
-
-## Sex Ed Loteria Con Las Reinas - 2026-12-17  (Marquee)
-1 posts x 2 platforms = **2** queue entries
-
-| When (Pacific) | Slot |
-|---|---|
-| Thu Dec 17, 7:00 PM | evening |
+Eligible events: **7** - Skipped: **145**
 
 ## A Very Un-merry Christmas - 2026-12-18  (Marquee)
 1 posts x 2 platforms = **2** queue entries
@@ -199,6 +192,7 @@ Eligible events: **8** - Skipped: **144**
 - **Scream Queens Drag Show** - date in the past, phase = Cancelled, cadence = Off
 - **Scream Queens Drag Show** - date in the past
 - **Seven Deadly sins** - date in the past
+- **Sex Ed Loteria Con Las Reinas** - date in the past
 - **Sip & Strut Dance Class with Frankie** - date in the past, no cadence set, no flyer, no price, no description
 - **Sip and Paint with ArtWithAubrey** - date in the past
 - **Sip and Paint with ArtwithAubrey** - date in the past
@@ -229,4 +223,4 @@ Eligible events: **8** - Skipped: **144**
 - **Y2K Drag Show** - date in the past, phase = Cancelled
 - **🌿 JOTERÍA: La Plant House Edition 🌿** - date in the past
 
-**Total queue entries that would be created: 56**
+**Total queue entries that would be created: 54**
