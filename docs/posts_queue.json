@@ -1287,16 +1287,17 @@
       "scheduled_for_utc": "2026-12-18T03:00:00+00:00",
       "image_url": "https://soynopalero.github.io/Azucar-Social-Pipeline/media/cadence/13574586316_0.jpg",
       "caption": "Come as you are, mijo — esta noche es para everybody. 💜 Sex-Ed Lotería con las Reinas is more than a show, es un espacio donde cabemos todos: familia, amigos, curiosos, y los que solo quieren aprender algo nuevo mientras se ríen hasta llorar. Abelle Fantasy hosts a night built on real talk, teaming with Planned Parenthood for HIV Awareness Month — porque el cuidado también es cultura. No judgment, puro apoyo y buena vibra en la pista. Trae a tu gente, trae tu curiosidad, deja el estigma en la puerta. 🙌\n\nDecember 17, 2026 — 6:30 PM\n📍 Azucar at Out & About — 327 W Lewis St, Pasco WA\n🎟️ $10-$15\n🔞 18+\n#AzucarPasco #OutAndAbout #SexEdLoteria #ComoEres #LatinxPasco #PlannedParenthood #HIVAwareness #ComeAsYouAre",
-      "status": "pending",
+      "status": "posted",
       "created_at": "2026-11-17T20:38:48.006468+00:00",
-      "posted_at": null,
-      "result": null,
+      "posted_at": "2026-12-18T04:26:31.374924+00:00",
+      "result": "Instagram media id: 17925272436243900",
       "campaign": "cadence_sex_ed_loteria_con_las_reinas",
       "monday_event_id": "13574586316",
       "event_date": "2026-12-17",
       "slot": "evening",
       "tier": "marquee",
-      "release_at_utc": "2026-12-18T04:22:00+00:00"
+      "release_at_utc": "2026-12-18T04:22:00+00:00",
+      "permalink": "https://www.instagram.com/p/DhE5ERbDZai/"
     },
     {
       "id": "20261218_030000_16daa6",
@@ -1304,16 +1305,17 @@
       "scheduled_for_utc": "2026-12-18T03:00:00+00:00",
       "image_url": "https://soynopalero.github.io/Azucar-Social-Pipeline/media/cadence/13574586316_0.jpg",
       "caption": "Come as you are, mijo — esta noche es para everybody. 💜 Sex-Ed Lotería con las Reinas is more than a show, es un espacio donde cabemos todos: familia, amigos, curiosos, y los que solo quieren aprender algo nuevo mientras se ríen hasta llorar. Abelle Fantasy hosts a night built on real talk, teaming with Planned Parenthood for HIV Awareness Month — porque el cuidado también es cultura. No judgment, puro apoyo y buena vibra en la pista. Trae a tu gente, trae tu curiosidad, deja el estigma en la puerta. 🙌\n\nDecember 17, 2026 — 6:30 PM\n📍 Azucar at Out & About — 327 W Lewis St, Pasco WA\n🎟️ $10-$15\n🔞 18+\n#AzucarPasco #OutAndAbout #SexEdLoteria #ComoEres #LatinxPasco #PlannedParenthood #HIVAwareness #ComeAsYouAre",
-      "status": "pending",
+      "status": "posted",
       "created_at": "2026-11-17T20:38:48.006468+00:00",
-      "posted_at": null,
-      "result": null,
+      "posted_at": "2026-12-18T04:26:18.688490+00:00",
+      "result": "Facebook post id: 1800923402035783",
       "campaign": "cadence_sex_ed_loteria_con_las_reinas",
       "monday_event_id": "13574586316",
       "event_date": "2026-12-17",
       "slot": "evening",
       "tier": "marquee",
-      "release_at_utc": "2026-12-18T04:22:00+00:00"
+      "release_at_utc": "2026-12-18T04:22:00+00:00",
+      "permalink": "https://www.facebook.com/201644454280/posts/1800923415369115"
     },
     {
       "id": "20261128_190000_77bf44",
