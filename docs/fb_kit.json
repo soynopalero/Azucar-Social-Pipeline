@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T06:02:20",
+ "generated_at": "2026-12-19T06:38:08",
  "events": [
   {
    "item_id": "13835298703",
@@ -112,6 +112,20 @@
    "eventbrite_url": "",
    "flyer": "media/fb-kit/13835506022_cover.jpg",
    "monday_url": "https://nopaleros-org.monday.com/boards/18414182966/pulses/13835506022"
+  },
+  {
+   "item_id": "13835673980",
+   "name": "Wednesday Kareoke",
+   "date_iso": "2027-01-13",
+   "date_display": "Jan 13, 2027",
+   "start_time": "7:00 PM",
+   "end_date_display": "Jan 13, 2027",
+   "end_time": "11:00 PM",
+   "location": "327 W Lewis St, Pasco, WA 99301",
+   "description": "The Lounge turns into your stage every single Wednesday. Alejandro's running the booth, the drinks are flowing, and KaraFun's got thousands of songs loaded up — reggaetón, power ballads, 2000s pop, whatever your heart (and your nerves) can handle.\n\nNo judgment here, just a room full of people cheering each other on. Belt out the song you've been practicing in the shower for years, or talk your friends into a group number that nobody fully remembers the words to. Alejandro keeps the lineup moving and the energy up, so there's always room for one more voice.\n\nShow up solo and leave with new best friends, or bring the whole crew and fight over who gets the ballad. Either way — 7pm, Lounge, mic's open. Your moment's waiting.\n\n🗓️ Miércoles 13 de enero — Show 7:00 PM\n📍 Azúcar at Out & About — 327 W Lewis St, Pasco WA\n🔞 21+ · Cover Free",
+   "eventbrite_url": "",
+   "flyer": "media/fb-kit/13835673980_cover.jpg",
+   "monday_url": "https://nopaleros-org.monday.com/boards/18414182966/pulses/13835673980"
   },
   {
    "item_id": "13835420492",
