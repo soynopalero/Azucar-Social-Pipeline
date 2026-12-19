@@ -1,15 +1,14 @@
 # Social cadence - dry-run preview
 
-Generated 2026-12-18 18:55 PST - **nothing posted, queue untouched**
+Generated 2026-12-18 19:59 PST - **nothing posted, queue untouched**
 
-Eligible events: **10** - Skipped: **145**
+Eligible events: **11** - Skipped: **145**
 
 ## A Very Un-merry Christmas - 2026-12-18  (Marquee)
-1 posts x 2 platforms = **2** queue entries
+0 posts x 2 platforms = **0** queue entries
 
 | When (Pacific) | Slot |
 |---|---|
-| Fri Dec 18, 7:00 PM | evening |
 
 ## Rope Jam - 2026-12-19  (Marquee)
 1 posts x 2 platforms = **2** queue entries
@@ -88,6 +87,19 @@ Eligible events: **10** - Skipped: **145**
 | Mon Jan 4, 7:00 PM | evening |
 | Wed Jan 6, 11:00 AM | morning |
 | Sat Jan 9, 7:00 PM | evening |
+
+## Gays N Gameboards - 2027-01-14  (Marquee)
+7 posts x 2 platforms = **14** queue entries
+
+| When (Pacific) | Slot |
+|---|---|
+| Mon Dec 21, 7:00 PM | evening |
+| Mon Dec 28, 11:00 AM | morning |
+| Sat Jan 2, 7:00 PM | evening |
+| Wed Jan 6, 11:00 AM | morning |
+| Sat Jan 9, 7:00 PM | evening |
+| Mon Jan 11, 11:00 AM | morning |
+| Thu Jan 14, 7:00 PM | evening |
 
 ## Magic Hunks - 2027-02-19  (Marquee)
 7 posts x 2 platforms = **14** queue entries
@@ -252,4 +264,4 @@ Eligible events: **10** - Skipped: **145**
 - **Y2K Drag Show** - date in the past, phase = Cancelled
 - **🌿 JOTERÍA: La Plant House Edition 🌿** - date in the past
 
-**Total queue entries that would be created: 76**
+**Total queue entries that would be created: 88**
