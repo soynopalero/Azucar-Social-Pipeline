@@ -1,6 +1,6 @@
 # Social cadence - dry-run preview
 
-Generated 2026-12-18 21:02 PST - **nothing posted, queue untouched**
+Generated 2026-12-18 21:58 PST - **nothing posted, queue untouched**
 
 Eligible events: **14** - Skipped: **145**
 
