@@ -1,8 +1,8 @@
 # Social cadence - dry-run preview
 
-Generated 2026-12-18 18:35 PST - **nothing posted, queue untouched**
+Generated 2026-12-18 18:38 PST - **nothing posted, queue untouched**
 
-Eligible events: **7** - Skipped: **145**
+Eligible events: **8** - Skipped: **145**
 
 ## A Very Un-merry Christmas - 2026-12-18  (Marquee)
 1 posts x 2 platforms = **2** queue entries
@@ -35,6 +35,18 @@ Eligible events: **7** - Skipped: **145**
 | Tue Dec 29, 7:00 PM | evening |
 | Thu Dec 31, 11:00 AM | morning |
 | Sun Jan 3, 7:00 PM | evening |
+
+## Paint your own Canterito - 2027-01-07  (Marquee)
+6 posts x 2 platforms = **12** queue entries
+
+| When (Pacific) | Slot |
+|---|---|
+| Mon Dec 21, 11:00 AM | morning |
+| Sat Dec 26, 7:00 PM | evening |
+| Wed Dec 30, 11:00 AM | morning |
+| Sat Jan 2, 7:00 PM | evening |
+| Mon Jan 4, 11:00 AM | morning |
+| Thu Jan 7, 7:00 PM | evening |
 
 ## Rupaul Season 19 Viewing Party - 2027-01-08  (Marquee)
 6 posts x 2 platforms = **12** queue entries
@@ -223,4 +235,4 @@ Eligible events: **7** - Skipped: **145**
 - **Y2K Drag Show** - date in the past, phase = Cancelled
 - **🌿 JOTERÍA: La Plant House Edition 🌿** - date in the past
 
-**Total queue entries that would be created: 54**
+**Total queue entries that would be created: 66**
