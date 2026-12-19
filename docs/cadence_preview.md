@@ -1,14 +1,8 @@
 # Social cadence - dry-run preview
 
-Generated 2026-12-18 23:20 PST - **nothing posted, queue untouched**
+Generated 2026-12-19 11:28 PST - **nothing posted, queue untouched**
 
-Eligible events: **17** - Skipped: **145**
-
-## A Very Un-merry Christmas - 2026-12-18  (Marquee)
-0 posts x 2 platforms = **0** queue entries
-
-| When (Pacific) | Slot |
-|---|---|
+Eligible events: **16** - Skipped: **146**
 
 ## Rope Jam - 2026-12-19  (Marquee)
 1 posts x 2 platforms = **2** queue entries
@@ -41,11 +35,10 @@ Eligible events: **17** - Skipped: **145**
 | Thu Dec 24, 7:00 PM | evening |
 
 ## Sunday Smash Down - 2026-12-27  (Marquee)
-4 posts x 2 platforms = **8** queue entries
+3 posts x 2 platforms = **6** queue entries
 
 | When (Pacific) | Slot |
 |---|---|
-| Sat Dec 19, 11:00 AM | morning |
 | Tue Dec 22, 7:00 PM | evening |
 | Thu Dec 24, 11:00 AM | morning |
 | Sun Dec 27, 7:00 PM | evening |
@@ -187,6 +180,7 @@ Eligible events: **17** - Skipped: **145**
 
 ### Skipped (not eligible yet)
 
+- **A Very Un-merry Christmas** - date in the past
 - **Alice in Bass Land** - date in the past
 - **Amature Drag Pageant** - date in the past
 - **American Horror Story Watch Party** - date in the past
@@ -204,13 +198,13 @@ Eligible events: **17** - Skipped: **145**
 - **Build your own carabiner night** - date in the past
 - **Burlesque Dance Workshop** - date in the past
 - **Cabana Bass - Casting Call** - date in the past
-- **Candy Shop** - phase = Cancelled, cadence = Off
 - **Candy Shop** - date in the past, tier 'every week' — covered by the weekly round-up
 - **Candy Shop** - date in the past
 - **Candy Shop** - date in the past
 - **Candy Shop** - date in the past
 - **Candy Shop** - date in the past
 - **Candy Shop** - date in the past
+- **Candy Shop** - date in the past, phase = Cancelled, cadence = Off
 - **Candy Shop** - date in the past, phase = Cancelled, cadence = Off
 - **Candy Shop** - date in the past, phase = Cancelled, cadence = Off
 - **Candy Shop** - date in the past, phase = Cancelled, cadence = Off
@@ -333,4 +327,4 @@ Eligible events: **17** - Skipped: **145**
 - **Y2K Drag Show** - date in the past, phase = Cancelled
 - **🌿 JOTERÍA: La Plant House Edition 🌿** - date in the past
 
-**Total queue entries that would be created: 154**
+**Total queue entries that would be created: 152**
