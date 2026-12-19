@@ -3655,15 +3655,16 @@
       "scheduled_for_utc": "2026-12-19T19:00:00+00:00",
       "image_url": "https://soynopalero.github.io/Azucar-Social-Pipeline/media/cadence/13710276875_0.jpg",
       "caption": "🚨 ES HOY. ES HOY. ES HOY. 🚨 Esta noche Azucar se pinta de rojo: Vida Amore Divas Show cierra el 2026 con la Red Party — el cumpleaños de Alyana y un tributo a Jenni Rivera que va a poner la piel chinita. DJ ShaReal al control desde que abran las puertas. Ponte tu mejor rojo, trae a tu gente y llega temprano, que las mesas gratis vuelan. No hay otra última función — esta es. 🌹🔥💃\n\n📅 HOY sábado 19 de diciembre — 9:30 PM\n📍 Azucar at Out & About — 327 W Lewis St, Pasco WA\n💵 $20\n🔞 21+\n#AzucarPasco #OutAndAbout #RedParty #VidaAmoreDivasShow #JenniRiveraTribute #DJShaReal #DragShowPasco #TriCitiesWA #EsHoy",
-      "status": "pending",
+      "status": "posted",
       "created_at": "2026-12-08T21:58:17.240553+00:00",
-      "posted_at": null,
-      "result": null,
+      "posted_at": "2026-12-19T19:01:03.274890+00:00",
+      "result": "Instagram media id: 18171978079491102",
       "campaign": "cadence_vida_amore_divas_show___red_party",
       "monday_event_id": "13710276875",
       "event_date": "2026-12-19",
       "tier": "marquee",
-      "pinned": true
+      "pinned": true,
+      "permalink": "https://www.instagram.com/p/DhJB82pmLMt/"
     },
     {
       "id": "20261219_190000_ea6b8b",
@@ -3671,15 +3672,16 @@
       "scheduled_for_utc": "2026-12-19T19:00:00+00:00",
       "image_url": "https://soynopalero.github.io/Azucar-Social-Pipeline/media/cadence/13710276875_0.jpg",
       "caption": "🚨 ES HOY. ES HOY. ES HOY. 🚨 Esta noche Azucar se pinta de rojo: Vida Amore Divas Show cierra el 2026 con la Red Party — el cumpleaños de Alyana y un tributo a Jenni Rivera que va a poner la piel chinita. DJ ShaReal al control desde que abran las puertas. Ponte tu mejor rojo, trae a tu gente y llega temprano, que las mesas gratis vuelan. No hay otra última función — esta es. 🌹🔥💃\n\n📅 HOY sábado 19 de diciembre — 9:30 PM\n📍 Azucar at Out & About — 327 W Lewis St, Pasco WA\n💵 $20\n🔞 21+\n#AzucarPasco #OutAndAbout #RedParty #VidaAmoreDivasShow #JenniRiveraTribute #DJShaReal #DragShowPasco #TriCitiesWA #EsHoy",
-      "status": "pending",
+      "status": "posted",
       "created_at": "2026-12-08T21:58:17.240553+00:00",
-      "posted_at": null,
-      "result": null,
+      "posted_at": "2026-12-19T19:01:09.553658+00:00",
+      "result": "Facebook post id: 1803031441824979",
       "campaign": "cadence_vida_amore_divas_show___red_party",
       "monday_event_id": "13710276875",
       "event_date": "2026-12-19",
       "tier": "marquee",
-      "pinned": true
+      "pinned": true,
+      "permalink": "https://www.facebook.com/201644454280/posts/1803031495158307"
     },
     {
       "id": "20270107_190000_82258e",
