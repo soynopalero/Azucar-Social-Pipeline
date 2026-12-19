@@ -1,8 +1,8 @@
 # Social cadence - dry-run preview
 
-Generated 2026-12-18 20:09 PST - **nothing posted, queue untouched**
+Generated 2026-12-18 20:55 PST - **nothing posted, queue untouched**
 
-Eligible events: **12** - Skipped: **145**
+Eligible events: **13** - Skipped: **145**
 
 ## A Very Un-merry Christmas - 2026-12-18  (Marquee)
 0 posts x 2 platforms = **0** queue entries
@@ -30,6 +30,15 @@ Eligible events: **12** - Skipped: **145**
 | When (Pacific) | Slot |
 |---|---|
 | Sun Dec 20, 7:00 PM | evening |
+
+## Christmas Eve Kareoke - 2026-12-24  (Marquee)
+3 posts x 2 platforms = **6** queue entries
+
+| When (Pacific) | Slot |
+|---|---|
+| Sat Dec 19, 7:00 PM | evening |
+| Mon Dec 21, 11:00 AM | morning |
+| Thu Dec 24, 7:00 PM | evening |
 
 ## Sunday Smash Down - 2026-12-27  (Marquee)
 4 posts x 2 platforms = **8** queue entries
@@ -276,4 +285,4 @@ Eligible events: **12** - Skipped: **145**
 - **Y2K Drag Show** - date in the past, phase = Cancelled
 - **🌿 JOTERÍA: La Plant House Edition 🌿** - date in the past
 
-**Total queue entries that would be created: 100**
+**Total queue entries that would be created: 106**
