@@ -1,8 +1,8 @@
 # Social cadence - dry-run preview
 
-Generated 2026-12-18 18:39 PST - **nothing posted, queue untouched**
+Generated 2026-12-18 18:43 PST - **nothing posted, queue untouched**
 
-Eligible events: **8** - Skipped: **145**
+Eligible events: **9** - Skipped: **145**
 
 ## A Very Un-merry Christmas - 2026-12-18  (Marquee)
 1 posts x 2 platforms = **2** queue entries
@@ -24,6 +24,13 @@ Eligible events: **8** - Skipped: **145**
 | When (Pacific) | Slot |
 |---|---|
 | Sat Dec 19, 7:00 PM | evening |
+
+## Night of Kings drag show - 2026-12-20  (Marquee)
+1 posts x 2 platforms = **2** queue entries
+
+| When (Pacific) | Slot |
+|---|---|
+| Sun Dec 20, 7:00 PM | evening |
 
 ## Build your own Carabiner Night - 2027-01-03  (Marquee)
 5 posts x 2 platforms = **10** queue entries
@@ -235,4 +242,4 @@ Eligible events: **8** - Skipped: **145**
 - **Y2K Drag Show** - date in the past, phase = Cancelled
 - **🌿 JOTERÍA: La Plant House Edition 🌿** - date in the past
 
-**Total queue entries that would be created: 66**
+**Total queue entries that would be created: 68**
