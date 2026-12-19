@@ -1,8 +1,8 @@
 # Social cadence - dry-run preview
 
-Generated 2026-12-18 19:59 PST - **nothing posted, queue untouched**
+Generated 2026-12-18 20:02 PST - **nothing posted, queue untouched**
 
-Eligible events: **11** - Skipped: **145**
+Eligible events: **12** - Skipped: **145**
 
 ## A Very Un-merry Christmas - 2026-12-18  (Marquee)
 0 posts x 2 platforms = **0** queue entries
@@ -65,6 +65,18 @@ Eligible events: **11** - Skipped: **145**
 | Thu Jan 7, 7:00 PM | evening |
 
 ## Rupaul Season 19 Viewing Party - 2027-01-08  (Marquee)
+6 posts x 2 platforms = **12** queue entries
+
+| When (Pacific) | Slot |
+|---|---|
+| Tue Dec 22, 11:00 AM | morning |
+| Sun Dec 27, 7:00 PM | evening |
+| Thu Dec 31, 11:00 AM | morning |
+| Sun Jan 3, 7:00 PM | evening |
+| Tue Jan 5, 11:00 AM | morning |
+| Fri Jan 8, 7:00 PM | evening |
+
+## Queer Mix & Mingle - 2027-01-08  (Marquee)
 6 posts x 2 platforms = **12** queue entries
 
 | When (Pacific) | Slot |
@@ -264,4 +276,4 @@ Eligible events: **11** - Skipped: **145**
 - **Y2K Drag Show** - date in the past, phase = Cancelled
 - **🌿 JOTERÍA: La Plant House Edition 🌿** - date in the past
 
-**Total queue entries that would be created: 88**
+**Total queue entries that would be created: 100**
