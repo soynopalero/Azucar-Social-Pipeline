@@ -1,8 +1,8 @@
 # Social cadence - dry-run preview
 
-Generated 2026-12-18 22:02 PST - **nothing posted, queue untouched**
+Generated 2026-12-18 22:37 PST - **nothing posted, queue untouched**
 
-Eligible events: **15** - Skipped: **145**
+Eligible events: **16** - Skipped: **145**
 
 ## A Very Un-merry Christmas - 2026-12-18  (Marquee)
 0 posts x 2 platforms = **0** queue entries
@@ -131,6 +131,19 @@ Eligible events: **15** - Skipped: **145**
 | Tue Jan 5, 7:00 PM | evening |
 | Thu Jan 7, 11:00 AM | morning |
 | Sun Jan 10, 7:00 PM | evening |
+
+## Wednesday Kareoke - 2027-01-13  (Marquee)
+7 posts x 2 platforms = **14** queue entries
+
+| When (Pacific) | Slot |
+|---|---|
+| Sun Dec 20, 7:00 PM | evening |
+| Sun Dec 27, 11:00 AM | morning |
+| Fri Jan 1, 7:00 PM | evening |
+| Tue Jan 5, 11:00 AM | morning |
+| Fri Jan 8, 7:00 PM | evening |
+| Sun Jan 10, 11:00 AM | morning |
+| Wed Jan 13, 7:00 PM | evening |
 
 ## Gays N Gameboards - 2027-01-14  (Marquee)
 7 posts x 2 platforms = **14** queue entries
@@ -308,4 +321,4 @@ Eligible events: **15** - Skipped: **145**
 - **Y2K Drag Show** - date in the past, phase = Cancelled
 - **🌿 JOTERÍA: La Plant House Edition 🌿** - date in the past
 
-**Total queue entries that would be created: 128**
+**Total queue entries that would be created: 142**
