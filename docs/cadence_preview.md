@@ -1,22 +1,8 @@
 # Social cadence - dry-run preview
 
-Generated 2026-12-19 11:28 PST - **nothing posted, queue untouched**
+Generated 2026-12-20 11:43 PST - **nothing posted, queue untouched**
 
-Eligible events: **16** - Skipped: **146**
-
-## Rope Jam - 2026-12-19  (Marquee)
-1 posts x 2 platforms = **2** queue entries
-
-| When (Pacific) | Slot |
-|---|---|
-| Sat Dec 19, 7:00 PM | evening |
-
-## Vida Amore Divas Show - Red Party - 2026-12-19  (Marquee)
-1 posts x 2 platforms = **2** queue entries
-
-| When (Pacific) | Slot |
-|---|---|
-| Sat Dec 19, 7:00 PM | evening |
+Eligible events: **14** - Skipped: **148**
 
 ## Night of Kings drag show - 2026-12-20  (Marquee)
 1 posts x 2 platforms = **2** queue entries
@@ -26,11 +12,10 @@ Eligible events: **16** - Skipped: **146**
 | Sun Dec 20, 7:00 PM | evening |
 
 ## Christmas Eve Kareoke - 2026-12-24  (Marquee)
-3 posts x 2 platforms = **6** queue entries
+2 posts x 2 platforms = **4** queue entries
 
 | When (Pacific) | Slot |
 |---|---|
-| Sat Dec 19, 7:00 PM | evening |
 | Mon Dec 21, 11:00 AM | morning |
 | Thu Dec 24, 7:00 PM | evening |
 
@@ -66,11 +51,10 @@ Eligible events: **16** - Skipped: **146**
 | Sun Jan 3, 7:00 PM | evening |
 
 ## Drag Queen Kareoke - 2027-01-06  (Marquee)
-6 posts x 2 platforms = **12** queue entries
+5 posts x 2 platforms = **10** queue entries
 
 | When (Pacific) | Slot |
 |---|---|
-| Sun Dec 20, 11:00 AM | morning |
 | Fri Dec 25, 7:00 PM | evening |
 | Tue Dec 29, 11:00 AM | morning |
 | Fri Jan 1, 7:00 PM | evening |
@@ -289,6 +273,7 @@ Eligible events: **16** - Skipped: **146**
 - **Rocky horror picture drag show** - date in the past
 - **Rop Jams & Kinky Kareoke** - date in the past, no cadence set, no flyer, no price, no description
 - **Rope Jam** - date in the past
+- **Rope Jam** - date in the past
 - **Rosie’s Birthday Bash** - date in the past
 - **Royal flush comedy drag show** - date in the past
 - **Rupaul All Stars Finale Viewing Party** - date in the past
@@ -317,6 +302,7 @@ Eligible events: **16** - Skipped: **146**
 - **Tricities Pride Beer Garden (off-site)** - date in the past, phase = Completed, no cadence set, no flyer, no price, no description
 - **Ugly Sweater Kareoke** - date in the past
 - **VIDA AMORE DIVAS SHOW: LA MAS DRAGA** - date in the past
+- **Vida Amore Divas Show - Red Party** - date in the past
 - **Vida Amore Divas Show Fiesta Patrias** - date in the past
 - **Vida Amore Divas Show: Fiesta Semaforo** - date in the past
 - **Vida Amore Divas Show: Fiesta Semáforo (Stoplight Party)** - date in the past
@@ -327,4 +313,4 @@ Eligible events: **16** - Skipped: **146**
 - **Y2K Drag Show** - date in the past, phase = Cancelled
 - **🌿 JOTERÍA: La Plant House Edition 🌿** - date in the past
 
-**Total queue entries that would be created: 152**
+**Total queue entries that would be created: 144**
