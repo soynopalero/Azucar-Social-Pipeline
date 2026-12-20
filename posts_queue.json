@@ -1615,16 +1615,17 @@
       "scheduled_for_utc": "2026-12-20T03:00:00+00:00",
       "image_url": "https://soynopalero.github.io/Azucar-Social-Pipeline/media/cadence/13710276875_0.jpg",
       "caption": "🚨 ÚLTIMA DEL AÑO Y VIENE EN ROJO 🚨 Azucar se pinta de rojo para cerrar el 2026 como se debe — con el show de drag que lleva más tiempo brillando en Tri-Cities. Vida Amore Divas Show se une para celebrar el cumpleaños de Alyana con un tributo a Jenni Rivera que va a poner la piel chinita. DJ ShaReal al control de la cabina, los beats no paran, y la pista te está esperando. Ponte tu mejor rojo, trae a tu gente, y prepárate para la noche que va a cerrar el año con broche de oro. No hay otra última función — esta es. Resérvate tu mesa gratis antes de que se llenen. 🔥💃\n\n📅 Sábado, 19 de diciembre — 9:30 PM\n📍 Azucar at Out & About — 327 W Lewis St, Pasco WA\n💵 $20\n🔞 21+\n#AzucarPasco #OutAndAbout #RedParty #VidaAmoreDivasShow #JenniRiveraTribute #DragShowPasco #TriCitiesWA #UltimaDelAño",
-      "status": "pending",
+      "status": "posted",
       "created_at": "2026-12-03T19:29:09.556609+00:00",
-      "posted_at": null,
-      "result": null,
+      "posted_at": "2026-12-20T03:26:13.111577+00:00",
+      "result": "Instagram media id: 18158868766531199",
       "campaign": "cadence_vida_amore_divas_show___red_party",
       "monday_event_id": "13710276875",
       "event_date": "2026-12-19",
       "slot": "evening",
       "tier": "marquee",
-      "release_at_utc": "2026-12-20T03:23:00+00:00"
+      "release_at_utc": "2026-12-20T03:23:00+00:00",
+      "permalink": "https://www.instagram.com/p/DhJ7wrADZ6A/"
     },
     {
       "id": "20261220_030000_01febf",
@@ -1632,16 +1633,17 @@
       "scheduled_for_utc": "2026-12-20T03:00:00+00:00",
       "image_url": "https://soynopalero.github.io/Azucar-Social-Pipeline/media/cadence/13710276875_0.jpg",
       "caption": "🚨 ÚLTIMA DEL AÑO Y VIENE EN ROJO 🚨 Azucar se pinta de rojo para cerrar el 2026 como se debe — con el show de drag que lleva más tiempo brillando en Tri-Cities. Vida Amore Divas Show se une para celebrar el cumpleaños de Alyana con un tributo a Jenni Rivera que va a poner la piel chinita. DJ ShaReal al control de la cabina, los beats no paran, y la pista te está esperando. Ponte tu mejor rojo, trae a tu gente, y prepárate para la noche que va a cerrar el año con broche de oro. No hay otra última función — esta es. Resérvate tu mesa gratis antes de que se llenen. 🔥💃\n\n📅 Sábado, 19 de diciembre — 9:30 PM\n📍 Azucar at Out & About — 327 W Lewis St, Pasco WA\n💵 $20\n🔞 21+\n#AzucarPasco #OutAndAbout #RedParty #VidaAmoreDivasShow #JenniRiveraTribute #DragShowPasco #TriCitiesWA #UltimaDelAño",
-      "status": "pending",
+      "status": "posted",
       "created_at": "2026-12-03T19:29:09.556609+00:00",
-      "posted_at": null,
-      "result": null,
+      "posted_at": "2026-12-20T03:26:02.716075+00:00",
+      "result": "Facebook post id: 1803384471789676",
       "campaign": "cadence_vida_amore_divas_show___red_party",
       "monday_event_id": "13710276875",
       "event_date": "2026-12-19",
       "slot": "evening",
       "tier": "marquee",
-      "release_at_utc": "2026-12-20T03:23:00+00:00"
+      "release_at_utc": "2026-12-20T03:23:00+00:00",
+      "permalink": "https://www.facebook.com/201644454280/posts/1803384488456341"
     },
     {
       "id": "20261208_190000_d3c2d1",
