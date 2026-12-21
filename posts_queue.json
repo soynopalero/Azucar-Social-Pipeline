@@ -5606,16 +5606,17 @@
       "scheduled_for_utc": "2026-12-21T19:00:00+00:00",
       "image_url": "https://soynopalero.github.io/Azucar-Social-Pipeline/media/cadence/13835499833_0.jpg",
       "caption": "✨ Picture it: twinkle lights bouncing off glassware, a cocktail sweating in your hand, and the whole Lounge singing along off-key to somebody's karaoke pick. That's Christmas Eve at Azúcar. Jose's hosting, the mic never stops moving, and the holiday sparkle hits different when it's paired with a full bar and zero judgment. Sweater optional, confidence required. Come feel the warmth before the night gets loud. 🍸🎶\n\n📅 Thursday, December 24th — Starting at 6PM\n📍 Azucar at Out & About — 327 W Lewis St, Pasco WA\n💵 Free Entry\n🔞 21+\n#AzucarPasco #OutAndAbout #ChristmasEveVibes #KaraokeNight #HolidaySparkle #PascoWA #TriCitiesWA",
-      "status": "pending",
+      "status": "posted",
       "created_at": "2026-12-19T04:56:36.713078+00:00",
-      "posted_at": null,
-      "result": null,
+      "posted_at": "2026-12-21T19:46:05.688243+00:00",
+      "result": "Instagram media id: 18110540906561673",
       "campaign": "cadence_christmas_eve_kareoke",
       "monday_event_id": "13835499833",
       "event_date": "2026-12-24",
       "slot": "morning",
       "tier": "marquee",
-      "release_at_utc": "2026-12-21T19:41:00+00:00"
+      "release_at_utc": "2026-12-21T19:41:00+00:00",
+      "permalink": "https://www.instagram.com/p/DhOQsBIDCOW/"
     },
     {
       "id": "20261221_190000_2c3b9c",
@@ -5623,16 +5624,17 @@
       "scheduled_for_utc": "2026-12-21T19:00:00+00:00",
       "image_url": "https://soynopalero.github.io/Azucar-Social-Pipeline/media/cadence/13835499833_0.jpg",
       "caption": "✨ Picture it: twinkle lights bouncing off glassware, a cocktail sweating in your hand, and the whole Lounge singing along off-key to somebody's karaoke pick. That's Christmas Eve at Azúcar. Jose's hosting, the mic never stops moving, and the holiday sparkle hits different when it's paired with a full bar and zero judgment. Sweater optional, confidence required. Come feel the warmth before the night gets loud. 🍸🎶\n\n📅 Thursday, December 24th — Starting at 6PM\n📍 Azucar at Out & About — 327 W Lewis St, Pasco WA\n💵 Free Entry\n🔞 21+\n#AzucarPasco #OutAndAbout #ChristmasEveVibes #KaraokeNight #HolidaySparkle #PascoWA #TriCitiesWA",
-      "status": "pending",
+      "status": "posted",
       "created_at": "2026-12-19T04:56:36.713078+00:00",
-      "posted_at": null,
-      "result": null,
+      "posted_at": "2026-12-21T19:46:09.227481+00:00",
+      "result": "Facebook post id: 1805388244922632",
       "campaign": "cadence_christmas_eve_kareoke",
       "monday_event_id": "13835499833",
       "event_date": "2026-12-24",
       "slot": "morning",
       "tier": "marquee",
-      "release_at_utc": "2026-12-21T19:41:00+00:00"
+      "release_at_utc": "2026-12-21T19:41:00+00:00",
+      "permalink": "https://www.facebook.com/201644454280/posts/1805388271589296"
     },
     {
       "id": "20261225_030000_6672fd",
