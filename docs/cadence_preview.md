@@ -1,22 +1,14 @@
 # Social cadence - dry-run preview
 
-Generated 2026-12-20 11:43 PST - **nothing posted, queue untouched**
+Generated 2026-12-21 14:48 PST - **nothing posted, queue untouched**
 
-Eligible events: **14** - Skipped: **148**
+Eligible events: **13** - Skipped: **149**
 
-## Night of Kings drag show - 2026-12-20  (Marquee)
+## Christmas Eve Kareoke - 2026-12-24  (Marquee)
 1 posts x 2 platforms = **2** queue entries
 
 | When (Pacific) | Slot |
 |---|---|
-| Sun Dec 20, 7:00 PM | evening |
-
-## Christmas Eve Kareoke - 2026-12-24  (Marquee)
-2 posts x 2 platforms = **4** queue entries
-
-| When (Pacific) | Slot |
-|---|---|
-| Mon Dec 21, 11:00 AM | morning |
 | Thu Dec 24, 7:00 PM | evening |
 
 ## Sunday Smash Down - 2026-12-27  (Marquee)
@@ -62,11 +54,10 @@ Eligible events: **14** - Skipped: **148**
 | Wed Jan 6, 7:00 PM | evening |
 
 ## Paint your own Canterito - 2027-01-07  (Marquee)
-6 posts x 2 platforms = **12** queue entries
+5 posts x 2 platforms = **10** queue entries
 
 | When (Pacific) | Slot |
 |---|---|
-| Mon Dec 21, 11:00 AM | morning |
 | Sat Dec 26, 7:00 PM | evening |
 | Wed Dec 30, 11:00 AM | morning |
 | Sat Jan 2, 7:00 PM | evening |
@@ -122,11 +113,10 @@ Eligible events: **14** - Skipped: **148**
 | Sun Jan 10, 7:00 PM | evening |
 
 ## Wednesday Kareoke - 2027-01-13  (Marquee)
-7 posts x 2 platforms = **14** queue entries
+6 posts x 2 platforms = **12** queue entries
 
 | When (Pacific) | Slot |
 |---|---|
-| Sun Dec 20, 7:00 PM | evening |
 | Sun Dec 27, 11:00 AM | morning |
 | Fri Jan 1, 7:00 PM | evening |
 | Tue Jan 5, 11:00 AM | morning |
@@ -255,6 +245,7 @@ Eligible events: **14** - Skipped: **148**
 - **Next Gen Brunch** - date in the past, phase = Completed, no cadence set, no flyer, no price, no description
 - **Night Of Kings** - date in the past
 - **Night of Kings** - date in the past
+- **Night of Kings drag show** - date in the past
 - **Night of Kings; An All King Drag Show** - date in the past
 - **Noche Latina** - date in the past
 - **Noche Latina: Dia de los Muertos** - date in the past
@@ -313,4 +304,4 @@ Eligible events: **14** - Skipped: **148**
 - **Y2K Drag Show** - date in the past, phase = Cancelled
 - **🌿 JOTERÍA: La Plant House Edition 🌿** - date in the past
 
-**Total queue entries that would be created: 144**
+**Total queue entries that would be created: 136**
