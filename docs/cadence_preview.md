@@ -1,6 +1,6 @@
 # Social cadence - dry-run preview
 
-Generated 2026-12-21 14:48 PST - **nothing posted, queue untouched**
+Generated 2026-12-22 13:12 PST - **nothing posted, queue untouched**
 
 Eligible events: **13** - Skipped: **149**
 
@@ -21,11 +21,10 @@ Eligible events: **13** - Skipped: **149**
 | Sun Dec 27, 7:00 PM | evening |
 
 ## Wheel of Drag - 2027-01-02  (Marquee)
-5 posts x 2 platforms = **10** queue entries
+4 posts x 2 platforms = **8** queue entries
 
 | When (Pacific) | Slot |
 |---|---|
-| Mon Dec 21, 7:00 PM | evening |
 | Fri Dec 25, 11:00 AM | morning |
 | Mon Dec 28, 7:00 PM | evening |
 | Wed Dec 30, 11:00 AM | morning |
@@ -65,11 +64,10 @@ Eligible events: **13** - Skipped: **149**
 | Thu Jan 7, 7:00 PM | evening |
 
 ## Rupaul Season 19 Viewing Party - 2027-01-08  (Marquee)
-6 posts x 2 platforms = **12** queue entries
+5 posts x 2 platforms = **10** queue entries
 
 | When (Pacific) | Slot |
 |---|---|
-| Tue Dec 22, 11:00 AM | morning |
 | Sun Dec 27, 7:00 PM | evening |
 | Thu Dec 31, 11:00 AM | morning |
 | Sun Jan 3, 7:00 PM | evening |
@@ -77,11 +75,10 @@ Eligible events: **13** - Skipped: **149**
 | Fri Jan 8, 7:00 PM | evening |
 
 ## Queer Mix & Mingle - 2027-01-08  (Marquee)
-6 posts x 2 platforms = **12** queue entries
+5 posts x 2 platforms = **10** queue entries
 
 | When (Pacific) | Slot |
 |---|---|
-| Tue Dec 22, 11:00 AM | morning |
 | Sun Dec 27, 7:00 PM | evening |
 | Thu Dec 31, 11:00 AM | morning |
 | Sun Jan 3, 7:00 PM | evening |
@@ -125,11 +122,10 @@ Eligible events: **13** - Skipped: **149**
 | Wed Jan 13, 7:00 PM | evening |
 
 ## Gays N Gameboards - 2027-01-14  (Marquee)
-7 posts x 2 platforms = **14** queue entries
+6 posts x 2 platforms = **12** queue entries
 
 | When (Pacific) | Slot |
 |---|---|
-| Mon Dec 21, 7:00 PM | evening |
 | Mon Dec 28, 11:00 AM | morning |
 | Sat Jan 2, 7:00 PM | evening |
 | Wed Jan 6, 11:00 AM | morning |
@@ -304,4 +300,4 @@ Eligible events: **13** - Skipped: **149**
 - **Y2K Drag Show** - date in the past, phase = Cancelled
 - **🌿 JOTERÍA: La Plant House Edition 🌿** - date in the past
 
-**Total queue entries that would be created: 136**
+**Total queue entries that would be created: 128**
