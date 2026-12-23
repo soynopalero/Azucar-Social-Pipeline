@@ -3654,16 +3654,17 @@
       "scheduled_for_utc": "2026-12-23T03:00:00+00:00",
       "image_url": "https://soynopalero.github.io/Azucar-Social-Pipeline/media/cadence/13825179856_0.jpg",
       "caption": "New year, new charm game. 🔑✨ Jayme's taking over the Lounge for a build-your-own carabiner night — kits included, bedazzling encouraged, walk out with something shiny that's 100% your vibe. Hearts, boots, soccer balls, flowers — build it however you want, stack it till it's loud. Grab your ticket online for the 2-for-1 deal and bring a friend to craft with. Every clip sold helps fund what's coming next for Azucar's sapphic events, so you're building more than an accessory. Sunday's the move — don't sleep on it. 🧡\n\n📅 Sunday, January 3rd — 7PM–10PM\n📍 Azucar at Out & About — 327 W Lewis St, Pasco WA\n💵 $5 Solo / 2-for-1 Online ($2.50 each)\n#AzucarPasco #OutAndAbout #CarabinerNight #BuildYourOwn #PascoWA #TriCitiesWA #LatinxCommunity #NewYearNewVibe",
-      "status": "pending",
+      "status": "posted",
       "created_at": "2026-12-19T02:35:04.367876+00:00",
-      "posted_at": null,
-      "result": null,
+      "posted_at": "2026-12-23T03:31:36.898089+00:00",
+      "result": "Instagram media id: 17914595982670069",
       "campaign": "cadence_build_your_own_carabiner_night",
       "monday_event_id": "13825179856",
       "event_date": "2027-01-03",
       "slot": "evening",
       "tier": "marquee",
-      "release_at_utc": "2026-12-23T03:26:00+00:00"
+      "release_at_utc": "2026-12-23T03:26:00+00:00",
+      "permalink": "https://www.instagram.com/p/DhRqwNzj6Zd/"
     },
     {
       "id": "20261223_030000_7d623c",
@@ -3671,16 +3672,17 @@
       "scheduled_for_utc": "2026-12-23T03:00:00+00:00",
       "image_url": "https://soynopalero.github.io/Azucar-Social-Pipeline/media/cadence/13825179856_0.jpg",
       "caption": "New year, new charm game. 🔑✨ Jayme's taking over the Lounge for a build-your-own carabiner night — kits included, bedazzling encouraged, walk out with something shiny that's 100% your vibe. Hearts, boots, soccer balls, flowers — build it however you want, stack it till it's loud. Grab your ticket online for the 2-for-1 deal and bring a friend to craft with. Every clip sold helps fund what's coming next for Azucar's sapphic events, so you're building more than an accessory. Sunday's the move — don't sleep on it. 🧡\n\n📅 Sunday, January 3rd — 7PM–10PM\n📍 Azucar at Out & About — 327 W Lewis St, Pasco WA\n💵 $5 Solo / 2-for-1 Online ($2.50 each)\n#AzucarPasco #OutAndAbout #CarabinerNight #BuildYourOwn #PascoWA #TriCitiesWA #LatinxCommunity #NewYearNewVibe",
-      "status": "pending",
+      "status": "posted",
       "created_at": "2026-12-19T02:35:04.367876+00:00",
-      "posted_at": null,
-      "result": null,
+      "posted_at": "2026-12-23T03:31:21.519121+00:00",
+      "result": "Facebook post id: 1806952268099563",
       "campaign": "cadence_build_your_own_carabiner_night",
       "monday_event_id": "13825179856",
       "event_date": "2027-01-03",
       "slot": "evening",
       "tier": "marquee",
-      "release_at_utc": "2026-12-23T03:26:00+00:00"
+      "release_at_utc": "2026-12-23T03:26:00+00:00",
+      "permalink": "https://www.facebook.com/201644454280/posts/1806952294766227"
     },
     {
       "id": "20261226_190000_d5cf71",
