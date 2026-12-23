@@ -4684,16 +4684,17 @@
       "scheduled_for_utc": "2026-12-23T03:00:00+00:00",
       "image_url": "https://soynopalero.github.io/Azucar-Social-Pipeline/media/cadence/13835338054_0.jpg",
       "caption": "Picture it: the Lounge glowing green and gold like a loading screen, controller clicks echoing under the chatter, somebody's drink getting knocked over mid-combo. 🍄👾 That's Sunday Smash Down. Mario Kart shells flying, Smash Bros smack talk flying harder, Jayme keeping the bracket moving while the room erupts every time someone gets sent flying off the stage. It's the sound of friendly competition that's definitely not that friendly by round three. Low-key night, high-key chaos — the good kind. Come feel it. ⭐💥\n\n📅 Sunday, December 27th — 7PM\n📍 Azucar at Out & About — 327 W Lewis St, Pasco WA\n🎟️ Free Entry\n🔞 21+\n#AzucarPasco #OutAndAbout #SundaySmashDown #LoungeVibes #PascoWA #TriCitiesWA #SmashBros",
-      "status": "pending",
+      "status": "posted",
       "created_at": "2026-12-19T02:55:06.727183+00:00",
-      "posted_at": null,
-      "result": null,
+      "posted_at": "2026-12-23T04:46:23.240048+00:00",
+      "result": "Instagram media id: 17997437340078326",
       "campaign": "cadence_sunday_smash_down",
       "monday_event_id": "13835338054",
       "event_date": "2026-12-27",
       "slot": "evening",
       "tier": "marquee",
-      "release_at_utc": "2026-12-23T04:44:00+00:00"
+      "release_at_utc": "2026-12-23T04:44:00+00:00",
+      "permalink": "https://www.instagram.com/p/DhRzUczkfjI/"
     },
     {
       "id": "20261223_030000_56fe2c",
@@ -4701,16 +4702,17 @@
       "scheduled_for_utc": "2026-12-23T03:00:00+00:00",
       "image_url": "https://soynopalero.github.io/Azucar-Social-Pipeline/media/cadence/13835338054_0.jpg",
       "caption": "Picture it: the Lounge glowing green and gold like a loading screen, controller clicks echoing under the chatter, somebody's drink getting knocked over mid-combo. 🍄👾 That's Sunday Smash Down. Mario Kart shells flying, Smash Bros smack talk flying harder, Jayme keeping the bracket moving while the room erupts every time someone gets sent flying off the stage. It's the sound of friendly competition that's definitely not that friendly by round three. Low-key night, high-key chaos — the good kind. Come feel it. ⭐💥\n\n📅 Sunday, December 27th — 7PM\n📍 Azucar at Out & About — 327 W Lewis St, Pasco WA\n🎟️ Free Entry\n🔞 21+\n#AzucarPasco #OutAndAbout #SundaySmashDown #LoungeVibes #PascoWA #TriCitiesWA #SmashBros",
-      "status": "pending",
+      "status": "posted",
       "created_at": "2026-12-19T02:55:06.727183+00:00",
-      "posted_at": null,
-      "result": null,
+      "posted_at": "2026-12-23T04:46:12.777268+00:00",
+      "result": "Facebook post id: 1807007858094004",
       "campaign": "cadence_sunday_smash_down",
       "monday_event_id": "13835338054",
       "event_date": "2026-12-27",
       "slot": "evening",
       "tier": "marquee",
-      "release_at_utc": "2026-12-23T04:44:00+00:00"
+      "release_at_utc": "2026-12-23T04:44:00+00:00",
+      "permalink": "https://www.facebook.com/201644454280/posts/1807007874760669"
     },
     {
       "id": "20261224_190000_ad03bd",
