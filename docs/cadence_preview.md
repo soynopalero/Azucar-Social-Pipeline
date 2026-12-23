@@ -1,6 +1,6 @@
 # Social cadence - dry-run preview
 
-Generated 2026-12-22 13:12 PST - **nothing posted, queue untouched**
+Generated 2026-12-23 12:59 PST - **nothing posted, queue untouched**
 
 Eligible events: **13** - Skipped: **149**
 
@@ -12,11 +12,10 @@ Eligible events: **13** - Skipped: **149**
 | Thu Dec 24, 7:00 PM | evening |
 
 ## Sunday Smash Down - 2026-12-27  (Marquee)
-3 posts x 2 platforms = **6** queue entries
+2 posts x 2 platforms = **4** queue entries
 
 | When (Pacific) | Slot |
 |---|---|
-| Tue Dec 22, 7:00 PM | evening |
 | Thu Dec 24, 11:00 AM | morning |
 | Sun Dec 27, 7:00 PM | evening |
 
@@ -31,11 +30,10 @@ Eligible events: **13** - Skipped: **149**
 | Sat Jan 2, 7:00 PM | evening |
 
 ## Build your own Carabiner Night - 2027-01-03  (Marquee)
-5 posts x 2 platforms = **10** queue entries
+4 posts x 2 platforms = **8** queue entries
 
 | When (Pacific) | Slot |
 |---|---|
-| Tue Dec 22, 7:00 PM | evening |
 | Sat Dec 26, 11:00 AM | morning |
 | Tue Dec 29, 7:00 PM | evening |
 | Thu Dec 31, 11:00 AM | morning |
@@ -86,11 +84,10 @@ Eligible events: **13** - Skipped: **149**
 | Fri Jan 8, 7:00 PM | evening |
 
 ## The hour of Slay and Judgment drag show - 2027-01-09  (Marquee)
-6 posts x 2 platforms = **12** queue entries
+5 posts x 2 platforms = **10** queue entries
 
 | When (Pacific) | Slot |
 |---|---|
-| Wed Dec 23, 11:00 AM | morning |
 | Mon Dec 28, 7:00 PM | evening |
 | Fri Jan 1, 11:00 AM | morning |
 | Mon Jan 4, 7:00 PM | evening |
@@ -300,4 +297,4 @@ Eligible events: **13** - Skipped: **149**
 - **Y2K Drag Show** - date in the past, phase = Cancelled
 - **🌿 JOTERÍA: La Plant House Edition 🌿** - date in the past
 
-**Total queue entries that would be created: 128**
+**Total queue entries that would be created: 122**
