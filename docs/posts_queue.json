@@ -4395,16 +4395,17 @@
       "scheduled_for_utc": "2026-12-24T19:00:00+00:00",
       "image_url": "https://soynopalero.github.io/Azucar-Social-Pipeline/media/cadence/13835338054_0.jpg",
       "caption": "No controller skills required, no judgment allowed — just your community, some classic games, and a good excuse to talk smack. 🕹️💚 Sunday Smash Down is for the Smash mains, the Mario Kart button-mashers, the ones who swear they're good but haven't picked up a controller since high school. Jayme's running the bracket and keeping it light, friendly, and full of laughs — everybody's welcome at this one, however competitive (or not) you actually are. Bring a friend, bring your Player 2, bring yourself. This is community game night, Azucar style. ❤️‍🔥\n\n📅 Sunday, December 27th — 7PM\n📍 Azucar at Out & About — 327 W Lewis St, Pasco WA\n🎟️ Free Entry\n🔞 21+\n#AzucarPasco #OutAndAbout #CommunityNight #SmashDown #PascoWA #TriCitiesWA #LatinxNightlife",
-      "status": "pending",
+      "status": "posted",
       "created_at": "2026-12-19T02:55:06.727183+00:00",
-      "posted_at": null,
-      "result": null,
+      "posted_at": "2026-12-24T19:31:17.120861+00:00",
+      "result": "Instagram media id: 18226025149357954",
       "campaign": "cadence_sunday_smash_down",
       "monday_event_id": "13835338054",
       "event_date": "2026-12-27",
       "slot": "morning",
       "tier": "marquee",
-      "release_at_utc": "2026-12-24T19:30:00+00:00"
+      "release_at_utc": "2026-12-24T19:30:00+00:00",
+      "permalink": "https://www.instagram.com/p/DhV9YBIGKg0/"
     },
     {
       "id": "20261224_190000_272153",
@@ -4412,16 +4413,17 @@
       "scheduled_for_utc": "2026-12-24T19:00:00+00:00",
       "image_url": "https://soynopalero.github.io/Azucar-Social-Pipeline/media/cadence/13835338054_0.jpg",
       "caption": "No controller skills required, no judgment allowed — just your community, some classic games, and a good excuse to talk smack. 🕹️💚 Sunday Smash Down is for the Smash mains, the Mario Kart button-mashers, the ones who swear they're good but haven't picked up a controller since high school. Jayme's running the bracket and keeping it light, friendly, and full of laughs — everybody's welcome at this one, however competitive (or not) you actually are. Bring a friend, bring your Player 2, bring yourself. This is community game night, Azucar style. ❤️‍🔥\n\n📅 Sunday, December 27th — 7PM\n📍 Azucar at Out & About — 327 W Lewis St, Pasco WA\n🎟️ Free Entry\n🔞 21+\n#AzucarPasco #OutAndAbout #CommunityNight #SmashDown #PascoWA #TriCitiesWA #LatinxNightlife",
-      "status": "pending",
+      "status": "posted",
       "created_at": "2026-12-19T02:55:06.727183+00:00",
-      "posted_at": null,
-      "result": null,
+      "posted_at": "2026-12-24T19:31:02.193983+00:00",
+      "result": "Facebook post id: 1809123177882472",
       "campaign": "cadence_sunday_smash_down",
       "monday_event_id": "13835338054",
       "event_date": "2026-12-27",
       "slot": "morning",
       "tier": "marquee",
-      "release_at_utc": "2026-12-24T19:30:00+00:00"
+      "release_at_utc": "2026-12-24T19:30:00+00:00",
+      "permalink": "https://www.facebook.com/201644454280/posts/1809123211215802"
     },
     {
       "id": "20261228_030000_6ec531",
