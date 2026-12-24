@@ -1,6 +1,6 @@
 # Social cadence - dry-run preview
 
-Generated 2026-12-23 12:59 PST - **nothing posted, queue untouched**
+Generated 2026-12-24 12:58 PST - **nothing posted, queue untouched**
 
 Eligible events: **13** - Skipped: **149**
 
@@ -12,11 +12,10 @@ Eligible events: **13** - Skipped: **149**
 | Thu Dec 24, 7:00 PM | evening |
 
 ## Sunday Smash Down - 2026-12-27  (Marquee)
-2 posts x 2 platforms = **4** queue entries
+1 posts x 2 platforms = **2** queue entries
 
 | When (Pacific) | Slot |
 |---|---|
-| Thu Dec 24, 11:00 AM | morning |
 | Sun Dec 27, 7:00 PM | evening |
 
 ## Wheel of Drag - 2027-01-02  (Marquee)
@@ -95,11 +94,10 @@ Eligible events: **13** - Skipped: **149**
 | Sat Jan 9, 7:00 PM | evening |
 
 ## Lesbians Playing Uno - 2027-01-10  (Marquee)
-6 posts x 2 platforms = **12** queue entries
+5 posts x 2 platforms = **10** queue entries
 
 | When (Pacific) | Slot |
 |---|---|
-| Thu Dec 24, 11:00 AM | morning |
 | Tue Dec 29, 7:00 PM | evening |
 | Sat Jan 2, 11:00 AM | morning |
 | Tue Jan 5, 7:00 PM | evening |
@@ -297,4 +295,4 @@ Eligible events: **13** - Skipped: **149**
 - **Y2K Drag Show** - date in the past, phase = Cancelled
 - **🌿 JOTERÍA: La Plant House Edition 🌿** - date in the past
 
-**Total queue entries that would be created: 122**
+**Total queue entries that would be created: 118**
