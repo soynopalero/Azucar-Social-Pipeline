@@ -4910,16 +4910,17 @@
       "scheduled_for_utc": "2026-12-25T03:00:00+00:00",
       "image_url": "https://soynopalero.github.io/Azucar-Social-Pipeline/media/cadence/13835499833_0.jpg",
       "caption": "🫶 No Christmas Eve plans? No family drama you feel like dealing with? Azúcar's doors are wide open and everybody's invited — no perfect voice required, no fancy outfit needed, just you, a cocktail, and a mic with your name on it eventually. Jose's hosting the whole night, keeping the energy up and the song list rolling till the very last singer drops the mic. This is the spot for the misfits, the extroverts, the shower-singers finally getting their moment. Come as you are, leave as the night's breakout star. 🎤❤️\n\n📅 Thursday, December 24th — Starting at 6PM\n📍 Azucar at Out & About — 327 W Lewis St, Pasco WA\n💵 Free Entry\n🔞 21+\n#AzucarPasco #OutAndAbout #ComeAsYouAre #ChristmasEveKaraoke #LatinxCommunity #PascoWA #TriCitiesWA",
-      "status": "pending",
+      "status": "posted",
       "created_at": "2026-12-19T04:56:36.713078+00:00",
-      "posted_at": null,
-      "result": null,
+      "posted_at": "2026-12-25T04:46:15.820655+00:00",
+      "result": "Instagram media id: 18078612713775130",
       "campaign": "cadence_christmas_eve_kareoke",
       "monday_event_id": "13835499833",
       "event_date": "2026-12-24",
       "slot": "evening",
       "tier": "marquee",
-      "release_at_utc": "2026-12-25T04:41:00+00:00"
+      "release_at_utc": "2026-12-25T04:41:00+00:00",
+      "permalink": "https://www.instagram.com/p/DhW84s_DUB5/"
     },
     {
       "id": "20261225_030000_33ee45",
@@ -4927,16 +4928,17 @@
       "scheduled_for_utc": "2026-12-25T03:00:00+00:00",
       "image_url": "https://soynopalero.github.io/Azucar-Social-Pipeline/media/cadence/13835499833_0.jpg",
       "caption": "🫶 No Christmas Eve plans? No family drama you feel like dealing with? Azúcar's doors are wide open and everybody's invited — no perfect voice required, no fancy outfit needed, just you, a cocktail, and a mic with your name on it eventually. Jose's hosting the whole night, keeping the energy up and the song list rolling till the very last singer drops the mic. This is the spot for the misfits, the extroverts, the shower-singers finally getting their moment. Come as you are, leave as the night's breakout star. 🎤❤️\n\n📅 Thursday, December 24th — Starting at 6PM\n📍 Azucar at Out & About — 327 W Lewis St, Pasco WA\n💵 Free Entry\n🔞 21+\n#AzucarPasco #OutAndAbout #ComeAsYouAre #ChristmasEveKaraoke #LatinxCommunity #PascoWA #TriCitiesWA",
-      "status": "pending",
+      "status": "posted",
       "created_at": "2026-12-19T04:56:36.713078+00:00",
-      "posted_at": null,
-      "result": null,
+      "posted_at": "2026-12-25T04:46:00.246694+00:00",
+      "result": "Facebook post id: 1809527381175385",
       "campaign": "cadence_christmas_eve_kareoke",
       "monday_event_id": "13835499833",
       "event_date": "2026-12-24",
       "slot": "evening",
       "tier": "marquee",
-      "release_at_utc": "2026-12-25T04:41:00+00:00"
+      "release_at_utc": "2026-12-25T04:41:00+00:00",
+      "permalink": "https://www.facebook.com/201644454280/posts/1809527404508716"
     },
     {
       "id": "20261220_190000_dce6ae",
