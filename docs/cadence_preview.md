@@ -1,15 +1,8 @@
 # Social cadence - dry-run preview
 
-Generated 2026-12-24 12:58 PST - **nothing posted, queue untouched**
+Generated 2026-12-25 13:02 PST - **nothing posted, queue untouched**
 
-Eligible events: **13** - Skipped: **149**
-
-## Christmas Eve Kareoke - 2026-12-24  (Marquee)
-1 posts x 2 platforms = **2** queue entries
-
-| When (Pacific) | Slot |
-|---|---|
-| Thu Dec 24, 7:00 PM | evening |
+Eligible events: **12** - Skipped: **150**
 
 ## Sunday Smash Down - 2026-12-27  (Marquee)
 1 posts x 2 platforms = **2** queue entries
@@ -19,11 +12,10 @@ Eligible events: **13** - Skipped: **149**
 | Sun Dec 27, 7:00 PM | evening |
 
 ## Wheel of Drag - 2027-01-02  (Marquee)
-4 posts x 2 platforms = **8** queue entries
+3 posts x 2 platforms = **6** queue entries
 
 | When (Pacific) | Slot |
 |---|---|
-| Fri Dec 25, 11:00 AM | morning |
 | Mon Dec 28, 7:00 PM | evening |
 | Wed Dec 30, 11:00 AM | morning |
 | Sat Jan 2, 7:00 PM | evening |
@@ -178,6 +170,7 @@ Eligible events: **13** - Skipped: **149**
 - **Candy Shop** - date in the past, phase = Cancelled, cadence = Off
 - **Cartoon Chaos Drag Show** - date in the past
 - **Christmas Classics Karaoke** - date in the past
+- **Christmas Eve Kareoke** - date in the past
 - **Christmas Plant Bingo** - date in the past
 - **CrossFaded** - date in the past, no cadence set, no flyer, no price, no description
 - **Dolly Parton; A drag Tribute Night** - date in the past
@@ -295,4 +288,4 @@ Eligible events: **13** - Skipped: **149**
 - **Y2K Drag Show** - date in the past, phase = Cancelled
 - **🌿 JOTERÍA: La Plant House Edition 🌿** - date in the past
 
-**Total queue entries that would be created: 118**
+**Total queue entries that would be created: 114**
