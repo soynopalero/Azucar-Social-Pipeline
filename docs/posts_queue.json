@@ -5789,16 +5789,17 @@
       "scheduled_for_utc": "2026-12-26T03:00:00+00:00",
       "image_url": "https://soynopalero.github.io/Azucar-Social-Pipeline/media/cadence/13835684882_0.jpg",
       "caption": "✨ Lights low, mic hot, glitter somewhere on the floor by 9PM. That's a Wednesday at Azucar when Beah Hazard's running the show. One song it's a stranger belting their heart out, next it's a full drag number stopping the room cold — gasps, cheers, somebody spilling their drink from clapping too hard. The air's thick with perfume, bass, and the kind of energy that makes you forget what day it is. Cash in your pocket for tips, drink in your hand, heart rate climbing. This is the vibe you chase all week. 🎤🍸\n\n📅 Wednesday, January 6th — Starting at 7PM\n📍 Azucar at Out & About — 327 W Lewis St, Pasco WA\n💵 Free Entry\n🔞 21+\n#AzucarPasco #OutAndAbout #DragQueenKaraoke #LatinxNightlife #PascoWA #TriCitiesWA #KaraokeVibes",
-      "status": "pending",
+      "status": "posted",
       "created_at": "2026-12-19T07:20:25.698601+00:00",
-      "posted_at": null,
-      "result": null,
+      "posted_at": "2026-12-26T05:01:13.409606+00:00",
+      "result": "Instagram media id: 18038227922879297",
       "campaign": "cadence_drag_queen_kareoke",
       "monday_event_id": "13835684882",
       "event_date": "2027-01-06",
       "slot": "evening",
       "tier": "marquee",
-      "release_at_utc": "2026-12-26T04:56:00+00:00"
+      "release_at_utc": "2026-12-26T04:56:00+00:00",
+      "permalink": "https://www.instagram.com/p/DhZjZLAFPnt/"
     },
     {
       "id": "20261226_030000_6096cb",
@@ -5806,16 +5807,17 @@
       "scheduled_for_utc": "2026-12-26T03:00:00+00:00",
       "image_url": "https://soynopalero.github.io/Azucar-Social-Pipeline/media/cadence/13835684882_0.jpg",
       "caption": "✨ Lights low, mic hot, glitter somewhere on the floor by 9PM. That's a Wednesday at Azucar when Beah Hazard's running the show. One song it's a stranger belting their heart out, next it's a full drag number stopping the room cold — gasps, cheers, somebody spilling their drink from clapping too hard. The air's thick with perfume, bass, and the kind of energy that makes you forget what day it is. Cash in your pocket for tips, drink in your hand, heart rate climbing. This is the vibe you chase all week. 🎤🍸\n\n📅 Wednesday, January 6th — Starting at 7PM\n📍 Azucar at Out & About — 327 W Lewis St, Pasco WA\n💵 Free Entry\n🔞 21+\n#AzucarPasco #OutAndAbout #DragQueenKaraoke #LatinxNightlife #PascoWA #TriCitiesWA #KaraokeVibes",
-      "status": "pending",
+      "status": "posted",
       "created_at": "2026-12-19T07:20:25.698601+00:00",
-      "posted_at": null,
-      "result": null,
+      "posted_at": "2026-12-26T05:00:58.490052+00:00",
+      "result": "Facebook post id: 1810684297726360",
       "campaign": "cadence_drag_queen_kareoke",
       "monday_event_id": "13835684882",
       "event_date": "2027-01-06",
       "slot": "evening",
       "tier": "marquee",
-      "release_at_utc": "2026-12-26T04:56:00+00:00"
+      "release_at_utc": "2026-12-26T04:56:00+00:00",
+      "permalink": "https://www.facebook.com/201644454280/posts/1810684317726358"
     },
     {
       "id": "20261229_190000_1db340",
