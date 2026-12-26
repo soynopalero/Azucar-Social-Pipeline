@@ -2598,16 +2598,17 @@
       "scheduled_for_utc": "2026-12-26T19:00:00+00:00",
       "image_url": "https://soynopalero.github.io/Azucar-Social-Pipeline/media/cadence/13825179856_0.jpg",
       "caption": "Picture the table: little gold clips, tiny charms scattered everywhere, somebody debating between a cowboy boot and a strawberry for way too long. 🫶 Soft chatter, good music humming in the background, Jayme walking the room helping you bedazzle your masterpiece. It's not loud, it's not rushed — it's the kind of night where you leave your phone down and just make something. By 10PM you've got a carabiner clipped to your bag that's basically a mood board of your whole year. That's the feeling Azucar's cooking up this Sunday. ✨\n\n📅 Sunday, January 3rd — 7PM–10PM\n📍 Azucar at Out & About — 327 W Lewis St, Pasco WA\n💵 $5 Solo / 2-for-1 Online ($2.50 each)\n#AzucarPasco #OutAndAbout #CraftNight #LaPista #PascoWA #TriCities #AzucarVibes",
-      "status": "pending",
+      "status": "posted",
       "created_at": "2026-12-19T02:35:04.367876+00:00",
-      "posted_at": null,
-      "result": null,
+      "posted_at": "2026-12-26T19:16:14.304382+00:00",
+      "result": "Instagram media id: 17919083025588694",
       "campaign": "cadence_build_your_own_carabiner_night",
       "monday_event_id": "13825179856",
       "event_date": "2027-01-03",
       "slot": "morning",
       "tier": "marquee",
-      "release_at_utc": "2026-12-26T19:11:00+00:00"
+      "release_at_utc": "2026-12-26T19:11:00+00:00",
+      "permalink": "https://www.instagram.com/p/DhbFPOsDZB-/"
     },
     {
       "id": "20261226_190000_bbd001",
@@ -2615,16 +2616,17 @@
       "scheduled_for_utc": "2026-12-26T19:00:00+00:00",
       "image_url": "https://soynopalero.github.io/Azucar-Social-Pipeline/media/cadence/13825179856_0.jpg",
       "caption": "Picture the table: little gold clips, tiny charms scattered everywhere, somebody debating between a cowboy boot and a strawberry for way too long. 🫶 Soft chatter, good music humming in the background, Jayme walking the room helping you bedazzle your masterpiece. It's not loud, it's not rushed — it's the kind of night where you leave your phone down and just make something. By 10PM you've got a carabiner clipped to your bag that's basically a mood board of your whole year. That's the feeling Azucar's cooking up this Sunday. ✨\n\n📅 Sunday, January 3rd — 7PM–10PM\n📍 Azucar at Out & About — 327 W Lewis St, Pasco WA\n💵 $5 Solo / 2-for-1 Online ($2.50 each)\n#AzucarPasco #OutAndAbout #CraftNight #LaPista #PascoWA #TriCities #AzucarVibes",
-      "status": "pending",
+      "status": "posted",
       "created_at": "2026-12-19T02:35:04.367876+00:00",
-      "posted_at": null,
-      "result": null,
+      "posted_at": "2026-12-26T19:15:56.783428+00:00",
+      "result": "Facebook post id: 1811395514321905",
       "campaign": "cadence_build_your_own_carabiner_night",
       "monday_event_id": "13825179856",
       "event_date": "2027-01-03",
       "slot": "morning",
       "tier": "marquee",
-      "release_at_utc": "2026-12-26T19:11:00+00:00"
+      "release_at_utc": "2026-12-26T19:11:00+00:00",
+      "permalink": "https://www.facebook.com/201644454280/posts/1811395544321902"
     },
     {
       "id": "20261230_030000_fbdcf6",
