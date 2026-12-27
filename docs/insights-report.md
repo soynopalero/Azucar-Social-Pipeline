@@ -1,12 +1,14 @@
 # Azúcar — real engagement report
 
-_Generated 2026-12-26 10:01 PST by `code/analyze_insights.py`. Numbers come from the Meta Graph API, joined to `posts_queue.json`._
+_Generated 2026-12-27 10:26 PST by `code/analyze_insights.py`. Numbers come from the Meta Graph API, joined to `posts_queue.json`._
 
 ## What this is built on
 
-- **21** published posts with metrics, of 132 marked posted in the queue
-- **1982** Instagram posts and **8597** Facebook posts on file
-- **96** daily account snapshots
+- **13** published posts with metrics, of 96 marked posted in the queue
+- **1985** Instagram posts and **8601** Facebook posts on file
+- **97** daily account snapshots
+
+> ⚠️ **Thin data.** Under 20 matched posts, treat every table below as a direction to check, not a conclusion. The daily snapshots need a few weeks to become useful.
 
 ## 1. Does posting more cost us reach?
 
@@ -14,11 +16,11 @@ The reason we paused. Every published post, labelled with how many posts went ou
 
 | Posts that day (all events) | Posts measured | Median reach | Median eng. rate |
 |---|---:|---:|---:|
-| 1-4 posts | 2 | 534 | 1.8% |
-| 5-9 posts | 8 | 354 (-34%) | 2.0% |
-| 10-19 posts | 11 | 214 (-60%) | 1.1% |
+| 1-4 posts | 1 | 414 | 4.6% |
+| 5-9 posts | 2 | 434 (+5%) | 6.6% |
+| 10-19 posts | 10 | 238 (-43%) | 1.6% |
 
-_Read the first row as the baseline: what a post does on a quiet day. If the busy rows sit well below it, the flyers are eating each other. Based on 2 posts in the quietest bucket._
+_Read the first row as the baseline: what a post does on a quiet day. If the busy rows sit well below it, the flyers are eating each other. Based on 1 posts in the quietest bucket._
 
 ## 2. When are our followers actually online?
 
@@ -43,66 +45,60 @@ _Peak: **19:00**. Current slots are 11:00 and 19:00._
 
 | Platform | Posts | Median reach | Median eng. rate |
 |---|---:|---:|---:|
-| instagram | 21 | 275 | 1.4% |
+| instagram | 13 | 255 | 1.8% |
 
 
 ### Media type
 
 | Media type | Posts | Median reach | Median eng. rate |
 |---|---:|---:|---:|
-| FEED | 21 | 275 | 1.4% |
+| FEED | 13 | 255 | 1.8% |
 
 
 ### Time slot
 
 | Time slot | Posts | Median reach | Median eng. rate |
 |---|---:|---:|---:|
-| evening | 10 | 264 | 1.2% |
-| morning | 6 | 258 | 2.5% |
+| evening | 7 | 283 | 1.8% |
+| morning | 6 | 224 | 2.6% |
 
 
 ### Day of week
 
 | Day of week | Posts | Median reach | Median eng. rate |
 |---|---:|---:|---:|
-| Monday | 5 | 520 | 1.5% |
-| Tuesday | 4 | 302 | 1.8% |
-| Thursday | 4 | 250 | 1.5% |
-| Saturday | 3 | 240 | 0.7% |
+| Tuesday | 3 | 255 | 1.8% |
 
 
 ### Campaign
 
-| Campaign | Posts | Median reach | Median eng. rate |
-|---|---:|---:|---:|
-| cadence_rope_jam | 4 | 460 | 1.4% |
-| cadence_vida_amore_divas_show___red_party | 6 | 290 | 1.4% |
+_Not enough data yet._
 
 
 ## 4. Ten best posts we have ever published
 
 | Reach | Eng. rate | Platform | When | Opening line |
 |---:|---:|---|---|---|
-| 695 | 1.4% | instagram | Dec 07, 19:00 | Feel that? That's anticipation. 🪢✨ |
-| 548 | 1.5% | instagram | Dec 14, 19:00 | Here's what you need to know. 🪢 |
-| 520 | 10.8% | instagram | Dec 21, 11:00 | Brush in hand, barro in your heart. 🎨🟤 Thursday, Jayme & Alejandro are |
-| 408 | 4.7% | instagram | Dec 15, 19:00 | 🚨 SHE'S BACK, HENNY 🚨 RuPaul's Drag Race Season 19 just dropped into t |
-| 372 | 2.2% | instagram | Dec 16, 11:00 | 🚨 ROPE JAM IS COMING 🚨 |
-| 365 | 1.6% | instagram | Dec 08, 13:56 | 🔴 SAVE THE DATE: EL 19 TODO SE PINTA DE ROJO 🔴 Vida Amore Divas Show c |
-| 343 | 1.2% | instagram | Dec 14, 19:00 | ESTE SÁBADO NOS VESTIMOS DE ROJO ❤️‍🔥 Ya casi: Vida Amore Divas Show p |
-| 313 | 2.9% | instagram | Dec 21, 11:00 | ✨ Picture it: twinkle lights bouncing off glassware, a cocktail sweati |
-| 296 | 0.7% | instagram | Dec 10, 19:00 | FALTAN 9 DÍAS Y YA SE SIENTE 🌹🔥 Vida Amore Divas Show trae la Red Part |
-| 284 | 0.7% | instagram | Dec 19, 19:00 | 🚨 ÚLTIMA DEL AÑO Y VIENE EN ROJO 🚨 Azucar se pinta de rojo para cerrar |
+| 543 | 10.5% | instagram | Dec 21, 11:00 | Brush in hand, barro in your heart. 🎨🟤 Thursday, Jayme & Alejandro are |
+| 414 | 4.6% | instagram | Dec 15, 19:00 | 🚨 SHE'S BACK, HENNY 🚨 RuPaul's Drag Race Season 19 just dropped into t |
+| 326 | 2.8% | instagram | Dec 21, 11:00 | ✨ Picture it: twinkle lights bouncing off glassware, a cocktail sweati |
+| 293 | 1.4% | instagram | Dec 20, 19:00 | Mark your calendars, Kings are coming back to Azucar. 👑🔥 Night of King |
+| 286 | 0.7% | instagram | Dec 24, 19:00 | 🫶 No Christmas Eve plans? No family drama you feel like dealing with?  |
+| 283 | 1.8% | instagram | Dec 25, 19:00 | ✨ Lights low, mic hot, glitter somewhere on the floor by 9PM. That's a |
+| 255 | 0.8% | instagram | Dec 22, 19:00 | Picture it: the Lounge glowing green and gold like a loading screen, c |
+| 243 | 0.4% | instagram | Dec 23, 11:00 | Gavel drops. Lights hit. The verdict? You're not ready. ⚖️✨ Picture it |
+| 232 | 3.4% | instagram | Dec 26, 19:00 | Picture it: soft lighting, brushes clinking against paint cups, the sm |
+| 217 | 1.8% | instagram | Dec 22, 19:00 | New year, new charm game. 🔑✨ Jayme's taking over the Lounge for a buil |
 
 ### And the five worst
 
 | Reach | Eng. rate | Platform | When | Opening line |
 |---:|---:|---|---|---|
-| 149 | 1.3% | instagram | Dec 20, 11:00 | 🚨 DRAG QUEEN KARAOKE IS BACK, MIJA. Grab the mic, grab a seat, grab a  |
-| 151 | 6.0% | instagram | Dec 24, 11:00 | No controller skills required, no judgment allowed — just your communi |
-| 193 | 1.6% | instagram | Dec 19, 11:00 | 🚨 ES HOY. ES HOY. ES HOY. 🚨 Esta noche Azucar se pinta de rojo: Vida A |
-| 197 | 2.0% | instagram | Dec 22, 19:00 | New year, new charm game. 🔑✨ Jayme's taking over the Lounge for a buil |
-| 202 | 0.0% | instagram | Dec 23, 11:00 | Gavel drops. Lights hit. The verdict? You're not ready. ⚖️✨ Picture it |
+| 160 | 1.2% | instagram | Dec 20, 11:00 | 🚨 DRAG QUEEN KARAOKE IS BACK, MIJA. Grab the mic, grab a seat, grab a  |
+| 179 | 5.6% | instagram | Dec 24, 11:00 | No controller skills required, no judgment allowed — just your communi |
+| 205 | 2.4% | instagram | Dec 26, 11:00 | Picture the table: little gold clips, tiny charms scattered everywhere |
+| 217 | 1.8% | instagram | Dec 22, 19:00 | New year, new charm game. 🔑✨ Jayme's taking over the Lounge for a buil |
+| 232 | 3.4% | instagram | Dec 26, 19:00 | Picture it: soft lighting, brushes clinking against paint cups, the sm |
 
 ## Metrics this API version no longer returns
 
