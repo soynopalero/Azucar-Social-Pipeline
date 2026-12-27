@@ -1,6 +1,6 @@
 # Social cadence - dry-run preview
 
-Generated 2026-12-26 11:52 PST - **nothing posted, queue untouched**
+Generated 2026-12-27 12:17 PST - **nothing posted, queue untouched**
 
 Eligible events: **12** - Skipped: **150**
 
@@ -40,11 +40,10 @@ Eligible events: **12** - Skipped: **150**
 | Wed Jan 6, 7:00 PM | evening |
 
 ## Paint your own Canterito - 2027-01-07  (Marquee)
-5 posts x 2 platforms = **10** queue entries
+4 posts x 2 platforms = **8** queue entries
 
 | When (Pacific) | Slot |
 |---|---|
-| Sat Dec 26, 7:00 PM | evening |
 | Wed Dec 30, 11:00 AM | morning |
 | Sat Jan 2, 7:00 PM | evening |
 | Mon Jan 4, 11:00 AM | morning |
@@ -95,11 +94,10 @@ Eligible events: **12** - Skipped: **150**
 | Sun Jan 10, 7:00 PM | evening |
 
 ## Wednesday Kareoke - 2027-01-13  (Marquee)
-6 posts x 2 platforms = **12** queue entries
+5 posts x 2 platforms = **10** queue entries
 
 | When (Pacific) | Slot |
 |---|---|
-| Sun Dec 27, 11:00 AM | morning |
 | Fri Jan 1, 7:00 PM | evening |
 | Tue Jan 5, 11:00 AM | morning |
 | Fri Jan 8, 7:00 PM | evening |
@@ -286,4 +284,4 @@ Eligible events: **12** - Skipped: **150**
 - **Y2K Drag Show** - date in the past, phase = Cancelled
 - **🌿 JOTERÍA: La Plant House Edition 🌿** - date in the past
 
-**Total queue entries that would be created: 110**
+**Total queue entries that would be created: 106**
