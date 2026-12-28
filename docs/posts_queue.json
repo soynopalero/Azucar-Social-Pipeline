@@ -2664,16 +2664,17 @@
       "scheduled_for_utc": "2026-12-28T03:00:00+00:00",
       "image_url": "https://soynopalero.github.io/Azucar-Social-Pipeline/media/cadence/13835338054_0.jpg",
       "caption": "Save the date 📌 Sunday Smash Down lands at Azucar's Lounge on Sunday, December 27th, starting 7PM. Smash Bros and Mario Kart on the big screen, Jayme hosting and running the bracket, free entry, zero reasons not to pull up. Bring your own trash talk — that part's on you. Simple night, simple plan: show up, play, talk a little mess, have a good time. That's it, that's the flyer. 🎮\n\n📅 Sunday, December 27th — 7PM\n📍 Azucar at Out & About — 327 W Lewis St, Pasco WA\n🎟️ Free Entry\n🔞 21+\n#AzucarPasco #OutAndAbout #SmashDown #GameNightPasco #PascoWA #TriCitiesWA #FreeEntry",
-      "status": "pending",
+      "status": "posted",
       "created_at": "2026-12-19T02:55:06.727183+00:00",
-      "posted_at": null,
-      "result": null,
+      "posted_at": "2026-12-28T04:46:05.863396+00:00",
+      "result": "Instagram media id: 18159926860463298",
       "campaign": "cadence_sunday_smash_down",
       "monday_event_id": "13835338054",
       "event_date": "2026-12-27",
       "slot": "evening",
       "tier": "marquee",
-      "release_at_utc": "2026-12-28T04:41:00+00:00"
+      "release_at_utc": "2026-12-28T04:41:00+00:00",
+      "permalink": "https://www.instagram.com/p/DherQ6sjpzB/"
     },
     {
       "id": "20261228_030000_3c96ac",
@@ -2681,16 +2682,17 @@
       "scheduled_for_utc": "2026-12-28T03:00:00+00:00",
       "image_url": "https://soynopalero.github.io/Azucar-Social-Pipeline/media/cadence/13835338054_0.jpg",
       "caption": "Save the date 📌 Sunday Smash Down lands at Azucar's Lounge on Sunday, December 27th, starting 7PM. Smash Bros and Mario Kart on the big screen, Jayme hosting and running the bracket, free entry, zero reasons not to pull up. Bring your own trash talk — that part's on you. Simple night, simple plan: show up, play, talk a little mess, have a good time. That's it, that's the flyer. 🎮\n\n📅 Sunday, December 27th — 7PM\n📍 Azucar at Out & About — 327 W Lewis St, Pasco WA\n🎟️ Free Entry\n🔞 21+\n#AzucarPasco #OutAndAbout #SmashDown #GameNightPasco #PascoWA #TriCitiesWA #FreeEntry",
-      "status": "pending",
+      "status": "posted",
       "created_at": "2026-12-19T02:55:06.727183+00:00",
-      "posted_at": null,
-      "result": null,
+      "posted_at": "2026-12-28T04:45:57.562046+00:00",
+      "result": "Facebook post id: 1812885534172903",
       "campaign": "cadence_sunday_smash_down",
       "monday_event_id": "13835338054",
       "event_date": "2026-12-27",
       "slot": "evening",
       "tier": "marquee",
-      "release_at_utc": "2026-12-28T04:41:00+00:00"
+      "release_at_utc": "2026-12-28T04:41:00+00:00",
+      "permalink": "https://www.facebook.com/201644454280/posts/1812885564172900"
     },
     {
       "id": "20261223_190000_bd9867",
