@@ -1,15 +1,14 @@
 # Social cadence - dry-run preview
 
-Generated 2026-12-27 12:17 PST - **nothing posted, queue untouched**
+Generated 2026-12-27 19:13 PST - **nothing posted, queue untouched**
 
-Eligible events: **12** - Skipped: **150**
+Eligible events: **13** - Skipped: **150**
 
 ## Sunday Smash Down - 2026-12-27  (Marquee)
-1 posts x 2 platforms = **2** queue entries
+0 posts x 2 platforms = **0** queue entries
 
 | When (Pacific) | Slot |
 |---|---|
-| Sun Dec 27, 7:00 PM | evening |
 
 ## Wheel of Drag - 2027-01-02  (Marquee)
 3 posts x 2 platforms = **6** queue entries
@@ -50,22 +49,20 @@ Eligible events: **12** - Skipped: **150**
 | Thu Jan 7, 7:00 PM | evening |
 
 ## Rupaul Season 19 Viewing Party - 2027-01-08  (Marquee)
-5 posts x 2 platforms = **10** queue entries
+4 posts x 2 platforms = **8** queue entries
 
 | When (Pacific) | Slot |
 |---|---|
-| Sun Dec 27, 7:00 PM | evening |
 | Thu Dec 31, 11:00 AM | morning |
 | Sun Jan 3, 7:00 PM | evening |
 | Tue Jan 5, 11:00 AM | morning |
 | Fri Jan 8, 7:00 PM | evening |
 
 ## Queer Mix & Mingle - 2027-01-08  (Marquee)
-5 posts x 2 platforms = **10** queue entries
+4 posts x 2 platforms = **8** queue entries
 
 | When (Pacific) | Slot |
 |---|---|
-| Sun Dec 27, 7:00 PM | evening |
 | Thu Dec 31, 11:00 AM | morning |
 | Sun Jan 3, 7:00 PM | evening |
 | Tue Jan 5, 11:00 AM | morning |
@@ -105,6 +102,18 @@ Eligible events: **12** - Skipped: **150**
 | Wed Jan 13, 7:00 PM | evening |
 
 ## Gays N Gameboards - 2027-01-14  (Marquee)
+6 posts x 2 platforms = **12** queue entries
+
+| When (Pacific) | Slot |
+|---|---|
+| Mon Dec 28, 11:00 AM | morning |
+| Sat Jan 2, 7:00 PM | evening |
+| Wed Jan 6, 11:00 AM | morning |
+| Sat Jan 9, 7:00 PM | evening |
+| Mon Jan 11, 11:00 AM | morning |
+| Thu Jan 14, 7:00 PM | evening |
+
+## Bachata Class & Social Dance - 2027-01-14  (Marquee)
 6 posts x 2 platforms = **12** queue entries
 
 | When (Pacific) | Slot |
@@ -284,4 +293,4 @@ Eligible events: **12** - Skipped: **150**
 - **Y2K Drag Show** - date in the past, phase = Cancelled
 - **🌿 JOTERÍA: La Plant House Edition 🌿** - date in the past
 
-**Total queue entries that would be created: 106**
+**Total queue entries that would be created: 112**
