@@ -1,6 +1,20 @@
 {
- "generated_at": "2026-12-28T03:25:39",
+ "generated_at": "2026-12-28T03:28:06",
  "events": [
+  {
+   "item_id": "13876235113",
+   "name": "New Years Bash",
+   "date_iso": "2026-12-31",
+   "date_display": "Dec 31, 2026",
+   "start_time": "9:00 PM",
+   "end_date_display": "Jan 1, 2027",
+   "end_time": "1:00 AM",
+   "location": "327 W Lewis St, Pasco, WA 99301",
+   "description": "Forget the countdown shows on TV — the real one's happening on our Main Floor. DJ Ricochet takes the booth all night long, spinning the beats that'll carry you straight into 2026, no lulls, no filler, just one long set built for dancing.\n\nBeer pong tables are live, drink specials are flowing, and the energy only climbs as midnight gets closer. Grab your crew, claim a table, challenge a stranger to a round — this is the kind of night where everybody ends up dancing with everybody by the time the ball drops.\n\nDress sharp, dress loud, dress however makes you feel like celebrating. Azúcar's throwing the send-off 2025 deserves and the welcome 2026 needs — all night vibes, zero corporate countdown, just music, drinks, and a room full of people ready to bring in the new year right.\n\nDecember 31st, 9PM, Main Floor. See you on the dance floor before the clock strikes twelve.\n\n🗓️ Jueves 31 de diciembre — Show 9:00 PM\n📍 Azúcar at Out & About — 327 W Lewis St, Pasco WA\n🔞 21+ · Cover 5$\n\n🎟️ Tickets: https://www.eventbrite.com/e/new-years-bash-tickets-2008007326969",
+   "eventbrite_url": "https://www.eventbrite.com/e/new-years-bash-tickets-2008007326969",
+   "flyer": "media/fb-kit/13876235113_cover.jpg",
+   "monday_url": "https://nopaleros-org.monday.com/boards/18414182966/pulses/13876235113"
+  },
   {
    "item_id": "13573473287",
    "name": "Magic Hunks",
