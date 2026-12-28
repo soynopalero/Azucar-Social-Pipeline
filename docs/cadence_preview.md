@@ -1,8 +1,8 @@
 # Social cadence - dry-run preview
 
-Generated 2026-12-27 19:28 PST - **nothing posted, queue untouched**
+Generated 2026-12-27 19:51 PST - **nothing posted, queue untouched**
 
-Eligible events: **14** - Skipped: **150**
+Eligible events: **15** - Skipped: **150**
 
 ## Sunday Smash Down - 2026-12-27  (Marquee)
 0 posts x 2 platforms = **0** queue entries
@@ -132,6 +132,19 @@ Eligible events: **14** - Skipped: **150**
 | Sat Jan 9, 7:00 PM | evening |
 | Mon Jan 11, 11:00 AM | morning |
 | Thu Jan 14, 7:00 PM | evening |
+
+## Furanium Fever Neon - 2027-01-22  (Marquee)
+7 posts x 2 platforms = **14** queue entries
+
+| When (Pacific) | Slot |
+|---|---|
+| Tue Dec 29, 7:00 PM | evening |
+| Tue Jan 5, 11:00 AM | morning |
+| Sun Jan 10, 7:00 PM | evening |
+| Thu Jan 14, 11:00 AM | morning |
+| Sun Jan 17, 7:00 PM | evening |
+| Tue Jan 19, 11:00 AM | morning |
+| Fri Jan 22, 7:00 PM | evening |
 
 ## Magic Hunks - 2027-02-19  (Marquee)
 7 posts x 2 platforms = **14** queue entries
@@ -301,4 +314,4 @@ Eligible events: **14** - Skipped: **150**
 - **Y2K Drag Show** - date in the past, phase = Cancelled
 - **🌿 JOTERÍA: La Plant House Edition 🌿** - date in the past
 
-**Total queue entries that would be created: 116**
+**Total queue entries that would be created: 130**
