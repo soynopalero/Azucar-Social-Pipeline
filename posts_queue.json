@@ -6178,7 +6178,8 @@
       "monday_event_id": "13876261944",
       "event_date": "2027-01-24",
       "slot": "evening",
-      "tier": "marquee"
+      "tier": "marquee",
+      "release_at_utc": "2027-01-13T03:30:00+00:00"
     },
     {
       "id": "20270113_030000_9ac002",
@@ -6194,7 +6195,8 @@
       "monday_event_id": "13876261944",
       "event_date": "2027-01-24",
       "slot": "evening",
-      "tier": "marquee"
+      "tier": "marquee",
+      "release_at_utc": "2027-01-13T03:30:00+00:00"
     },
     {
       "id": "20270116_190000_1d8b64",
@@ -6210,7 +6212,8 @@
       "monday_event_id": "13876261944",
       "event_date": "2027-01-24",
       "slot": "morning",
-      "tier": "marquee"
+      "tier": "marquee",
+      "release_at_utc": "2027-01-16T19:59:00+00:00"
     },
     {
       "id": "20270116_190000_d77328",
@@ -6226,7 +6229,8 @@
       "monday_event_id": "13876261944",
       "event_date": "2027-01-24",
       "slot": "morning",
-      "tier": "marquee"
+      "tier": "marquee",
+      "release_at_utc": "2027-01-16T19:59:00+00:00"
     },
     {
       "id": "20270120_030000_6d3acd",
@@ -6242,7 +6246,8 @@
       "monday_event_id": "13876261944",
       "event_date": "2027-01-24",
       "slot": "evening",
-      "tier": "marquee"
+      "tier": "marquee",
+      "release_at_utc": "2027-01-20T03:20:00+00:00"
     },
     {
       "id": "20270120_030000_7b5a0a",
@@ -6258,7 +6263,8 @@
       "monday_event_id": "13876261944",
       "event_date": "2027-01-24",
       "slot": "evening",
-      "tier": "marquee"
+      "tier": "marquee",
+      "release_at_utc": "2027-01-20T03:20:00+00:00"
     },
     {
       "id": "20270121_190000_362476",
@@ -6274,7 +6280,8 @@
       "monday_event_id": "13876261944",
       "event_date": "2027-01-24",
       "slot": "morning",
-      "tier": "marquee"
+      "tier": "marquee",
+      "release_at_utc": "2027-01-21T20:04:00+00:00"
     },
     {
       "id": "20270121_190000_71fe31",
@@ -6290,7 +6297,8 @@
       "monday_event_id": "13876261944",
       "event_date": "2027-01-24",
       "slot": "morning",
-      "tier": "marquee"
+      "tier": "marquee",
+      "release_at_utc": "2027-01-21T20:04:00+00:00"
     },
     {
       "id": "20270125_030000_ec106e",
@@ -6306,7 +6314,8 @@
       "monday_event_id": "13876261944",
       "event_date": "2027-01-24",
       "slot": "evening",
-      "tier": "marquee"
+      "tier": "marquee",
+      "release_at_utc": "2027-01-25T04:46:00+00:00"
     },
     {
       "id": "20270125_030000_8cb6a6",
@@ -6322,7 +6331,8 @@
       "monday_event_id": "13876261944",
       "event_date": "2027-01-24",
       "slot": "evening",
-      "tier": "marquee"
+      "tier": "marquee",
+      "release_at_utc": "2027-01-25T04:46:00+00:00"
     },
     {
       "id": "20270102_190000_db9ec9",
@@ -6339,7 +6349,8 @@
       "monday_event_id": "13876261944",
       "event_date": "2027-01-24",
       "slot": "morning",
-      "tier": "marquee"
+      "tier": "marquee",
+      "release_at_utc": "2027-01-02T21:39:00+00:00"
     },
     {
       "id": "20270102_190000_4d198b",
@@ -6356,7 +6367,8 @@
       "monday_event_id": "13876261944",
       "event_date": "2027-01-24",
       "slot": "morning",
-      "tier": "marquee"
+      "tier": "marquee",
+      "release_at_utc": "2027-01-02T21:39:00+00:00"
     },
     {
       "id": "20270109_190000_df8ea0",
@@ -6373,7 +6385,8 @@
       "monday_event_id": "13876261944",
       "event_date": "2027-01-24",
       "slot": "morning",
-      "tier": "marquee"
+      "tier": "marquee",
+      "release_at_utc": "2027-01-10T03:04:00+00:00"
     },
     {
       "id": "20270109_190000_009f71",
@@ -6390,7 +6403,8 @@
       "monday_event_id": "13876261944",
       "event_date": "2027-01-24",
       "slot": "morning",
-      "tier": "marquee"
+      "tier": "marquee",
+      "release_at_utc": "2027-01-10T03:04:00+00:00"
     },
     {
       "id": "20270113_190000_2122bd",
@@ -6407,7 +6421,8 @@
       "monday_event_id": "13876261944",
       "event_date": "2027-01-24",
       "slot": "morning",
-      "tier": "marquee"
+      "tier": "marquee",
+      "release_at_utc": "2027-01-14T03:16:00+00:00"
     },
     {
       "id": "20270113_190000_cd71e8",
@@ -6424,7 +6439,8 @@
       "monday_event_id": "13876261944",
       "event_date": "2027-01-24",
       "slot": "morning",
-      "tier": "marquee"
+      "tier": "marquee",
+      "release_at_utc": "2027-01-14T03:16:00+00:00"
     },
     {
       "id": "20270115_190000_fb6bbc",
@@ -6441,7 +6457,8 @@
       "monday_event_id": "13876261944",
       "event_date": "2027-01-24",
       "slot": "morning",
-      "tier": "marquee"
+      "tier": "marquee",
+      "release_at_utc": "2027-01-15T19:42:00+00:00"
     },
     {
       "id": "20270115_190000_99bbf7",
@@ -6458,7 +6475,8 @@
       "monday_event_id": "13876261944",
       "event_date": "2027-01-24",
       "slot": "morning",
-      "tier": "marquee"
+      "tier": "marquee",
+      "release_at_utc": "2027-01-15T19:42:00+00:00"
     },
     {
       "id": "20270120_190000_e3cf26",
@@ -6475,7 +6493,8 @@
       "monday_event_id": "13876261944",
       "event_date": "2027-01-24",
       "slot": "morning",
-      "tier": "marquee"
+      "tier": "marquee",
+      "release_at_utc": "2027-01-21T02:48:00+00:00"
     },
     {
       "id": "20270120_190000_51946f",
@@ -6492,7 +6511,8 @@
       "monday_event_id": "13876261944",
       "event_date": "2027-01-24",
       "slot": "morning",
-      "tier": "marquee"
+      "tier": "marquee",
+      "release_at_utc": "2027-01-21T02:48:00+00:00"
     },
     {
       "id": "20270122_190000_f1994a",
@@ -6509,7 +6529,8 @@
       "monday_event_id": "13876261944",
       "event_date": "2027-01-24",
       "slot": "morning",
-      "tier": "marquee"
+      "tier": "marquee",
+      "release_at_utc": "2027-01-23T02:48:00+00:00"
     },
     {
       "id": "20270122_190000_9df704",
@@ -6526,7 +6547,8 @@
       "monday_event_id": "13876261944",
       "event_date": "2027-01-24",
       "slot": "morning",
-      "tier": "marquee"
+      "tier": "marquee",
+      "release_at_utc": "2027-01-23T02:48:00+00:00"
     },
     {
       "id": "20270123_190000_52f53c",
@@ -6543,7 +6565,8 @@
       "monday_event_id": "13876261944",
       "event_date": "2027-01-24",
       "slot": "morning",
-      "tier": "marquee"
+      "tier": "marquee",
+      "release_at_utc": "2027-01-23T20:04:00+00:00"
     },
     {
       "id": "20270123_190000_7de988",
@@ -6560,7 +6583,8 @@
       "monday_event_id": "13876261944",
       "event_date": "2027-01-24",
       "slot": "morning",
-      "tier": "marquee"
+      "tier": "marquee",
+      "release_at_utc": "2027-01-23T20:04:00+00:00"
     },
     {
       "id": "20270124_190000_dafc3b",
@@ -6577,7 +6601,8 @@
       "monday_event_id": "13876261944",
       "event_date": "2027-01-24",
       "slot": "morning",
-      "tier": "marquee"
+      "tier": "marquee",
+      "release_at_utc": "2027-01-25T03:17:00+00:00"
     },
     {
       "id": "20270124_190000_651d82",
@@ -6594,7 +6619,8 @@
       "monday_event_id": "13876261944",
       "event_date": "2027-01-24",
       "slot": "morning",
-      "tier": "marquee"
+      "tier": "marquee",
+      "release_at_utc": "2027-01-25T03:17:00+00:00"
     }
   ]
 }
