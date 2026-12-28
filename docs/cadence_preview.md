@@ -1,8 +1,8 @@
 # Social cadence - dry-run preview
 
-Generated 2026-12-27 19:52 PST - **nothing posted, queue untouched**
+Generated 2026-12-27 20:02 PST - **nothing posted, queue untouched**
 
-Eligible events: **15** - Skipped: **150**
+Eligible events: **16** - Skipped: **150**
 
 ## Sunday Smash Down - 2026-12-27  (Marquee)
 0 posts x 2 platforms = **0** queue entries
@@ -145,6 +145,19 @@ Eligible events: **15** - Skipped: **150**
 | Sun Jan 17, 7:00 PM | evening |
 | Tue Jan 19, 11:00 AM | morning |
 | Fri Jan 22, 7:00 PM | evening |
+
+## Puddlezz Playland The Freak Show Drag Show - 2027-01-24  (Marquee)
+7 posts x 2 platforms = **14** queue entries
+
+| When (Pacific) | Slot |
+|---|---|
+| Thu Dec 31, 7:00 PM | evening |
+| Thu Jan 7, 11:00 AM | morning |
+| Tue Jan 12, 7:00 PM | evening |
+| Sat Jan 16, 11:00 AM | morning |
+| Tue Jan 19, 7:00 PM | evening |
+| Thu Jan 21, 11:00 AM | morning |
+| Sun Jan 24, 7:00 PM | evening |
 
 ## Magic Hunks - 2027-02-19  (Marquee)
 7 posts x 2 platforms = **14** queue entries
@@ -314,4 +327,4 @@ Eligible events: **15** - Skipped: **150**
 - **Y2K Drag Show** - date in the past, phase = Cancelled
 - **🌿 JOTERÍA: La Plant House Edition 🌿** - date in the past
 
-**Total queue entries that would be created: 130**
+**Total queue entries that would be created: 144**
