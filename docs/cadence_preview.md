@@ -1,14 +1,22 @@
 # Social cadence - dry-run preview
 
-Generated 2026-12-27 19:18 PST - **nothing posted, queue untouched**
+Generated 2026-12-27 19:27 PST - **nothing posted, queue untouched**
 
-Eligible events: **13** - Skipped: **150**
+Eligible events: **14** - Skipped: **150**
 
 ## Sunday Smash Down - 2026-12-27  (Marquee)
 0 posts x 2 platforms = **0** queue entries
 
 | When (Pacific) | Slot |
 |---|---|
+
+## New Years Bash - 2026-12-31  (Marquee)
+2 posts x 2 platforms = **4** queue entries
+
+| When (Pacific) | Slot |
+|---|---|
+| Mon Dec 28, 11:00 AM | morning |
+| Thu Dec 31, 7:00 PM | evening |
 
 ## Wheel of Drag - 2027-01-02  (Marquee)
 3 posts x 2 platforms = **6** queue entries
@@ -293,4 +301,4 @@ Eligible events: **13** - Skipped: **150**
 - **Y2K Drag Show** - date in the past, phase = Cancelled
 - **🌿 JOTERÍA: La Plant House Edition 🌿** - date in the past
 
-**Total queue entries that would be created: 112**
+**Total queue entries that would be created: 116**
