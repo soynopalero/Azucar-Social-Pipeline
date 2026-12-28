@@ -1034,16 +1034,17 @@
       "scheduled_for_utc": "2026-12-28T03:00:00+00:00",
       "image_url": "https://soynopalero.github.io/Azucar-Social-Pipeline/media/cadence/13722608339_0.jpg",
       "caption": "Come as you are, leave as part of the family 💖 Drag Race church doesn't care what you're wearing or who you came with — grab a seat, grab a drink, and get loud about your favorite queen's lip sync. Jayme's hosting, the episode's rolling, and the surprise local queens keep everybody guessing who's gonna sashay in next. This is the room where strangers bond over a shady confessional and leave texting each other about next week's episode. No judgment, no pressure, just a community that shows up every single Friday because the werk room called and we answered. Bring your person, bring your whole group, or come solo — somebody's saving you a seat. 🌈🙌\n\n📅 Friday, January 8, 2027 — Specials start 8PM\n📍 Azucar at Out & About — 327 W Lewis St, Pasco WA\n🎟️ Free Entry\n#AzucarPasco #OutAndAbout #LatinxCommunity #DragRaceViewingParty #ComeAsYouAre #PascoWA #TriCitiesWA #EveryFriday",
-      "status": "pending",
+      "status": "posted",
       "created_at": "2026-12-05T07:10:58.784361+00:00",
-      "posted_at": null,
-      "result": null,
+      "posted_at": "2026-12-28T03:11:14.112773+00:00",
+      "result": "Instagram media id: 18040533059665778",
       "campaign": "cadence_rupaul_season_19_viewing_party",
       "monday_event_id": "13722608339",
       "event_date": "2027-01-08",
       "slot": "evening",
       "tier": "marquee",
-      "release_at_utc": "2026-12-28T03:07:00+00:00"
+      "release_at_utc": "2026-12-28T03:07:00+00:00",
+      "permalink": "https://www.instagram.com/p/DhegZYxjqx2/"
     },
     {
       "id": "20261228_030000_5edc20",
@@ -1051,16 +1052,17 @@
       "scheduled_for_utc": "2026-12-28T03:00:00+00:00",
       "image_url": "https://soynopalero.github.io/Azucar-Social-Pipeline/media/cadence/13722608339_0.jpg",
       "caption": "Come as you are, leave as part of the family 💖 Drag Race church doesn't care what you're wearing or who you came with — grab a seat, grab a drink, and get loud about your favorite queen's lip sync. Jayme's hosting, the episode's rolling, and the surprise local queens keep everybody guessing who's gonna sashay in next. This is the room where strangers bond over a shady confessional and leave texting each other about next week's episode. No judgment, no pressure, just a community that shows up every single Friday because the werk room called and we answered. Bring your person, bring your whole group, or come solo — somebody's saving you a seat. 🌈🙌\n\n📅 Friday, January 8, 2027 — Specials start 8PM\n📍 Azucar at Out & About — 327 W Lewis St, Pasco WA\n🎟️ Free Entry\n#AzucarPasco #OutAndAbout #LatinxCommunity #DragRaceViewingParty #ComeAsYouAre #PascoWA #TriCitiesWA #EveryFriday",
-      "status": "pending",
+      "status": "posted",
       "created_at": "2026-12-05T07:10:58.784361+00:00",
-      "posted_at": null,
-      "result": null,
+      "posted_at": "2026-12-28T03:10:59.056882+00:00",
+      "result": "Facebook post id: 1812818544179602",
       "campaign": "cadence_rupaul_season_19_viewing_party",
       "monday_event_id": "13722608339",
       "event_date": "2027-01-08",
       "slot": "evening",
       "tier": "marquee",
-      "release_at_utc": "2026-12-28T03:07:00+00:00"
+      "release_at_utc": "2026-12-28T03:07:00+00:00",
+      "permalink": "https://www.facebook.com/201644454280/posts/1812818570846266"
     },
     {
       "id": "20261231_190000_40bbb8",
