@@ -93,6 +93,23 @@ events, bot intake) rotates exactly as before. Telegram labels the week and
 day variants when it sends them for approval. Captions also never name the
 room — "Azúcar", or "la pista" for the floor.
 
+### Every post states the age
+
+The board's **Age** column is the only source for it (since 2026-12-29). The
+engine hands the age to the caption writer, then checks the result itself: a
+caption with no age gets the line added above the hashtags (`🔞 21+`, `🔞 18+`,
+`🔞 18+ until 11PM`, `👪 All Ages`), and a caption that gives a different age
+to get in — on its own line or in a sentence ("this is 21+ only") — is
+corrected to the board's. An age about drinking ("21+ to drink") is left as
+written. Every run also sweeps the pending feed posts already
+in the queue, so changing Age on the board fixes what is scheduled. Posts that
+already went out are not touched. An event with no Age set is not drafted — it
+shows under "Skipped" in the preview as `no age set`.
+
+Before this the engine never read the column, so captions only carried an age
+when the model guessed one, and it sometimes guessed wrong (an 18+ show went
+out as 21+). Stories have no caption: there the age has to be on the flyer.
+
 ### Stories
 
 Every event that isn't Off gets stories, queued by the same daily engine run
