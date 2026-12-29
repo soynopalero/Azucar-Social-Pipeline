@@ -1,21 +1,14 @@
 # Social cadence - dry-run preview
 
-Generated 2026-12-27 20:25 PST - **nothing posted, queue untouched**
+Generated 2026-12-28 16:23 PST - **nothing posted, queue untouched**
 
-Eligible events: **16** - Skipped: **150**
-
-## Sunday Smash Down - 2026-12-27  (Marquee)
-0 posts x 2 platforms = **0** queue entries
-
-| When (Pacific) | Slot |
-|---|---|
+Eligible events: **15** - Skipped: **151**
 
 ## New Years Bash - 2026-12-31  (Marquee)
-2 posts x 2 platforms = **4** queue entries
+1 posts x 2 platforms = **2** queue entries
 
 | When (Pacific) | Slot |
 |---|---|
-| Mon Dec 28, 11:00 AM | morning |
 | Thu Dec 31, 7:00 PM | evening |
 
 ## Wheel of Drag - 2027-01-02  (Marquee)
@@ -110,11 +103,10 @@ Eligible events: **16** - Skipped: **150**
 | Wed Jan 13, 7:00 PM | evening |
 
 ## Gays N Gameboards - 2027-01-14  (Marquee)
-6 posts x 2 platforms = **12** queue entries
+5 posts x 2 platforms = **10** queue entries
 
 | When (Pacific) | Slot |
 |---|---|
-| Mon Dec 28, 11:00 AM | morning |
 | Sat Jan 2, 7:00 PM | evening |
 | Wed Jan 6, 11:00 AM | morning |
 | Sat Jan 9, 7:00 PM | evening |
@@ -122,11 +114,10 @@ Eligible events: **16** - Skipped: **150**
 | Thu Jan 14, 7:00 PM | evening |
 
 ## Bachata Class & Social Dance - 2027-01-14  (Marquee)
-6 posts x 2 platforms = **12** queue entries
+5 posts x 2 platforms = **10** queue entries
 
 | When (Pacific) | Slot |
 |---|---|
-| Mon Dec 28, 11:00 AM | morning |
 | Sat Jan 2, 7:00 PM | evening |
 | Wed Jan 6, 11:00 AM | morning |
 | Sat Jan 9, 7:00 PM | evening |
@@ -305,6 +296,7 @@ Eligible events: **16** - Skipped: **150**
 - **Spring into frienship; Diamond Art night** - date in the past, phase = Completed, no cadence set, no flyer, no price, no description
 - **Stuff Your Bass** - date in the past
 - **Sunday Smash Down** - date in the past
+- **Sunday Smash Down** - date in the past
 - **Teen Heart Throb: An All Kings Drag Show** - date in the past
 - **Testing for your life** - date in the past, phase = Cancelled, tier 'every week' — covered by the weekly round-up
 - **Testing out the name** - date in the past, tier 'every week' — covered by the weekly round-up, no flyer
@@ -327,4 +319,4 @@ Eligible events: **16** - Skipped: **150**
 - **Y2K Drag Show** - date in the past, phase = Cancelled
 - **🌿 JOTERÍA: La Plant House Edition 🌿** - date in the past
 
-**Total queue entries that would be created: 144**
+**Total queue entries that would be created: 138**
