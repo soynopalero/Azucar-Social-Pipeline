@@ -79,6 +79,7 @@ COL_CREATED_BY     = "text_mm4wnp8g"        # Telegram chat id of the event's cr
 COL_LANGUAGE       = "dropdown_mm4z9x97"    # Caption Language: English/Spanish/Bilingual (empty = English)
 COL_CAMPAIGN_NOTES = "long_text_mm52r831"   # performer stories/context from the bot's /update flow
 COL_CAPTION_FEEDBACK = "long_text_mm53rtrx" # one-shot revision notes from the Redraft prompt (cleared after use)
+COL_AGE            = "color_mm4p6jsr"       # Age restriction: All Ages / 18+ / 21+ / 18+ until 11pm
 
 HIDDEN_PHASES = {"Cancelled", "Completed"}
 # Caption roles: "general" rotates through the lead-up weeks, "week" posts in
@@ -270,6 +271,8 @@ def parse_item(item):
 
     lang_c = cv.get(COL_LANGUAGE) or {}
     language = (lang_c.get("text") or "").strip().lower() or "english"
+    age_c = cv.get(COL_AGE) or {}
+    age = (age_c.get("label") or age_c.get("text") or "").strip() or None
 
     return {
         "id": item["id"],
@@ -288,6 +291,7 @@ def parse_item(item):
         "created_by": (txt(COL_CREATED_BY) or "").strip() or None,
         "flyer_assets": flyer_assets,
         "language": language,
+        "age": age,
     }
 
 
@@ -343,6 +347,10 @@ def eligibility(e, today):
         reasons.append("no price")
     if not e["description"]:
         reasons.append("no description")
+    if not e.get("age"):
+        # Every event post states the age (see "Age ground truth" below), so a
+        # campaign is not drafted until the board says what it is.
+        reasons.append("no age set")
     return reasons
 
 
@@ -445,6 +453,161 @@ def fix_weekdays(text, date_iso):
     return text
 
 
+# ---------- Age ground truth ----------
+# Same rule as the weekday: the model does not decide whether the age shows up.
+# Until 2026-12-29 the engine never read the board's Age column, so the
+# prompt's "an age line if age is given" never fired, and a caption carried
+# the age only when the model happened to lift it from the description or the
+# flyer. Paint your own Canterito (21+) went out with no age on any variant.
+# Every event post states the age (owner's call, 2026-12-29: it is public), so
+# code reads the column, hands it to the model, and stamps the line onto any
+# caption that still comes back without it.
+AGE_LINES = {
+    "all ages": "👪 All Ages",
+    "18+": "🔞 18+",
+    "21+": "🔞 21+",
+    "18+ until 11pm": "🔞 18+ until 11PM",
+}
+# What counts as a caption already saying it, per board label.
+_AGE_SAID = {
+    "all ages": r"all[\s-]*ages|todas las edades",
+    "18+": r"(?<!\d)18\s*\+",
+    "21+": r"(?<!\d)21\s*\+",
+    "18+ until 11pm": r"(?<!\d)18\s*\+[^\n]{0,24}11\s*(?::00)?\s*p\.?\s*m",
+}
+_ANY_AGE = r"(?<!\d)(?:18|21)\s*\+|all[\s-]*ages|todas las edades"
+# What may sit beside the age on a line that is still nothing but an age.
+_AGE_ONLY_REST = r"(?:[\W_]|only|until|after|ages?|11\s*(?::00)?\s*p\.?\s*m\.?)*"
+
+
+def _age_key(age):
+    return " ".join(str(age or "").strip().lower().split())
+
+
+def age_line(age):
+    """Board Age label -> the line a caption carries, or None when unset."""
+    key = _age_key(age)
+    if not key:
+        return None
+    return AGE_LINES.get(key) or f"Ages: {str(age).strip()}"
+
+
+# Words that make a second age about the bar, not the door: "18+ to party,
+# 21+ to drink" is true and stays as written.
+_AGE_DRINK = r"drink|\bbar\b|alcohol|cocktail|booze|liquor|wristband|beber|tomar|bebida|trago"
+_AGE_SPLIT = r"\s*(?:until|till?|hasta|after|before|despu[eé]s)\b"
+
+
+def _door_ages(text, wrong, keep_split=False):
+    """Spans where a caption gives `wrong` ("18" or "21") as the age to get in."""
+    import re
+    spans = []
+    for m in re.finditer(r"(?<!\d)" + wrong + r"\s*\+", text):
+        start = text.rfind("\n", 0, m.start()) + 1
+        end = text.find("\n", m.end())
+        end = len(text) if end < 0 else end
+        before = text[max(start, m.start() - 18):m.start()]
+        after = text[m.end():min(end, m.end() + 16)]
+        if re.search(_AGE_DRINK, before + " | " + after, re.I):
+            continue
+        if not keep_split and re.match(_AGE_SPLIT, after, re.I):
+            continue
+        spans.append(m.span())
+    return spans
+
+
+def fix_wrong_age(text, age):
+    """An 18+ night never says "this is 21+ only", nor a 21+ night "18+ welcome".
+
+    The Hour of Slay and Judgment (18+ on the board) was drafted before the
+    engine read the Age column: the model guessed 21+ and wrote it into the
+    sentences as well as the info line. Stamping the right line under a
+    sentence that says the opposite would be worse than either. Only the two
+    plain door ages are swapped; an age that is about drinking is left alone."""
+    key = _age_key(age)
+    if key not in ("18+", "21+") or not text:
+        return text
+    for a, b in reversed(_door_ages(text, "21" if key == "18+" else "18")):
+        text = text[:a] + key + text[b:]
+    return text
+
+
+def age_conflicts(text, age):
+    """Door ages a caption still gives that are not the board's — for the log."""
+    others = {"18+": ["21"], "21+": ["18"], "all ages": ["18", "21"]}.get(_age_key(age), [])
+    return [w + "+" for w in others if _door_ages(text or "", w, keep_split=True)]
+
+
+def ensure_age_line(text, age):
+    """Make sure a caption states the event's age, and no other.
+
+    A caption that already says it is returned untouched. A line that is
+    nothing but an age and says a DIFFERENT one (the board changed after the
+    draft) is replaced. Otherwise the line goes into the info block, right
+    above the hashtags — date, place, price, age, hashtags."""
+    import re
+    line = age_line(age)
+    if not line or not (text or "").strip():
+        return text
+    text = fix_wrong_age(text, age)
+    said = _AGE_SAID.get(_age_key(age)) or re.escape(str(age).strip())
+    if re.search(said, text, re.I):
+        return text
+
+    lines = text.split("\n")
+    for i, l in enumerate(lines):
+        s = l.strip()
+        # Only a line that is purely an age ("🔞 18+", "18+ until 11PM"). A
+        # line that says more ("21+ to drink", "$20 cover • 21+") is left be.
+        if (len(s) <= 40 and re.search(_ANY_AGE, s, re.I)
+                and re.fullmatch(_AGE_ONLY_REST, re.sub(_ANY_AGE, "", s, flags=re.I), re.I)):
+            lines[i] = line
+            return "\n".join(lines)
+
+    end = len(lines)
+    while end > 0 and not lines[end - 1].strip():
+        end -= 1
+    first_tag = end
+    while first_tag > 0 and lines[first_tag - 1].lstrip().startswith("#"):
+        first_tag -= 1
+    if first_tag < end:
+        # Trailing hashtag line(s): the age sits directly above them, and above
+        # any blank line that separates them from the rest of the info block.
+        at = first_tag
+        while at > 0 and not lines[at - 1].strip():
+            at -= 1
+        lines.insert(at, line)
+    else:
+        lines.insert(end, line)
+    return "\n".join(lines)
+
+
+def stamp_age_lines(posts, events):
+    """Every pending feed post of a board event states that event's age.
+
+    Catches what the draft-time stamp cannot: campaigns queued before the
+    engine read the Age column, captions edited by hand in the Post Manager,
+    and an Age changed on the board after the campaign was queued. Posted
+    entries are history and stay as they went out; stories carry no caption
+    (the age has to be on the flyer itself); posts with no board event are
+    left alone. Mutates in place, returns the number of captions changed."""
+    ages = {e["id"]: e.get("age") for e in events}
+    changed = 0
+    for p in posts:
+        if p.get("status") != "pending" or p.get("format") == "story" or not p.get("caption"):
+            continue
+        age = ages.get(p.get("monday_event_id"))
+        fixed = ensure_age_line(p["caption"], age)
+        if fixed != p["caption"]:
+            p["caption"] = fixed
+            changed += 1
+        left = age_conflicts(fixed, age)
+        if left:
+            print(f"  WARNING age: post {p.get('id')} still says {', '.join(left)} "
+                  f"but the board says {age} - check that caption")
+    return changed
+
+
 # ---------- Grounding: caption history + runbooks (local repo files) ----------
 def _name_tokens(name):
     import re
@@ -530,7 +693,7 @@ GROUNDING — hard rules:
 - Use ONLY performer names, hosts, times, and facts that appear in the event details, the flyer image(s), the past captions, or the runbook provided. NEVER invent names, guests, specials, or details. If you don't know who's performing, hype the night without naming anyone.{weekday}
 - NEVER use the words "nightclub", "queer", or "gay" (positioning constraints). Say "Latinx" when referencing community.
 - Don't name the room inside the venue (Main Floor, Ranchero Room, Lounge, Patio) unless the event details make the room the point. Say "Azucar", or "la pista" for the dance floor.
-- Every caption ends with, on separate lines: a date/time line, "📍 Azucar at Out & About — 327 W Lewis St, Pasco WA", a price line, an age line if age is given, then 6-10 hashtags including #AzucarPasco and #OutAndAbout.
+- Every caption ends with, on separate lines: a date/time line, "📍 Azucar at Out & About — 327 W Lewis St, Pasco WA", a price line, an age line, then 6-10 hashtags including #AzucarPasco and #OutAndAbout. The age line is REQUIRED on every caption whenever the event details give an Age: write exactly that age and never guess a different one — "🔞 21+", "🔞 18+", "🔞 18+ until 11PM" or "👪 All Ages".
 
 Output ONLY a JSON array of objects, each {{"flyer": <image number, 1-based>{role_key}, "caption": "<caption text>"}}.{roles} No preamble, no code fences."""
 
@@ -595,7 +758,8 @@ def draft_captions(e, n=4):
         )
     user += (
         f"Event: {e['name']}\nDate: {e['date']}" + (f" ({weekday_en})" if weekday_en else "") + "\n"
-        f"Description: {e['description']}\nPrice: {e['price']}"
+        f"Description: {e['description']}\nPrice: {e['price']}\n"
+        f"Age: {e.get('age') or '(not set)'}"
     )
     if e.get("campaign_notes"):
         user += ("\n\nCampaign notes from the venue (REAL facts about the performers/night — "
@@ -647,6 +811,10 @@ def draft_captions(e, n=4):
         print(f"  model output had no caption array (attempt {attempt}); it began: {text[:300]!r}")
     if not caps:
         raise RuntimeError(f"model returned no captions after retry; output began: {text[:200]!r}")
+    # The model is asked for the age line; code makes sure it is there, so the
+    # set that goes to Telegram for approval already reads the way it will post.
+    for c in caps:
+        c["caption"] = ensure_age_line(c["caption"], e.get("age"))
     return caps[:n]
 
 
@@ -866,7 +1034,9 @@ def enqueue_event(e, captions, now):
                 "platform": platform,
                 "scheduled_for_utc": utc.isoformat(),
                 "image_url": _paired_image(assigned[i], image_urls, i),
-                "caption": _caption_text(assigned[i]),
+                # Stamped here too: sets approved before the engine read the
+                # Age column, and the bot's intake captions, never had it.
+                "caption": ensure_age_line(_caption_text(assigned[i]), e.get("age")),
                 "status": "pending",
                 "created_at": created,
                 "posted_at": None,
@@ -1129,6 +1299,11 @@ def run_stories(events, today, now):
     withdrawn = len(gone)
     for p in gone:
         print(f"  withdrawn: {p.get('platform')} {p.get('format') or 'feed'} {p.get('scheduled_for_utc', '')[:16]} ({p.get('campaign')})")
+    # Not a story job, but this is the one pass that walks the whole queue on
+    # every run: make sure each pending feed post states its event's age.
+    aged = stamp_age_lines(queue["posts"], events)
+    if aged:
+        print(f"• age line added to {aged} pending feed caption(s)")
     have = {(p.get("monday_event_id"), p.get("scheduled_for_utc"), p.get("platform"))
             for p in queue["posts"] if p.get("format") == "story"}
 
@@ -1184,7 +1359,7 @@ def run_stories(events, today, now):
     if capped:
         days = sorted({p.get("scheduled_for_utc", "")[:10] for p in capped})
         print(f"• story cap {STORY_CAP}/day/platform: dropped {len(capped)} entries on {', '.join(days)}")
-    if added or withdrawn or dupes or capped:
+    if added or withdrawn or dupes or capped or aged:
         qu.save_queue(queue)
     print(f"stories: {added} added, {withdrawn} withdrawn, {len(dupes)} duplicates removed, {len(capped)} over cap")
     return failures
@@ -1307,6 +1482,64 @@ def selftest():
     assert launch_assign(["a", "b"], [1, 0]) is None, "only a full 3-caption launch set is matched by day"
     assert launch_assign([{"caption": "x", "role": "day"}] * 3, [1, 0]) is None, "role-tagged sets go through assign_captions"
     print("Caption-role assignment OK\n")
+
+    # --- every event post states the age ---
+    info = "Hook line. 🎨\n\n📅 Thursday, January 7th — 6PM–8PM\n📍 Azucar at Out & About — 327 W Lewis St, Pasco WA\n💵 $25"
+    tags = "#AzucarPasco #OutAndAbout #PascoWA"
+    got = ensure_age_line(info + "\n" + tags, "21+")
+    assert got == info + "\n🔞 21+\n" + tags, "age goes between the price line and the hashtags: %r" % got
+    assert ensure_age_line(got, "21+") == got, "stamping twice changes nothing"
+    got = ensure_age_line(info + "\n\n" + tags, "18+")
+    assert got == info + "\n🔞 18+\n\n" + tags, "a blank line before the hashtags stays below the age: %r" % got
+    assert ensure_age_line(info, "All Ages") == info + "\n👪 All Ages", "no hashtags -> the age closes the caption"
+    for said in ("Doors 8:30, show 9PM, 21+ — bring ID.", "💵 $20 cover • 21+", "🔞 21 +"):
+        assert ensure_age_line(said + "\n" + tags, "21+") == said + "\n" + tags, "already says it: %r" % said
+    assert ensure_age_line("$121+ in prizes\n" + tags, "21+") == "$121+ in prizes\n🔞 21+\n" + tags, "121+ is not an age"
+    got = ensure_age_line(info + "\n🔞 18+\n" + tags, "21+")
+    assert got == info + "\n🔞 21+\n" + tags, "a stale age line is replaced, not doubled: %r" % got
+    got = ensure_age_line(info + "\n🔞 21+\n" + tags, "18+ until 11pm")
+    assert got == info + "\n🔞 18+ until 11PM\n" + tags, got
+    assert ensure_age_line(got, "18+ until 11pm") == got
+    got = ensure_age_line(info + "\n🍹 21+ to drink\n" + tags, "All Ages")
+    assert got == info + "\n🍹 21+ to drink\n👪 All Ages\n" + tags, "a line that says more than an age is kept: %r" % got
+    slay = "Tickets $10 online or $15 at the door. This is 21+ only. Mark it.\n\n💵 $10 online / $15 at door\n🔞 21+\n" + tags
+    got = ensure_age_line(slay, "18+")
+    assert "21+" not in got and "This is 18+ only." in got and "\n🔞 18+\n" in got, "the wrong age goes from the sentences too: %r" % got
+    assert ensure_age_line(got, "18+") == got
+    both = info + "\n🔞 18+ to party • 21+ to drink\n" + tags
+    assert ensure_age_line(both, "18+") == both, "the bar's age is not the door's"
+    bar = "Drinks are 21+, the show is 18+.\n" + tags
+    assert ensure_age_line(bar, "18+") == bar
+    got = ensure_age_line("Bring the crew, 18+ welcome!\n" + tags, "21+")
+    assert got == "Bring the crew, 21+ welcome!\n" + tags, got
+    assert age_conflicts("Family night! 21+ only after dark.\n👪 All Ages", "All Ages") == ["21+"]
+    assert age_conflicts(info + "\n🍹 21+ to drink\n👪 All Ages", "All Ages") == []
+    assert age_conflicts("18+ until 11PM, then 21+\n🔞 21+", "21+") == ["18+"]
+    assert age_conflicts(slay, "21+") == [] and age_conflicts(slay, "18+") == ["21+"]
+    assert ensure_age_line(info, None) == info and ensure_age_line(info, "") == info, "no age on the board -> untouched"
+    assert ensure_age_line("", "21+") == "", "stories have no caption and get none"
+    assert age_line("  21+ ") == "🔞 21+" and age_line("16+") == "Ages: 16+" and age_line(None) is None
+    assert parse_item({"id": "1", "name": "X", "column_values": [
+        {"id": COL_AGE, "type": "status", "text": "21+", "label": "21+"}]})["age"] == "21+"
+    assert parse_item({"id": "1", "name": "X", "column_values": []})["age"] is None
+    ready = {"id": "1", "name": "X", "date": "2099-01-01", "phase": "Planning", "cadence": "marquee",
+             "has_flyer": True, "price": "$5", "description": "d", "age": "21+"}
+    assert eligibility(ready, dt.date(2026, 12, 29)) == []
+    assert eligibility(dict(ready, age=None), dt.date(2026, 12, 29)) == ["no age set"]
+    q = [
+        {"id": 1, "status": "pending", "monday_event_id": "A", "caption": info + "\n" + tags},
+        {"id": 2, "status": "posted", "monday_event_id": "A", "caption": info + "\n" + tags},
+        {"id": 3, "status": "pending", "monday_event_id": "A", "format": "story", "caption": ""},
+        {"id": 4, "status": "pending", "caption": info},
+        {"id": 5, "status": "pending", "monday_event_id": "B", "caption": info},
+        {"id": 6, "status": "pending", "monday_event_id": "A", "caption": info + "\n🔞 21+\n" + tags},
+    ]
+    n = stamp_age_lines(q, [{"id": "A", "age": "21+"}, {"id": "B", "age": None}])
+    assert n == 1 and q[0]["caption"] == info + "\n🔞 21+\n" + tags, (n, q[0]["caption"])
+    assert q[1]["caption"] == info + "\n" + tags, "posted entries are history"
+    assert q[2]["caption"] == "" and q[3]["caption"] == info and q[4]["caption"] == info
+    assert stamp_age_lines(q, [{"id": "A", "age": "21+"}]) == 0, "second pass is a no-op"
+    print("Age-line rules OK\n")
 
     today = dt.date(2026, 7, 1)
     event = dt.date(2026, 8, 8)  # ~5.4 weeks out (a Saturday)
