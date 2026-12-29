@@ -1,6 +1,6 @@
 # Social cadence - dry-run preview
 
-Generated 2026-12-28 16:23 PST - **nothing posted, queue untouched**
+Generated 2026-12-29 13:58 PST - **nothing posted, queue untouched**
 
 Eligible events: **15** - Skipped: **151**
 
@@ -12,11 +12,10 @@ Eligible events: **15** - Skipped: **151**
 | Thu Dec 31, 7:00 PM | evening |
 
 ## Wheel of Drag - 2027-01-02  (Marquee)
-3 posts x 2 platforms = **6** queue entries
+2 posts x 2 platforms = **4** queue entries
 
 | When (Pacific) | Slot |
 |---|---|
-| Mon Dec 28, 7:00 PM | evening |
 | Wed Dec 30, 11:00 AM | morning |
 | Sat Jan 2, 7:00 PM | evening |
 
@@ -30,11 +29,10 @@ Eligible events: **15** - Skipped: **151**
 | Sun Jan 3, 7:00 PM | evening |
 
 ## Drag Queen Kareoke - 2027-01-06  (Marquee)
-4 posts x 2 platforms = **8** queue entries
+3 posts x 2 platforms = **6** queue entries
 
 | When (Pacific) | Slot |
 |---|---|
-| Tue Dec 29, 11:00 AM | morning |
 | Fri Jan 1, 7:00 PM | evening |
 | Sun Jan 3, 11:00 AM | morning |
 | Wed Jan 6, 7:00 PM | evening |
@@ -70,11 +68,10 @@ Eligible events: **15** - Skipped: **151**
 | Fri Jan 8, 7:00 PM | evening |
 
 ## The hour of Slay and Judgment drag show - 2027-01-09  (Marquee)
-5 posts x 2 platforms = **10** queue entries
+4 posts x 2 platforms = **8** queue entries
 
 | When (Pacific) | Slot |
 |---|---|
-| Mon Dec 28, 7:00 PM | evening |
 | Fri Jan 1, 11:00 AM | morning |
 | Mon Jan 4, 7:00 PM | evening |
 | Wed Jan 6, 11:00 AM | morning |
@@ -319,4 +316,4 @@ Eligible events: **15** - Skipped: **151**
 - **Y2K Drag Show** - date in the past, phase = Cancelled
 - **🌿 JOTERÍA: La Plant House Edition 🌿** - date in the past
 
-**Total queue entries that would be created: 138**
+**Total queue entries that would be created: 132**
