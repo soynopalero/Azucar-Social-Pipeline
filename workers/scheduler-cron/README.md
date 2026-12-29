@@ -1,6 +1,22 @@
 # azucar-scheduler-cron
 
-A Cloudflare Worker that triggers `post-scheduler.yml` on time.
+A Cloudflare Worker that triggers `post-scheduler.yml` on time, and since
+2026-12-29 `fb-kit.yml` as well.
+
+## Also: the FB Event Kit refresh
+
+`fb-kit.yml` rebuilds the FB Event Kit and sends the Telegram "Facebook event"
+reminders. Its `schedule:` says every 30 minutes; measured over two weeks in
+December 2026 it ran 60 times instead of about 700, a typical gap of 6 hours,
+so the reminder meant for one hour after intake arrived half a day late.
+
+The Worker now pokes it on the ticks that land on :00 and :30 UTC. The post
+scheduler is still poked on every tick, and each poke succeeds or fails on its
+own. `KIT_WORKFLOW_FILE = "off"` stops the kit pokes; `KIT_EVERY_MIN` changes
+the interval. The status URL lists it under `also_dispatches`.
+
+To check it: the Actions tab should show an "FB Event Kit refresh" run with
+`workflow_dispatch` every half hour.
 
 ## Why this exists
 

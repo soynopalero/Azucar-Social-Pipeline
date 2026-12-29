@@ -13,6 +13,11 @@ crons = ["*/5 * * * *"]
 GITHUB_REPO = "soynopalero/Azucar-Social-Pipeline"
 WORKFLOW_FILE = "post-scheduler.yml"
 WORKFLOW_REF = "main"
+# The FB Event Kit refresh (fb-kit.yml, which also sends the Telegram
+# "Facebook event" reminders) rides the same timer, on the ticks that land on
+# the half hour. Set KIT_WORKFLOW_FILE = "off" to stop poking it.
+KIT_WORKFLOW_FILE = "fb-kit.yml"
+KIT_EVERY_MIN = "30"
 
 # GH_DISPATCH_TOKEN is a secret, never a var — set it with:
 #   wrangler secret put GH_DISPATCH_TOKEN
