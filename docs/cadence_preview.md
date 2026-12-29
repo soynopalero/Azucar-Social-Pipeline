@@ -1,6 +1,6 @@
 # Social cadence - dry-run preview
 
-Generated 2026-12-29 13:58 PST - **nothing posted, queue untouched**
+Generated 2026-12-29 14:20 PST - **nothing posted, queue untouched**
 
 Eligible events: **15** - Skipped: **151**
 
@@ -172,8 +172,8 @@ Eligible events: **15** - Skipped: **151**
 - **American horror story watch party** - date in the past, tier 'every week' — covered by the weekly round-up
 - **American horror story watch party** - date in the past
 - **An Open Stage Drag Debut** - date in the past
-- **Aubs Take Over — June** - date in the past, no cadence set, no flyer, no price, no description
-- **Azúcar House Party — DJ Lalique Debut** - date in the past, phase = Completed, no cadence set, no flyer, no price, no description
+- **Aubs Take Over — June** - date in the past, no cadence set, no flyer, no price, no description, no age set
+- **Azúcar House Party — DJ Lalique Debut** - date in the past, phase = Completed, no cadence set, no flyer, no price, no description, no age set
 - **Bachata class & social dance** - date in the past
 - **Beyoncés birthday party drag show** - date in the past
 - **Build Your Own Carabiner Night** - date in the past
@@ -199,14 +199,14 @@ Eligible events: **15** - Skipped: **151**
 - **Christmas Classics Karaoke** - date in the past
 - **Christmas Eve Kareoke** - date in the past
 - **Christmas Plant Bingo** - date in the past
-- **CrossFaded** - date in the past, no cadence set, no flyer, no price, no description
+- **CrossFaded** - date in the past, no cadence set, no flyer, no price, no description, no age set
 - **Dolly Parton; A drag Tribute Night** - date in the past
 - **Drag Brunch de Reinas** - date in the past, phase = Cancelled
 - **Drag King Kareoke** - date in the past
 - **Drag Me To Christmas** - date in the past
 - **Drag Queen Kareoke** - date in the past
 - **Drag Queen Kareoke** - date in the past
-- **Drag Wheel of Pride — Anthem Edition (All Ages)** - date in the past, phase = Completed, no cadence set, no flyer, no price, no description
+- **Drag Wheel of Pride — Anthem Edition (All Ages)** - date in the past, phase = Completed, no cadence set, no flyer, no price, no description, no age set
 - **Drag me to brunch** - date in the past, phase = Cancelled
 - **Drag me to brunch** - date in the past, phase = Cancelled
 - **Drag queen Kareoke** - date in the past
@@ -219,7 +219,7 @@ Eligible events: **15** - Skipped: **151**
 - **Freaketonas** - date in the past
 - **Freaketonas** - date in the past
 - **Freaketonas** - date in the past
-- **Frivola — June** - date in the past, phase = Completed, no cadence set, no flyer, no price, no description
+- **Frivola — June** - date in the past, phase = Completed, no cadence set, no flyer, no price, no description, no age set
 - **Furanium Fever** - date in the past
 - **Gay’s N Gameboards** - date in the past
 - **Heels Dance Class with Frankie** - date in the past
@@ -228,32 +228,32 @@ Eligible events: **15** - Skipped: **151**
 - **Heels dance class with Kimora** - date in the past, tier 'every week' — covered by the weekly round-up
 - **Industry Night Drag Show** - date in the past, phase = Cancelled
 - **Industry Night Drag Show** - date in the past
-- **Intermittent Heel Class with Kimora** - date in the past, no cadence set, no flyer, no price, no description
+- **Intermittent Heel Class with Kimora** - date in the past, no cadence set, no flyer, no price, no description, no age set
 - **Karaoke** - date in the past
-- **Kareoke** - date in the past, phase = Completed, no cadence set, no flyer, no price, no description
-- **Latino Pride 2026** - date in the past, phase = Completed, no cadence set, no flyer, no price, no description
-- **Leather Social — August** - date in the past, no cadence set, no flyer, no price, no description
-- **Leather Social — July** - date in the past, no cadence set, no flyer, no price, no description
-- **Leather Social — June** - date in the past, phase = Completed, no cadence set, no flyer, no price, no description
+- **Kareoke** - date in the past, phase = Completed, no cadence set, no flyer, no price, no description, no age set
+- **Latino Pride 2026** - date in the past, phase = Completed, no cadence set, no flyer, no price, no description, no age set
+- **Leather Social — August** - date in the past, no cadence set, no flyer, no price, no description, no age set
+- **Leather Social — July** - date in the past, no cadence set, no flyer, no price, no description, no age set
+- **Leather Social — June** - date in the past, phase = Completed, no cadence set, no flyer, no price, no description, no age set
 - **Les-Be-Emo** - date in the past
 - **Les-Be-Emo Drag Show** - date in the past
-- **Lesbian Pride** - date in the past, no cadence set, no flyer, no price, no description
+- **Lesbian Pride** - date in the past, no cadence set, no flyer, no price, no description, no age set
 - **Lesbians Playing Uno** - date in the past
 - **Lesbians Playing Uno** - date in the past
-- **Lesmeets - Wiener for Fathersday** - date in the past, no cadence set, no flyer, no price, no description
+- **Lesmeets - Wiener for Fathersday** - date in the past, no cadence set, no flyer, no price, no description, no age set
 - **Link up** - date in the past
-- **Lollipop Rave (Aug 7) — sign BoldSign amendment** - date in the past, no cadence set, no flyer, no price, no description
+- **Lollipop Rave (Aug 7) — sign BoldSign amendment** - date in the past, no cadence set, no flyer, no price, no description, no age set
 - **Lollipop Raves: Techno vs House Part 2** - date in the past
 - **Lollipop Raves: Techno vs House Part 2** - date in the past, phase = Cancelled, no flyer
 - **Lollipop Raves: Techno vs House Part 2** - date in the past, phase = Cancelled
 - **Love Island Finale Watch Party** - date in the past
 - **MENTIVADS ALLSTARS - AFTER PARTY** - date in the past
-- **Magic Hunks (touring)** - date in the past, no cadence set, no flyer, no price, no description
+- **Magic Hunks (touring)** - date in the past, no cadence set, no flyer, no price, no description, no age set
 - **Magic hunks** - date in the past
 - **Mosh Night** - date in the past
 - **My Little Drag Show** - date in the past
 - **Naughty Drag Bingo** - date in the past, phase = Cancelled
-- **Next Gen Brunch** - date in the past, phase = Completed, no cadence set, no flyer, no price, no description
+- **Next Gen Brunch** - date in the past, phase = Completed, no cadence set, no flyer, no price, no description, no age set
 - **Night Of Kings** - date in the past
 - **Night of Kings** - date in the past
 - **Night of Kings drag show** - date in the past
@@ -261,19 +261,19 @@ Eligible events: **15** - Skipped: **151**
 - **Noche Latina** - date in the past
 - **Noche Latina: Dia de los Muertos** - date in the past
 - **Noche Latina: EL SHOW DE PONCHO Y DEBORAH** - date in the past
-- **Noche Vaquera — August** - date in the past, no cadence set, no flyer, no price, no description
+- **Noche Vaquera — August** - date in the past, no cadence set, no flyer, no price, no description, no age set
 - **Noche Vaquera: Cynthia Marche, DJ Nopalitos, Poncho y Deborah** - date in the past
 - **Noche Vaquera: Sudor y cuero** - date in the past
-- **Noche latina** - date in the past, phase = Completed, no cadence set, no flyer, no price, no description
-- **PFLAG Summer Pride BBQ** - date in the past, no cadence set, no flyer, no price, no description
+- **Noche latina** - date in the past, phase = Completed, no cadence set, no flyer, no price, no description, no age set
+- **PFLAG Summer Pride BBQ** - date in the past, no cadence set, no flyer, no price, no description, no age set
 - **Paint and Sip with ArtwithAubrey** - date in the past
 - **Paint and Sip with Artwithaubrey** - date in the past
-- **Pride Karaoke** - date in the past, no cadence set, no flyer, no price, no description
+- **Pride Karaoke** - date in the past, no cadence set, no flyer, no price, no description, no age set
 - **Pumpkin Painting Night** - date in the past
 - **Queersgiving** - date in the past
 - **Reggaeton 2000’s** - date in the past
 - **Rocky horror picture drag show** - date in the past
-- **Rop Jams & Kinky Kareoke** - date in the past, no cadence set, no flyer, no price, no description
+- **Rop Jams & Kinky Kareoke** - date in the past, no cadence set, no flyer, no price, no description, no age set
 - **Rope Jam** - date in the past
 - **Rope Jam** - date in the past
 - **Rosie’s Birthday Bash** - date in the past
@@ -284,33 +284,33 @@ Eligible events: **15** - Skipped: **151**
 - **Scream Queens Drag Show** - date in the past
 - **Seven Deadly sins** - date in the past
 - **Sex Ed Loteria Con Las Reinas** - date in the past
-- **Sip & Strut Dance Class with Frankie** - date in the past, no cadence set, no flyer, no price, no description
+- **Sip & Strut Dance Class with Frankie** - date in the past, no cadence set, no flyer, no price, no description, no age set
 - **Sip and Paint with ArtWithAubrey** - date in the past
 - **Sip and Paint with ArtwithAubrey** - date in the past
 - **Speed Friending** - date in the past
 - **Speed Friending With Rosie and Michael** - date in the past
 - **Speed friending** - date in the past
-- **Spring into frienship; Diamond Art night** - date in the past, phase = Completed, no cadence set, no flyer, no price, no description
+- **Spring into frienship; Diamond Art night** - date in the past, phase = Completed, no cadence set, no flyer, no price, no description, no age set
 - **Stuff Your Bass** - date in the past
 - **Sunday Smash Down** - date in the past
 - **Sunday Smash Down** - date in the past
 - **Teen Heart Throb: An All Kings Drag Show** - date in the past
 - **Testing for your life** - date in the past, phase = Cancelled, tier 'every week' — covered by the weekly round-up
-- **Testing out the name** - date in the past, tier 'every week' — covered by the weekly round-up, no flyer
-- **Tha Cookout** - date in the past, phase = Cancelled, no cadence set, no flyer, no price, no description
+- **Testing out the name** - date in the past, tier 'every week' — covered by the weekly round-up, no flyer, no age set
+- **Tha Cookout** - date in the past, phase = Cancelled, no cadence set, no flyer, no price, no description, no age set
 - **The Bikini Bottoms** - date in the past
 - **The Brick Who Stole Christmas: Drag Show** - date in the past
 - **The Sweet Spot** - date in the past
-- **Tricities After Party — Rohla** - date in the past, phase = Completed, no cadence set, no flyer, no price, no description
-- **Tricities Pride Beer Garden (off-site)** - date in the past, phase = Completed, no cadence set, no flyer, no price, no description
+- **Tricities After Party — Rohla** - date in the past, phase = Completed, no cadence set, no flyer, no price, no description, no age set
+- **Tricities Pride Beer Garden (off-site)** - date in the past, phase = Completed, no cadence set, no flyer, no price, no description, no age set
 - **Ugly Sweater Kareoke** - date in the past
 - **VIDA AMORE DIVAS SHOW: LA MAS DRAGA** - date in the past
 - **Vida Amore Divas Show - Red Party** - date in the past
 - **Vida Amore Divas Show Fiesta Patrias** - date in the past
 - **Vida Amore Divas Show: Fiesta Semaforo** - date in the past
 - **Vida Amore Divas Show: Fiesta Semáforo (Stoplight Party)** - date in the past
-- **Vida Amore Practice** - date in the past, no cadence set, no flyer, no price, no description
-- **Vida Amore Show** - date in the past, no cadence set, no flyer, no price, no description
+- **Vida Amore Practice** - date in the past, no cadence set, no flyer, no price, no description, no age set
+- **Vida Amore Show** - date in the past, no cadence set, no flyer, no price, no description, no age set
 - **Wednesday Kareoke** - date in the past
 - **White Gurls Banger Drag Show** - date in the past
 - **Y2K Drag Show** - date in the past, phase = Cancelled
