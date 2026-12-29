@@ -6650,7 +6650,8 @@
       "monday_event_id": "13573473287",
       "event_date": "2027-02-19",
       "slot": "morning",
-      "tier": "marquee"
+      "tier": "marquee",
+      "release_at_utc": "2027-01-28T19:52:00+00:00"
     },
     {
       "id": "20270128_190000_380d2b",
@@ -6667,7 +6668,8 @@
       "monday_event_id": "13573473287",
       "event_date": "2027-02-19",
       "slot": "morning",
-      "tier": "marquee"
+      "tier": "marquee",
+      "release_at_utc": "2027-01-28T19:52:00+00:00"
     }
   ]
 }
