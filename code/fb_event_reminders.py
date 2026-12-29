@@ -11,7 +11,10 @@ pipeline now asks.
 
 What it does
 ------------
-Runs right after build_fb_kit.py in fb-kit.yml (every 30 min). For every
+Runs right after build_fb_kit.py in fb-kit.yml (every 30 min on paper; GitHub
+really runs that cron every few hours), and since 2026-12-29 also at the end
+of the Eventbrite run (monday_to_eventbrite.py), so the first ask for a
+ticketed event arrives a couple of minutes after intake. For every
 event on the kit (upcoming, no Facebook Event URL on the board) it DMs the
 person who created the event on Telegram — the board's "Created by" chat id,
 else the default chat — with two buttons:
@@ -110,7 +113,12 @@ def tg_send(chat_id: str, text: str, reply_markup: dict) -> None:
 
 
 def main() -> int:
-    dry = "--dry-run" in sys.argv
+    return send_due("--dry-run" in sys.argv)
+
+
+def send_due(dry: bool = False) -> int:
+    """Send every ask that is due right now. Called by main() from fb-kit.yml
+    and by monday_to_eventbrite.py right after it pushes a fresh kit."""
     sys.path.insert(0, str(Path(__file__).resolve().parent))
     from build_fb_kit import BOARD_ID, COL_DATE, COL_FB_EVENT, col, fetch_items, monday_query  # noqa: E402
 

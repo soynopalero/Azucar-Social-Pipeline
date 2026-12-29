@@ -503,32 +503,88 @@ def notify_gcal(created: list) -> None:
             print(f"  Google Calendar notify failed for {name}: {e}")
 
 
-def refresh_fb_kit_now() -> None:
+KIT_PUSH_ATTEMPTS = 4
+
+
+def push_kit_commit(git, sleep, attempts: int = KIT_PUSH_ATTEMPTS) -> bool:
+    """Land the kit commit on main, retrying when another job pushed first.
+
+    The cadence engine pushes within a minute of every intake, so this run
+    regularly loses the first race. Until 2026-12-29 it tried once and left
+    the rest to the FB-kit cron, which GitHub runs hours late: on 2026-12-27
+    a new event's kit card reached the page almost 7 hours after intake.
+    Only main is fetched. A bare `git pull` in the shallow CI checkout
+    downloads every branch's history and took almost 3 minutes that night,
+    which is what held the race window open. Same loop as the commit step in
+    fb-kit.yml. `git(*args)` returns the exit code; `sleep(seconds)` waits."""
+    for i in range(1, attempts + 1):
+        # -X theirs: on conflict keep this run's freshly generated files —
+        # everything in this commit is generated output, newest wins.
+        if git("pull", "--rebase", "--autostash", "-X", "theirs", "origin", "main") == 0 \
+                and git("push") == 0:
+            return True
+        git("rebase", "--abort", quiet=True)
+        if i < attempts:
+            print(f"FB kit push raced, retry {i}/{attempts - 1}")
+            sleep(i * 4)
+    return False
+
+
+def refresh_fb_kit_now() -> bool:
     """Rebuild the FB kit and push it immediately so the page updates in ~1 min
-    instead of waiting for the 30-min cron (which stays on as the backstop)."""
+    instead of waiting for the 30-min cron (which stays on as the backstop).
+    Returns True when the kit page has, or is about to have, the fresh kit."""
     import subprocess
+    import time
 
     import build_fb_kit
     print("\nRefreshing FB kit...")
     build_fb_kit.main()
 
-    def git(*args, check=True):
-        return subprocess.run(["git", *args], cwd=REPO_ROOT, check=check)
+    def git(*args, quiet=False) -> int:
+        try:
+            return subprocess.run(["git", *args], cwd=REPO_ROOT, timeout=300,
+                                  stderr=subprocess.DEVNULL if quiet else None).returncode
+        except subprocess.TimeoutExpired:
+            print(f"git {args[0]} timed out")
+            return 124
 
-    try:
-        git("add", "docs/fb_kit.json", "docs/media/fb-kit")
-        unchanged = git("diff", "--cached", "--quiet", "-I", '"generated_at"',
-                        check=False).returncode == 0
-        if unchanged:
-            git("reset", "-q", "docs/fb_kit.json", "docs/media/fb-kit")
-            print("FB kit unchanged — nothing to push.")
-            return
-        git("commit", "-m", "FB kit refresh [skip ci]")
-        git("pull", "--rebase", "--autostash")
-        git("push")
+    if git("add", "docs/fb_kit.json", "docs/media/fb-kit") != 0:
+        print("FB kit could not be staged — no harm done, the 30-min cron will catch it.")
+        return False
+    if git("diff", "--cached", "--quiet", "-I", '"generated_at"') == 0:
+        git("reset", "-q", "docs/fb_kit.json", "docs/media/fb-kit")
+        print("FB kit unchanged — nothing to push.")
+        return True
+    if git("commit", "-m", "FB kit refresh [skip ci]") != 0:
+        print("FB kit commit failed — no harm done, the 30-min cron will catch it.")
+        return False
+    if push_kit_commit(git, time.sleep):
         print("FB kit pushed — the kit page updates in ~1 minute.")
-    except subprocess.CalledProcessError as e:
-        print(f"FB kit push failed ({e}) — no harm done, the 30-min cron will catch it.")
+        return True
+    print(f"FB kit push failed after {KIT_PUSH_ATTEMPTS} tries — no harm done, "
+          "the 30-min cron will catch it.")
+    return False
+
+
+def ask_about_facebook_events() -> None:
+    """Send the Telegram "Facebook event check" for the events now on the kit.
+
+    The same sender the FB-kit workflow runs (fb_event_reminders.py), called
+    here because that workflow's 30-minute cron is run by GitHub only every
+    few hours: on 2026-12-27 the first ask for three ticketed events went out
+    almost 7 hours after intake. The reminder state lives on the board, so the
+    cron run that follows does not ask twice. No-op unless TELEGRAM_BOT_TOKEN
+    is set; never fails the Eventbrite run."""
+    if not os.environ.get("TELEGRAM_BOT_TOKEN", "").strip():
+        return
+    try:
+        import fb_event_reminders  # same folder; stdlib-only
+        print("\nFacebook event reminders...")
+        fb_event_reminders.send_due()
+    except Exception as e:
+        print(f"Facebook event reminders failed ({type(e).__name__}: {e}) — "
+              "the FB kit cron will send them.")
 
 
 # ─── Per-item pipeline ───────────────────────────────────────────────────────
@@ -651,9 +707,13 @@ def main() -> int:
             traceback.print_exc()
             failed.append((item["name"], str(e)))
     if created:
-        refresh_fb_kit_now()
+        kit_live = refresh_fb_kit_now()
         notify_gcal(created)
         notify_telegram(created)
+        if kit_live:
+            ask_about_facebook_events()
+        else:
+            print("Kit page not updated — leaving the Facebook event check to the FB kit cron.")
     if failed:
         print(f"\n{len(failed)} item(s) failed: {[n for n, _ in failed]}")
         notify_ops_failure(failed)
@@ -786,6 +846,71 @@ def selftest() -> int:
 
         check("emoji-safe name still used for matching",
               eb_safe_name("🌿 JOTERÍA: La Plant House Edition 🌿") == "JOTERÍA: La Plant House Edition")
+
+        # 9. Kit push: a lost race is retried on a fresh pull of main, not abandoned.
+        def scripted_git(push_codes, pull_code=0):
+            log = []
+
+            def git(*args, quiet=False):
+                log.append(args)
+                if args[0] == "push":
+                    return push_codes.pop(0)
+                return pull_code if args[0] == "pull" else 0
+            return git, log
+
+        git, log = scripted_git([1, 0])
+        waits: list[int] = []
+        check("kit push retried after a lost race",
+              push_kit_commit(git, waits.append) is True
+              and [a[0] for a in log] == ["pull", "push", "rebase", "pull", "push"] and waits == [4])
+        check("kit pull fetches main only",
+              all(a[-2:] == ("origin", "main") for a in log if a[0] == "pull"))
+        git, log = scripted_git([1] * KIT_PUSH_ATTEMPTS)
+        waits = []
+        check("kit push gives up after the last try",
+              push_kit_commit(git, waits.append) is False
+              and sum(a[0] == "push" for a in log) == KIT_PUSH_ATTEMPTS and waits == [4, 8, 12])
+        git, log = scripted_git([], pull_code=1)
+        check("a failed pull never pushes",
+              push_kit_commit(git, lambda s: None) is False
+              and not any(a[0] == "push" for a in log))
+
+        # 10. The Facebook event check is sent only when the kit page has the card.
+        import fb_event_reminders
+        real_refresh, real_send = refresh_fb_kit_now, fb_event_reminders.send_due
+        real_argv, real_token = sys.argv, os.environ.get("TELEGRAM_BOT_TOKEN")
+        g = globals()
+        saved = {k: g[k] for k in ("fetch_items", "readiness", "process_item",
+                                   "notify_gcal", "notify_telegram", "EB_TOKEN")}
+        asked: list[int] = []
+        try:
+            sys.argv = ["monday_to_eventbrite.py", "--all-pending"]
+            os.environ["TELEGRAM_BOT_TOKEN"] = "selftest"
+            g.update(fetch_items=lambda: [{"id": "1", "name": "Test Night"}],
+                     readiness=lambda i: (True, ""),
+                     process_item=lambda i, dry: ("Test Night", "https://eb/1", "https://m/1", "s", "e"),
+                     notify_gcal=lambda c: None, notify_telegram=lambda c: None,
+                     EB_TOKEN="selftest")
+            fb_event_reminders.send_due = lambda dry=False: asked.append(1) or 0
+            g["refresh_fb_kit_now"] = lambda: True
+            check("kit pushed -> Facebook event check sent", main() == 0 and asked == [1])
+            g["refresh_fb_kit_now"] = lambda: False
+            check("kit not pushed -> check left to the cron", main() == 0 and asked == [1])
+            g["refresh_fb_kit_now"] = lambda: True
+
+            def boom(dry=False):
+                raise RuntimeError("telegram down")
+            fb_event_reminders.send_due = boom
+            check("a failing reminder never fails the Eventbrite run", main() == 0)
+        finally:
+            g.update(saved)
+            g["refresh_fb_kit_now"] = real_refresh
+            fb_event_reminders.send_due = real_send
+            sys.argv = real_argv
+            if real_token is None:
+                os.environ.pop("TELEGRAM_BOT_TOKEN", None)
+            else:
+                os.environ["TELEGRAM_BOT_TOKEN"] = real_token
     finally:
         requests.request, _time.sleep = real_request, real_sleep
 
