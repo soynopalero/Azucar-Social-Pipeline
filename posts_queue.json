@@ -2171,16 +2171,17 @@
       "scheduled_for_utc": "2026-12-30T19:00:00+00:00",
       "image_url": "https://soynopalero.github.io/Azucar-Social-Pipeline/media/cadence/13835268178_0.jpg",
       "caption": "This one's for everybody — the first-timer who's never held a paintbrush, the friend who swears they 'can't draw,' your tía who just wants a cute cup for her plants. 🌿🎨 Thursday at Azucar, there's no pressure and no talent requirement, just Jayme & Alejandro walking the room paso a paso so every single person leaves with something beautiful. Pull up solo, pull up with your whole crew — either way you're getting a seat at the table and a Canterito worth bragging about. Come as you are, mess up the lines if you want, laugh about it, sip your drink, try again. Art nights like this are what community looks like at Azucar — everyone creating side by side, no judgment, just good vibes and good company. Grab your ticket, bring your people, and let's make something together. 🧡\n\n📅 Thursday, January 7th — 6PM–8PM\n📍 Azucar at Out & About — 327 W Lewis St, Pasco WA\n💵 $25 (includes paints + one cantarito)\n🔞 21+\n#AzucarPasco #OutAndAbout #CommunityNight #PaintYourOwnCanterito #PascoWA #LatinxCommunity #AzucarEvents",
-      "status": "pending",
+      "status": "posted",
       "created_at": "2026-12-19T02:39:34.258079+00:00",
-      "posted_at": null,
-      "result": null,
+      "posted_at": "2026-12-30T20:26:08.996320+00:00",
+      "result": "Instagram media id: 18139964758866714",
       "campaign": "cadence_paint_your_own_canterito",
       "monday_event_id": "13835268178",
       "event_date": "2027-01-07",
       "slot": "morning",
       "tier": "marquee",
-      "release_at_utc": "2026-12-30T20:24:00+00:00"
+      "release_at_utc": "2026-12-30T20:24:00+00:00",
+      "permalink": "https://www.instagram.com/p/DhlgbRejXZ6/"
     },
     {
       "id": "20261230_190000_58fc40",
@@ -2188,16 +2189,17 @@
       "scheduled_for_utc": "2026-12-30T19:00:00+00:00",
       "image_url": "https://soynopalero.github.io/Azucar-Social-Pipeline/media/cadence/13835268178_0.jpg",
       "caption": "This one's for everybody — the first-timer who's never held a paintbrush, the friend who swears they 'can't draw,' your tía who just wants a cute cup for her plants. 🌿🎨 Thursday at Azucar, there's no pressure and no talent requirement, just Jayme & Alejandro walking the room paso a paso so every single person leaves with something beautiful. Pull up solo, pull up with your whole crew — either way you're getting a seat at the table and a Canterito worth bragging about. Come as you are, mess up the lines if you want, laugh about it, sip your drink, try again. Art nights like this are what community looks like at Azucar — everyone creating side by side, no judgment, just good vibes and good company. Grab your ticket, bring your people, and let's make something together. 🧡\n\n📅 Thursday, January 7th — 6PM–8PM\n📍 Azucar at Out & About — 327 W Lewis St, Pasco WA\n💵 $25 (includes paints + one cantarito)\n🔞 21+\n#AzucarPasco #OutAndAbout #CommunityNight #PaintYourOwnCanterito #PascoWA #LatinxCommunity #AzucarEvents",
-      "status": "pending",
+      "status": "posted",
       "created_at": "2026-12-19T02:39:34.258079+00:00",
-      "posted_at": null,
-      "result": null,
+      "posted_at": "2026-12-30T20:25:55.961673+00:00",
+      "result": "Facebook post id: 1816025197192270",
       "campaign": "cadence_paint_your_own_canterito",
       "monday_event_id": "13835268178",
       "event_date": "2027-01-07",
       "slot": "morning",
       "tier": "marquee",
-      "release_at_utc": "2026-12-30T20:24:00+00:00"
+      "release_at_utc": "2026-12-30T20:24:00+00:00",
+      "permalink": "https://www.facebook.com/201644454280/posts/1816025223858934"
     },
     {
       "id": "20270103_030000_5b757f",
