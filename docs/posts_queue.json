@@ -4197,7 +4197,7 @@
       "event_date": "2027-01-02",
       "slot": "morning",
       "tier": "marquee",
-      "release_at_utc": "2026-12-30T00:32:00+00:00"
+      "release_at_utc": "2026-12-30T03:09:00+00:00"
     },
     {
       "id": "20261229_190000_75a232",
@@ -4215,7 +4215,7 @@
       "event_date": "2027-01-02",
       "slot": "morning",
       "tier": "marquee",
-      "release_at_utc": "2026-12-30T00:32:00+00:00"
+      "release_at_utc": "2026-12-30T03:09:00+00:00"
     },
     {
       "id": "20261231_190000_b9445f",
@@ -6543,7 +6543,8 @@
       "monday_event_id": "13876235113",
       "event_date": "2026-12-31",
       "slot": "evening",
-      "tier": "marquee"
+      "tier": "marquee",
+      "release_at_utc": "2027-01-01T04:00:00+00:00"
     },
     {
       "id": "20270101_030000_c9c601",
@@ -6559,7 +6560,8 @@
       "monday_event_id": "13876235113",
       "event_date": "2026-12-31",
       "slot": "evening",
-      "tier": "marquee"
+      "tier": "marquee",
+      "release_at_utc": "2027-01-01T04:00:00+00:00"
     },
     {
       "id": "20261230_190000_b8c80f",
@@ -6576,7 +6578,8 @@
       "monday_event_id": "13876235113",
       "event_date": "2026-12-31",
       "slot": "morning",
-      "tier": "marquee"
+      "tier": "marquee",
+      "release_at_utc": "2026-12-31T00:10:00+00:00"
     },
     {
       "id": "20261230_190000_fc50ad",
@@ -6593,7 +6596,8 @@
       "monday_event_id": "13876235113",
       "event_date": "2026-12-31",
       "slot": "morning",
-      "tier": "marquee"
+      "tier": "marquee",
+      "release_at_utc": "2026-12-31T00:10:00+00:00"
     },
     {
       "id": "20261231_190000_018fda",
@@ -6610,7 +6614,8 @@
       "monday_event_id": "13876235113",
       "event_date": "2026-12-31",
       "slot": "morning",
-      "tier": "marquee"
+      "tier": "marquee",
+      "release_at_utc": "2026-12-31T20:06:00+00:00"
     },
     {
       "id": "20261231_190000_0afce9",
@@ -6627,7 +6632,8 @@
       "monday_event_id": "13876235113",
       "event_date": "2026-12-31",
       "slot": "morning",
-      "tier": "marquee"
+      "tier": "marquee",
+      "release_at_utc": "2026-12-31T20:06:00+00:00"
     }
   ]
 }
