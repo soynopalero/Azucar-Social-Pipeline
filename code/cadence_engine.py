@@ -14,7 +14,10 @@ Default run is a DRY-RUN preview (prints; --write saves docs/cadence_preview.md)
     approved           -> upload flyer to catbox once, write the full cadence
                           schedule into posts_queue.json (captions rotate across
                           slots, one entry per platform) -> mark queued
-    queued             -> done; never double-queued (pending entries for an event
+    approved_own       -> same, but with the venue's own caption from the
+                          Captions column in place of the drafted set (the
+                          bot's "Use my own" button on the review message)
+    queued            -> done; never double-queued (pending entries for an event
                           are replaced if it's ever re-approved)
 Nothing is ever posted without a human tapping Approve in Telegram.
 
@@ -74,7 +77,7 @@ COL_PRICE          = "text_mm4nazaw"
 COL_FLYER          = "file_mm4nnwtq"
 COL_CADENCE        = "color_mm4nsvqh"
 COL_CAPTIONS       = "long_text_mm4wcfk4"   # AI caption variants (JSON array)
-COL_CAPTION_STATUS = "text_mm4wk4kr"        # ""/needs_review/approved/queued/regenerate
+COL_CAPTION_STATUS = "text_mm4wk4kr"        # ""/needs_review/approved/approved_own/queued/regenerate
 COL_CREATED_BY     = "text_mm4wnp8g"        # Telegram chat id of the event's creator
 COL_LANGUAGE       = "dropdown_mm4z9x97"    # Caption Language: English/Spanish/Bilingual (empty = English)
 COL_CAMPAIGN_NOTES = "long_text_mm52r831"   # performer stories/context from the bot's /update flow
@@ -880,6 +883,31 @@ def chat_for(e):
     return e.get("created_by") or envvar("TELEGRAM_CHAT_ID")
 
 
+def review_keyboard(item_id):
+    """Buttons under the drafted set. The callback data is what the intake bot
+    matches (cap:approve / cap:regen / cap:own, then the item id) — the bot has
+    to know a button before the engine may send it."""
+    return {"inline_keyboard": [
+        [{"text": "✅ Approve", "callback_data": f"cap:approve:{item_id}"},
+         {"text": "✏️ Redraft", "callback_data": f"cap:regen:{item_id}"}],
+        [{"text": "✍️ Use my own caption", "callback_data": f"cap:own:{item_id}"}],
+    ]}
+
+
+def approved_captions(status, file_caps, column_json):
+    """The captions an approved event posts with -> (captions, is_own).
+
+    approved      the drafted set: the repo file (full, paired with flyers),
+                  else the Captions column (bot intake: plain strings).
+    approved_own  the venue's own caption, which the bot wrote to the Captions
+                  column. The drafted set in the repo file is ignored — it is
+                  what they turned down. Returned in the file's paired shape so
+                  the caller can save it over that set."""
+    if status == "approved_own":
+        return [{"caption": c} for c in parse_captions(column_json)], True
+    return (file_caps or parse_captions(column_json)), False
+
+
 def notify_captions_review(e, captions):
     """Telegram caps messages at 4096 chars — a 10-caption curated set is far
     bigger, so captions go out in batches and the buttons ride the last message."""
@@ -901,11 +929,8 @@ def notify_captions_review(e, captions):
         tg_call("sendMessage", {"chat_id": chat, "text": buf.rstrip()})
     tg_call("sendMessage", {
         "chat_id": chat,
-        "text": "✅ Approve queues the full posting schedule (each caption posts with its matching flyer). ✏️ Redraft asks for fresh takes.",
-        "reply_markup": {"inline_keyboard": [[
-            {"text": "✅ Approve", "callback_data": f"cap:approve:{e['id']}"},
-            {"text": "✏️ Redraft", "callback_data": f"cap:regen:{e['id']}"},
-        ]]},
+        "text": "✅ Approve queues the full posting schedule (each caption posts with its matching flyer). ✏️ Redraft asks for fresh takes. ✍️ Use my own caption posts one you paste instead of these.",
+        "reply_markup": review_keyboard(e["id"]),
     })
 
 
@@ -1182,19 +1207,26 @@ def run_enqueue(events, today, now):
                 print(f"• drafted {len(caps)} captions, sent for review: {e['name']}")
             elif st == "needs_review":
                 print(f"• awaiting Telegram approval: {e['name']}")
-            elif st == "approved":
+            elif st in ("approved", "approved_own"):
                 # Prefer the repo file (full paired set); fall back to the
                 # Monday column (bot-approved intake captions, plain strings).
-                caps = load_captions_file(e["id"]) or parse_captions(e.get("captions_json"))
+                # approved_own: the venue's own caption from the column instead.
+                caps, own = approved_captions(st, load_captions_file(e["id"]), e.get("captions_json"))
                 if not caps:
-                    raise RuntimeError("approved but no captions stored on Monday")
+                    raise RuntimeError("own caption chosen but none stored on Monday" if own
+                                       else "approved but no captions stored on Monday")
+                if own:
+                    # Over the drafted set, so a later re-approval (flyer or
+                    # date change) still posts their caption, not the drafts.
+                    save_captions_file(e["id"], caps)
                 n = enqueue_event(e, caps, now)
                 monday_set_text(e["id"], COL_CAPTION_STATUS, "queued")
                 tg_call("sendMessage", {
                     "chat_id": chat_for(e),
-                    "text": f"📅 Queued {n} posts for {e['name']} through {e['date']}. They'll go out automatically on schedule.",
+                    "text": f"📅 Queued {n} posts for {e['name']}" + (" with your caption" if own else "")
+                            + f" through {e['date']}. They'll go out automatically on schedule.",
                 })
-                print(f"• queued {n} entries: {e['name']}")
+                print(f"• queued {n} entries{' (own caption)' if own else ''}: {e['name']}")
             elif st == "queued":
                 print(f"• already queued: {e['name']}")
             else:
@@ -1482,6 +1514,25 @@ def selftest():
     assert launch_assign(["a", "b"], [1, 0]) is None, "only a full 3-caption launch set is matched by day"
     assert launch_assign([{"caption": "x", "role": "day"}] * 3, [1, 0]) is None, "role-tagged sets go through assign_captions"
     print("Caption-role assignment OK\n")
+
+    # --- the venue's own caption instead of the drafted set ---
+    drafted = [{"flyer": 1, "caption": "draft one"}, {"flyer": 2, "caption": "draft two"}]
+    mine = "Our own words 💃\nline two with \"quotes\"\n#AzucarPasco"
+    col = json.dumps([mine], ensure_ascii=False)
+    assert approved_captions("approved", drafted, col) == (drafted, False), "Approve posts the drafted set"
+    assert approved_captions("approved", None, col) == ([mine], False), "bot intake: no file, the column as plain strings"
+    got, own = approved_captions("approved_own", drafted, col)
+    assert own and got == [{"caption": mine}], "their caption, word for word, never the drafts: %r" % (got,)
+    assert approved_captions("approved_own", drafted, "") == ([], True), "nothing stored -> the caller raises, the drafts are not used"
+    got = [_caption_text(c) for c in assign_captions(got, [24, 10, 3, 0])]
+    assert got == [mine] * 4, "one caption on every slot"
+    assert launch_assign([{"caption": mine}], [3, 1, 0]) is None, "a launch night falls back to the same rotation"
+    assert _paired_image({"caption": mine}, ["u1", "u2"], 3) == "u2", "no flyer pairing -> the flyers still rotate"
+    assert ensure_age_line(mine, "21+") == "Our own words 💃\nline two with \"quotes\"\n🔞 21+\n#AzucarPasco", "the age rule still applies to it"
+    datas = [b["callback_data"] for row in review_keyboard("13876261944")["inline_keyboard"] for b in row]
+    assert datas == ["cap:approve:13876261944", "cap:regen:13876261944", "cap:own:13876261944"], datas
+    assert all(len(d.encode()) <= 64 for d in datas), "Telegram's callback_data limit"
+    print("Own-caption approval OK\n")
 
     # --- every event post states the age ---
     info = "Hook line. 🎨\n\n📅 Thursday, January 7th — 6PM–8PM\n📍 Azucar at Out & About — 327 W Lewis St, Pasco WA\n💵 $25"
