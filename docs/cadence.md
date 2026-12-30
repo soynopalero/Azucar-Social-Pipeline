@@ -93,6 +93,24 @@ events, bot intake) rotates exactly as before. Telegram labels the week and
 day variants when it sends them for approval. Captions also never name the
 room — "Azúcar", or "la pista" for the floor.
 
+### Using your own caption
+
+The venue can post its own caption instead of a drafted set, two ways:
+
+- **At intake** (Marquee and One-time events): the bot's last step asks
+  "I have my own / Write them for me". An own caption goes to the board already
+  `approved`, so nothing is drafted and nothing waits for a second approval.
+- **On the "Captions ready" message** (any event that got a drafted set): the
+  **✍️ Use my own caption** button. The bot takes the pasted caption, makes any
+  small edits asked for, writes it to the Captions column and sets Caption
+  Status to `approved_own`. The engine then queues the schedule with it and
+  saves it over the drafted set in `docs/captions/<item id>.json`.
+
+Either way the one caption goes on every post of the event's schedule, word for
+word, with the flyers still rotating. The age rule below still applies to it.
+The bot knows the button as `cap:own:<item id>` — deploy the bot before any
+engine change that adds a button.
+
 ### Every post states the age
 
 The board's **Age** column is the only source for it (since 2026-12-29). The
