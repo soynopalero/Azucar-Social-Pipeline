@@ -1,8 +1,8 @@
 # Social cadence - dry-run preview
 
-Generated 2026-12-29 17:25 PST - **nothing posted, queue untouched**
+Generated 2026-12-30 12:11 PST - **nothing posted, queue untouched**
 
-Eligible events: **15** - Skipped: **151**
+Eligible events: **16** - Skipped: **151**
 
 ## New Years Bash - 2026-12-31  (Marquee)
 1 posts x 2 platforms = **2** queue entries
@@ -12,19 +12,17 @@ Eligible events: **15** - Skipped: **151**
 | Thu Dec 31, 7:00 PM | evening |
 
 ## Wheel of Drag - 2027-01-02  (Marquee)
+1 posts x 2 platforms = **2** queue entries
+
+| When (Pacific) | Slot |
+|---|---|
+| Sat Jan 2, 7:00 PM | evening |
+
+## Build your own Carabiner Night - 2027-01-03  (Marquee)
 2 posts x 2 platforms = **4** queue entries
 
 | When (Pacific) | Slot |
 |---|---|
-| Wed Dec 30, 11:00 AM | morning |
-| Sat Jan 2, 7:00 PM | evening |
-
-## Build your own Carabiner Night - 2027-01-03  (Marquee)
-3 posts x 2 platforms = **6** queue entries
-
-| When (Pacific) | Slot |
-|---|---|
-| Tue Dec 29, 7:00 PM | evening |
 | Thu Dec 31, 11:00 AM | morning |
 | Sun Jan 3, 7:00 PM | evening |
 
@@ -38,11 +36,10 @@ Eligible events: **15** - Skipped: **151**
 | Wed Jan 6, 7:00 PM | evening |
 
 ## Paint your own Canterito - 2027-01-07  (Marquee)
-4 posts x 2 platforms = **8** queue entries
+3 posts x 2 platforms = **6** queue entries
 
 | When (Pacific) | Slot |
 |---|---|
-| Wed Dec 30, 11:00 AM | morning |
 | Sat Jan 2, 7:00 PM | evening |
 | Mon Jan 4, 11:00 AM | morning |
 | Thu Jan 7, 7:00 PM | evening |
@@ -78,11 +75,10 @@ Eligible events: **15** - Skipped: **151**
 | Sat Jan 9, 7:00 PM | evening |
 
 ## Lesbians Playing Uno - 2027-01-10  (Marquee)
-5 posts x 2 platforms = **10** queue entries
+4 posts x 2 platforms = **8** queue entries
 
 | When (Pacific) | Slot |
 |---|---|
-| Tue Dec 29, 7:00 PM | evening |
 | Sat Jan 2, 11:00 AM | morning |
 | Tue Jan 5, 7:00 PM | evening |
 | Thu Jan 7, 11:00 AM | morning |
@@ -121,12 +117,22 @@ Eligible events: **15** - Skipped: **151**
 | Mon Jan 11, 11:00 AM | morning |
 | Thu Jan 14, 7:00 PM | evening |
 
-## Furanium Fever Neon - 2027-01-22  (Marquee)
-7 posts x 2 platforms = **14** queue entries
+## Selena Sing Along with the Queens - 2027-01-16  (Marquee)
+5 posts x 2 platforms = **10** queue entries
 
 | When (Pacific) | Slot |
 |---|---|
-| Tue Dec 29, 7:00 PM | evening |
+| Mon Jan 4, 7:00 PM | evening |
+| Fri Jan 8, 11:00 AM | morning |
+| Mon Jan 11, 7:00 PM | evening |
+| Wed Jan 13, 11:00 AM | morning |
+| Sat Jan 16, 7:00 PM | evening |
+
+## Furanium Fever Neon - 2027-01-22  (Marquee)
+6 posts x 2 platforms = **12** queue entries
+
+| When (Pacific) | Slot |
+|---|---|
 | Tue Jan 5, 11:00 AM | morning |
 | Sun Jan 10, 7:00 PM | evening |
 | Thu Jan 14, 11:00 AM | morning |
