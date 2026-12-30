@@ -132,9 +132,17 @@ out as 21+). Stories have no caption: there the age has to be on the flyer.
 
 Every event that isn't Off gets stories, queued by the same daily engine run
 for the coming 30 days. The flyer is the story (blurred-fill 1080×1920, made
-once per event into `docs/media/stories/`), so there is no caption and nothing
+once per flyer into `docs/media/stories/`), so there is no caption and nothing
 to approve. They post to Instagram and Facebook, and sit **outside the daily
 cap** — a different tray, so they don't bury feed posts.
+
+**A replaced flyer replaces the story** (since 2026-12-29). The frame is named
+`<event id>_<flyer asset id>.jpg` after the first flyer on the board, so when
+that flyer changes the next engine run makes a new frame and moves the stories
+still waiting onto it. Not moved: hand-pinned stories, stories carrying a
+picture someone chose, and a story going out within ten minutes of the run
+(the new frame is not on Pages yet). Before this the frame was `<event id>.jpg`,
+made once, and stories kept showing artwork that had been taken off the board.
 
 | Tier | Stories |
 |---|---|
