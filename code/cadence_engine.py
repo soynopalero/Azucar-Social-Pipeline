@@ -1239,6 +1239,11 @@ def run_enqueue(events, today, now):
 
 # ---------- Stories pass ----------
 STORY_MEDIA = REPO_ROOT / "docs" / "media" / "stories"
+STORY_URL_BASE = f"{PAGES_BASE}/media/stories/"
+# A frame built in this run is on GitHub Pages about a minute after the run
+# commits. A story going out sooner than this keeps the frame it already has
+# (which is live) instead of failing on a picture Meta cannot fetch yet.
+STORY_REFRAME_LEAD_MIN = 10
 
 
 def story_eligible(e, today):
@@ -1284,11 +1289,59 @@ def make_story_image(src, out):
     bg.save(out, "JPEG", quality=88)
 
 
+def story_frame_name(e):
+    """A story frame is named after the flyer it was cut from: the first file
+    on the board. A replaced flyer is therefore a new name, which the next run
+    builds, and the stories still waiting move over to it. (Until 2026-12-29
+    the name was the event id alone and the frame was made once, so stories
+    kept showing artwork that had been taken off the board.)"""
+    assets = e.get("flyer_assets") or []
+    first = "".join(ch for ch in str(assets[0]) if ch.isalnum()) if assets else ""
+    return f"{e['id']}_{first}.jpg" if first else f"{e['id']}.jpg"
+
+
 def story_image_url(e):
-    out = STORY_MEDIA / f"{e['id']}.jpg"
+    out = STORY_MEDIA / story_frame_name(e)
     if not out.exists():
         make_story_image(download_flyer_files(e, cap=1)[0], out)
-    return f"{PAGES_BASE}/media/stories/{out.name}"
+    return STORY_URL_BASE + out.name
+
+
+def _is_event_frame(url, event_id):
+    """True for a frame this engine made for the event: <id>.jpg (the old
+    name) or <id>_<flyer asset>.jpg. Anything else is a picture a person
+    chose and is not ours to swap."""
+    if not url.startswith(STORY_URL_BASE):
+        return False
+    name = url[len(STORY_URL_BASE):].split("?")[0]
+    if not name.endswith(".jpg"):
+        return False
+    stem, eid = name[:-4], str(event_id)
+    return stem == eid or (stem.startswith(eid + "_") and stem[len(eid) + 1:].isdigit())
+
+
+def stale_story_entries(posts, e, now, plan=None):
+    """Pending stories of this event still pointing at a frame cut from a
+    flyer that is no longer the first one on the board. Left alone: hand-pinned
+    entries, stories carrying a picture of their own, and a story about to go
+    out (the new frame is not on Pages yet; see STORY_REFRAME_LEAD_MIN)."""
+    import spread
+
+    want = STORY_URL_BASE + story_frame_name(e)
+    soon = now + dt.timedelta(minutes=STORY_REFRAME_LEAD_MIN)
+    out = []
+    for p in posts:
+        if p.get("status") != "pending" or p.get("format") != "story" or p.get("pinned"):
+            continue
+        if p.get("monday_event_id") != e["id"]:
+            continue
+        url = p.get("image_url") or ""
+        if url == want or not _is_event_frame(url, e["id"]):
+            continue
+        if spread.release_time(p, plan) <= soon:
+            continue
+        out.append(p)
+    return out
 
 
 def event_is_dead(e):
@@ -1339,7 +1392,10 @@ def run_stories(events, today, now):
     have = {(p.get("monday_event_id"), p.get("scheduled_for_utc"), p.get("platform"))
             for p in queue["posts"] if p.get("format") == "story"}
 
-    added, failures = 0, 0
+    import spread
+    plan = spread.story_day_plan(queue["posts"])
+
+    added, failures, reframed = 0, 0, 0
     created = now.isoformat()
     for e in events:
         if e["id"] not in live:
@@ -1350,7 +1406,9 @@ def run_stories(events, today, now):
             for platform in PLATFORMS:
                 if (e["id"], utc.isoformat(), platform) not in have:
                     todo.append((utc, s, platform))
-        if not todo:
+        # The flyer was replaced since these were queued: they follow it.
+        stale = stale_story_entries(queue["posts"], e, now, plan)
+        if not todo and not stale:
             continue
         try:
             url = story_image_url(e)
@@ -1358,6 +1416,11 @@ def run_stories(events, today, now):
             failures += 1
             print(f"• ERROR story image {e['name']}: {type(ex).__name__}: {ex}")
             continue
+        for p in stale:
+            p["image_url"] = url
+        if stale:
+            reframed += len(stale)
+            print(f"• new flyer: {len(stale)} waiting story entries now show it: {e['name']} ({e['date']})")
         campaign = "story_" + "".join(ch if ch.isalnum() else "_" for ch in (e["name"] or "").lower()).strip("_")
         for utc, s, platform in todo:
             queue["posts"].append({
@@ -1391,9 +1454,9 @@ def run_stories(events, today, now):
     if capped:
         days = sorted({p.get("scheduled_for_utc", "")[:10] for p in capped})
         print(f"• story cap {STORY_CAP}/day/platform: dropped {len(capped)} entries on {', '.join(days)}")
-    if added or withdrawn or dupes or capped or aged:
+    if added or withdrawn or dupes or capped or aged or reframed:
         qu.save_queue(queue)
-    print(f"stories: {added} added, {withdrawn} withdrawn, {len(dupes)} duplicates removed, {len(capped)} over cap")
+    print(f"stories: {added} added, {reframed} moved to a new flyer, {withdrawn} withdrawn, {len(dupes)} duplicates removed, {len(capped)} over cap")
     return failures
 
 
@@ -1491,6 +1554,55 @@ def selftest():
     assert sorted(p["id"] for p in gone) == [2, 3, 4, 7], [p["id"] for p in gone]
     assert sorted(p["id"] for p in kept) == [1, 5, 6, 8], "posted entries, live events, hand-scheduled posts untouched; no-flyer keeps its feed post"
     print("Withdraw-dead rules OK\n")
+
+    # --- a replaced flyer gets a new story frame, and waiting stories follow it ---
+    fev = {"id": "77", "name": "F", "flyer_assets": ["111", "222"]}
+    base = STORY_URL_BASE
+    assert story_frame_name(fev) == "77_111.jpg"
+    assert story_frame_name(dict(fev, flyer_assets=["222", "111"])) == "77_222.jpg", "the first flyer on the board is the one stories show"
+    assert story_frame_name({"id": "77"}) == "77.jpg" and story_frame_name(dict(fev, flyer_assets=[])) == "77.jpg"
+    assert _is_event_frame(base + "77.jpg", "77") and _is_event_frame(base + "77_999.jpg", "77")
+    assert not _is_event_frame(base + "77_999.jpg", "7"), "another event's id is not a prefix match"
+    assert not _is_event_frame(base + "77_en.jpg", "77"), "a hand-made frame is not ours"
+    assert not _is_event_frame("https://example.com/77.jpg", "77")
+
+    def st(i, url, **kw):
+        return dict({"id": i, "status": "pending", "format": "story", "platform": "instagram",
+                     "monday_event_id": "77", "scheduled_for_utc": "2026-12-31T19:00:00+00:00",
+                     "image_url": url}, **kw)
+
+    t0 = dt.datetime(2026, 12, 29, 20, 0, tzinfo=dt.timezone.utc)
+    sq = [
+        st("a", base + "77.jpg"),                                    # the old name
+        st("b", base + "77_999.jpg", slot="morning"),                # the flyer before this one
+        st("c", base + "77_111.jpg"),                                # already on the current flyer
+        st("d", base + "77_999.jpg", pinned=True),                   # hand-pinned
+        st("e", base + "77_en.jpg"),                                 # a hand-made frame
+        st("f", "https://example.com/own.jpg"),                      # someone's own picture
+        st("g", base + "77_999.jpg", status="posted"),               # history
+        st("h", base + "77_999.jpg", monday_event_id="78"),          # another event
+        st("i", base + "77_999.jpg", scheduled_for_utc="2026-12-29T20:05:00+00:00"),  # goes out in 5 minutes
+        dict(st("j", base + "77_999.jpg"), format=None),             # a feed post
+    ]
+    got = [p["id"] for p in stale_story_entries(sq, fev, t0)]
+    assert got == ["a", "b"], got
+
+    import tempfile
+    g = globals()
+    saved = (g["STORY_MEDIA"], g["make_story_image"], g["download_flyer_files"])
+    built = []
+    with tempfile.TemporaryDirectory() as tmp:
+        g["STORY_MEDIA"] = Path(tmp)
+        g["download_flyer_files"] = lambda e, cap=12: ["flyer-%s" % e["flyer_assets"][0]]
+        g["make_story_image"] = lambda src, out: (built.append(src), out.write_bytes(b"x"))
+        try:
+            u1, u1b = story_image_url(fev), story_image_url(fev)
+            u2 = story_image_url(dict(fev, flyer_assets=["222"]))
+        finally:
+            g["STORY_MEDIA"], g["make_story_image"], g["download_flyer_files"] = saved
+    assert u1 == u1b == base + "77_111.jpg" and u2 == base + "77_222.jpg", (u1, u1b, u2)
+    assert built == ["flyer-111", "flyer-222"], "made once per flyer, and again when the flyer changes: %r" % built
+    print("Story frame follows the flyer OK\n")
 
     # --- caption roles -> posting slots ---
     caps = [{"role": "general", "caption": "g1"}, {"role": "general", "caption": "g2"},
