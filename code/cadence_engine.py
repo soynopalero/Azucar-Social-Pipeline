@@ -1441,7 +1441,8 @@ def run_stories(events, today, now):
                 "tier": resolve_tier(e["cadence"]),
             })
             added += 1
-        print(f"• {len(todo)} story entries: {e['name']} ({e['date']})")
+        if todo:
+            print(f"• {len(todo)} story entries: {e['name']} ({e['date']})")
     # Same story queued twice (two runs from one commit, or a duplicate Monday
     # item) collapses to one; then the story tray gets its own daily cap,
     # nearest event first, so a busy week cannot put ten stories up in one
