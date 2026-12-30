@@ -975,7 +975,7 @@
       "event_date": "2027-01-09",
       "slot": "morning",
       "tier": "marquee",
-      "release_at_utc": "2026-12-31T23:23:00+00:00"
+      "release_at_utc": "2026-12-31T21:38:00+00:00"
     },
     {
       "id": "20261231_190000_7b741e",
@@ -993,7 +993,7 @@
       "event_date": "2027-01-09",
       "slot": "morning",
       "tier": "marquee",
-      "release_at_utc": "2026-12-31T23:23:00+00:00"
+      "release_at_utc": "2026-12-31T21:38:00+00:00"
     },
     {
       "id": "20261216_030000_3e97fb",
@@ -1962,7 +1962,7 @@
       "event_date": "2027-01-03",
       "slot": "morning",
       "tier": "marquee",
-      "release_at_utc": "2026-12-30T21:48:00+00:00"
+      "release_at_utc": "2026-12-30T23:33:00+00:00"
     },
     {
       "id": "20261230_190000_efa97f",
@@ -1980,7 +1980,7 @@
       "event_date": "2027-01-03",
       "slot": "morning",
       "tier": "marquee",
-      "release_at_utc": "2026-12-30T21:48:00+00:00"
+      "release_at_utc": "2026-12-30T23:33:00+00:00"
     },
     {
       "id": "20270101_190000_0265e4",
@@ -3907,7 +3907,7 @@
       "event_date": "2027-01-10",
       "slot": "morning",
       "tier": "marquee",
-      "release_at_utc": "2026-12-30T19:10:00+00:00"
+      "release_at_utc": "2026-12-30T20:02:00+00:00"
     },
     {
       "id": "20261230_190000_fdbc84",
@@ -3925,7 +3925,7 @@
       "event_date": "2027-01-10",
       "slot": "morning",
       "tier": "marquee",
-      "release_at_utc": "2026-12-30T19:10:00+00:00"
+      "release_at_utc": "2026-12-30T20:02:00+00:00"
     },
     {
       "id": "20270101_190000_58a7d6",
@@ -6615,15 +6615,16 @@
       "scheduled_for_utc": "2026-12-30T01:11:00+00:00",
       "image_url": "https://soynopalero.github.io/Azucar-Social-Pipeline/media/cadence/13876235113_0.jpg?v=1230",
       "caption": "The disco ball is already spinning and 2027 hasn't even dropped yet ✨🪩\n\nThis is the big one. DJ Nopalito and DJ Ricochet trading the decks all night, drinks specials flowing non-stop, and a drag show stacked with Cynthia Marche, Rohla Blunt, and Slayonce serving looks that'll make your jaw drop before the countdown even starts. Beer pong raging on the side, la pista packed shoulder to shoulder, glitter in the air and energy you can't bottle.\n\nThis is how Pasco says goodbye to 2026 — loud, glamorous, and completely unforgettable. Don't be the one still deciding where to go at 8:55.\n\n📅 Thursday, December 31st, 2026 | 9 PM\n📍 Azucar at Out & About — 327 W Lewis St, Pasco WA\n💵 $5 Entry\n🔞 21+\n\n#AzucarPasco #OutAndAbout #NewYearsBash #DragShow #DJRicochet #DJNopalito #LatinxNightlife #PascoWA #NYE2026",
-      "status": "pending",
+      "status": "posted",
       "created_at": "2026-12-30T01:11:50.157+00:00",
-      "posted_at": null,
-      "result": null,
+      "posted_at": "2026-12-30T01:13:45.571987+00:00",
+      "result": "Instagram media id: 18032990729866244",
       "campaign": "rush_new_years_bash",
       "monday_event_id": "13876235113",
       "event_date": "2026-12-31",
       "tier": "marquee",
-      "pinned": true
+      "pinned": true,
+      "permalink": "https://www.instagram.com/p/DhjcjYajyRN/"
     },
     {
       "id": "20261230_011100_a15443",
@@ -6631,15 +6632,16 @@
       "scheduled_for_utc": "2026-12-30T01:11:00+00:00",
       "image_url": "https://soynopalero.github.io/Azucar-Social-Pipeline/media/cadence/13876235113_0.jpg?v=1230",
       "caption": "The disco ball is already spinning and 2027 hasn't even dropped yet ✨🪩\n\nThis is the big one. DJ Nopalito and DJ Ricochet trading the decks all night, drinks specials flowing non-stop, and a drag show stacked with Cynthia Marche, Rohla Blunt, and Slayonce serving looks that'll make your jaw drop before the countdown even starts. Beer pong raging on the side, la pista packed shoulder to shoulder, glitter in the air and energy you can't bottle.\n\nThis is how Pasco says goodbye to 2026 — loud, glamorous, and completely unforgettable. Don't be the one still deciding where to go at 8:55.\n\n📅 Thursday, December 31st, 2026 | 9 PM\n📍 Azucar at Out & About — 327 W Lewis St, Pasco WA\n💵 $5 Entry\n🔞 21+\n\n#AzucarPasco #OutAndAbout #NewYearsBash #DragShow #DJRicochet #DJNopalito #LatinxNightlife #PascoWA #NYE2026",
-      "status": "pending",
+      "status": "posted",
       "created_at": "2026-12-30T01:11:50.157+00:00",
-      "posted_at": null,
-      "result": null,
+      "posted_at": "2026-12-30T01:13:49.071182+00:00",
+      "result": "Facebook post id: 1815048213956635",
       "campaign": "rush_new_years_bash",
       "monday_event_id": "13876235113",
       "event_date": "2026-12-31",
       "tier": "marquee",
-      "pinned": true
+      "pinned": true,
+      "permalink": "https://www.facebook.com/201644454280/posts/1815048230623300"
     },
     {
       "id": "20261230_011100_1d64d2",
@@ -6648,15 +6650,16 @@
       "scheduled_for_utc": "2026-12-30T01:11:00+00:00",
       "image_url": "https://soynopalero.github.io/Azucar-Social-Pipeline/media/stories/13876235113_en.jpg",
       "caption": "",
-      "status": "pending",
+      "status": "posted",
       "created_at": "2026-12-30T01:11:50.157+00:00",
-      "posted_at": null,
-      "result": null,
+      "posted_at": "2026-12-30T01:13:36.661192+00:00",
+      "result": "Instagram story id: 18148291813717819",
       "campaign": "rush_new_years_bash",
       "monday_event_id": "13876235113",
       "event_date": "2026-12-31",
       "tier": "marquee",
-      "pinned": true
+      "pinned": true,
+      "permalink": "https://www.instagram.com/stories/cluboutandabout/4063216802888009068"
     },
     {
       "id": "20261230_011100_a85189",
@@ -6665,10 +6668,10 @@
       "scheduled_for_utc": "2026-12-30T01:11:00+00:00",
       "image_url": "https://soynopalero.github.io/Azucar-Social-Pipeline/media/stories/13876235113_en.jpg",
       "caption": "",
-      "status": "pending",
+      "status": "posted",
       "created_at": "2026-12-30T01:11:50.157+00:00",
-      "posted_at": null,
-      "result": null,
+      "posted_at": "2026-12-30T01:13:53.529742+00:00",
+      "result": "Facebook story id: 2724010424703994",
       "campaign": "rush_new_years_bash",
       "monday_event_id": "13876235113",
       "event_date": "2026-12-31",
