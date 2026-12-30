@@ -1739,16 +1739,17 @@
       "scheduled_for_utc": "2026-12-30T03:00:00+00:00",
       "image_url": "https://soynopalero.github.io/Azucar-Social-Pipeline/media/cadence/13825179856_0.jpg",
       "caption": "This one's for everybody — bring your friends, your situationship, your plus-one who's never set foot in Azucar. 💕 No pressure, no dress code, just a table full of charms and clips waiting for your hands. Jayme's hosting, the Lounge is wide open, and the whole point is making something together. Every ticket sold feeds right back into upcoming sapphic events, so showing up this Sunday is showing up for community. Come as you are, leave with a carabiner that's unmistakably yours. 🧷🌈\n\n📅 Sunday, January 3rd — 7PM–10PM\n📍 Azucar at Out & About — 327 W Lewis St, Pasco WA\n💵 $5 Solo / 2-for-1 Online ($2.50 each)\n🔞 21+\n#AzucarPasco #OutAndAbout #CommunityNight #BuildYourOwnCarabiner #PascoWA #LatinxCommunity #SapphicEvents",
-      "status": "pending",
+      "status": "posted",
       "created_at": "2026-12-19T02:35:04.367876+00:00",
-      "posted_at": null,
-      "result": null,
+      "posted_at": "2026-12-30T04:21:05.492428+00:00",
+      "result": "Instagram media id: 17960038821038110",
       "campaign": "cadence_build_your_own_carabiner_night",
       "monday_event_id": "13825179856",
       "event_date": "2027-01-03",
       "slot": "evening",
       "tier": "marquee",
-      "release_at_utc": "2026-12-30T04:18:00+00:00"
+      "release_at_utc": "2026-12-30T04:18:00+00:00",
+      "permalink": "https://www.instagram.com/p/Dhjx_eNDwZ0/"
     },
     {
       "id": "20261230_030000_f4d2e7",
@@ -1756,16 +1757,17 @@
       "scheduled_for_utc": "2026-12-30T03:00:00+00:00",
       "image_url": "https://soynopalero.github.io/Azucar-Social-Pipeline/media/cadence/13825179856_0.jpg",
       "caption": "This one's for everybody — bring your friends, your situationship, your plus-one who's never set foot in Azucar. 💕 No pressure, no dress code, just a table full of charms and clips waiting for your hands. Jayme's hosting, the Lounge is wide open, and the whole point is making something together. Every ticket sold feeds right back into upcoming sapphic events, so showing up this Sunday is showing up for community. Come as you are, leave with a carabiner that's unmistakably yours. 🧷🌈\n\n📅 Sunday, January 3rd — 7PM–10PM\n📍 Azucar at Out & About — 327 W Lewis St, Pasco WA\n💵 $5 Solo / 2-for-1 Online ($2.50 each)\n🔞 21+\n#AzucarPasco #OutAndAbout #CommunityNight #BuildYourOwnCarabiner #PascoWA #LatinxCommunity #SapphicEvents",
-      "status": "pending",
+      "status": "posted",
       "created_at": "2026-12-19T02:35:04.367876+00:00",
-      "posted_at": null,
-      "result": null,
+      "posted_at": "2026-12-30T04:20:56.672799+00:00",
+      "result": "Facebook post id: 1815189450609178",
       "campaign": "cadence_build_your_own_carabiner_night",
       "monday_event_id": "13825179856",
       "event_date": "2027-01-03",
       "slot": "evening",
       "tier": "marquee",
-      "release_at_utc": "2026-12-30T04:18:00+00:00"
+      "release_at_utc": "2026-12-30T04:18:00+00:00",
+      "permalink": "https://www.facebook.com/201644454280/posts/1815189470609176"
     },
     {
       "id": "20261231_190000_90229d",
