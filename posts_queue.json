@@ -1776,16 +1776,17 @@
       "scheduled_for_utc": "2026-12-31T19:00:00+00:00",
       "image_url": "https://soynopalero.github.io/Azucar-Social-Pipeline/media/cadence/13825179856_0.jpg",
       "caption": "Mark it down: Sunday, January 3rd, Jayme's hosting Build Your Own Carabiner Night in the Lounge, 7–10PM. Kits are included, charms are provided, all you bring is your creativity (and maybe a friend). Tickets are $5 solo, but grab them online for 2-for-1 — bring someone and split the deal. Proceeds go toward upcoming sapphic events at Azucar, so your $5 does double duty. Easy night, easy price, zero reasons to skip it. 🔑\n\n📅 Sunday, January 3rd — 7PM–10PM\n📍 Azucar at Out & About — 327 W Lewis St, Pasco WA\n💵 $5 Solo / 2-for-1 Online ($2.50 each)\n🔞 21+\n#AzucarPasco #OutAndAbout #CarabinerNight #PascoWA #TriCitiesWA #AzucarEvents #LatinxNightlife",
-      "status": "pending",
+      "status": "posted",
       "created_at": "2026-12-19T02:35:04.367876+00:00",
-      "posted_at": null,
-      "result": null,
+      "posted_at": "2026-12-31T20:35:59.417351+00:00",
+      "result": "Instagram media id: 17880470499593405",
       "campaign": "cadence_build_your_own_carabiner_night",
       "monday_event_id": "13825179856",
       "event_date": "2027-01-03",
       "slot": "morning",
       "tier": "marquee",
-      "release_at_utc": "2026-12-31T20:35:00+00:00"
+      "release_at_utc": "2026-12-31T20:35:00+00:00",
+      "permalink": "https://www.instagram.com/p/DhoGW4YDdsA/"
     },
     {
       "id": "20261231_190000_81747a",
@@ -1793,16 +1794,17 @@
       "scheduled_for_utc": "2026-12-31T19:00:00+00:00",
       "image_url": "https://soynopalero.github.io/Azucar-Social-Pipeline/media/cadence/13825179856_0.jpg",
       "caption": "Mark it down: Sunday, January 3rd, Jayme's hosting Build Your Own Carabiner Night in the Lounge, 7–10PM. Kits are included, charms are provided, all you bring is your creativity (and maybe a friend). Tickets are $5 solo, but grab them online for 2-for-1 — bring someone and split the deal. Proceeds go toward upcoming sapphic events at Azucar, so your $5 does double duty. Easy night, easy price, zero reasons to skip it. 🔑\n\n📅 Sunday, January 3rd — 7PM–10PM\n📍 Azucar at Out & About — 327 W Lewis St, Pasco WA\n💵 $5 Solo / 2-for-1 Online ($2.50 each)\n🔞 21+\n#AzucarPasco #OutAndAbout #CarabinerNight #PascoWA #TriCitiesWA #AzucarEvents #LatinxNightlife",
-      "status": "pending",
+      "status": "posted",
       "created_at": "2026-12-19T02:35:04.367876+00:00",
-      "posted_at": null,
-      "result": null,
+      "posted_at": "2026-12-31T20:35:51.457954+00:00",
+      "result": "Facebook post id: 1817302927064497",
       "campaign": "cadence_build_your_own_carabiner_night",
       "monday_event_id": "13825179856",
       "event_date": "2027-01-03",
       "slot": "morning",
       "tier": "marquee",
-      "release_at_utc": "2026-12-31T20:35:00+00:00"
+      "release_at_utc": "2026-12-31T20:35:00+00:00",
+      "permalink": "https://www.facebook.com/201644454280/posts/1817302947064495"
     },
     {
       "id": "20270104_030000_e090d4",
