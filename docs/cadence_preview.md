@@ -1,6 +1,6 @@
 # Social cadence - dry-run preview
 
-Generated 2026-12-31 09:58 PST - **nothing posted, queue untouched**
+Generated 2026-12-31 13:40 PST - **nothing posted, queue untouched**
 
 Eligible events: **17** - Skipped: **151**
 
@@ -19,11 +19,10 @@ Eligible events: **17** - Skipped: **151**
 | Sat Jan 2, 7:00 PM | evening |
 
 ## Build your own Carabiner Night - 2027-01-03  (Marquee)
-2 posts x 2 platforms = **4** queue entries
+1 posts x 2 platforms = **2** queue entries
 
 | When (Pacific) | Slot |
 |---|---|
-| Thu Dec 31, 11:00 AM | morning |
 | Sun Jan 3, 7:00 PM | evening |
 
 ## Drag Queen Kareoke - 2027-01-06  (Marquee)
@@ -45,21 +44,19 @@ Eligible events: **17** - Skipped: **151**
 | Thu Jan 7, 7:00 PM | evening |
 
 ## Rupaul Season 19 Viewing Party - 2027-01-08  (Marquee)
-4 posts x 2 platforms = **8** queue entries
+3 posts x 2 platforms = **6** queue entries
 
 | When (Pacific) | Slot |
 |---|---|
-| Thu Dec 31, 11:00 AM | morning |
 | Sun Jan 3, 7:00 PM | evening |
 | Tue Jan 5, 11:00 AM | morning |
 | Fri Jan 8, 7:00 PM | evening |
 
 ## Queer Mix & Mingle - 2027-01-08  (Marquee)
-4 posts x 2 platforms = **8** queue entries
+3 posts x 2 platforms = **6** queue entries
 
 | When (Pacific) | Slot |
 |---|---|
-| Thu Dec 31, 11:00 AM | morning |
 | Sun Jan 3, 7:00 PM | evening |
 | Tue Jan 5, 11:00 AM | morning |
 | Fri Jan 8, 7:00 PM | evening |
@@ -335,4 +332,4 @@ Eligible events: **17** - Skipped: **151**
 - **Y2K Drag Show** - date in the past, phase = Cancelled
 - **🌿 JOTERÍA: La Plant House Edition 🌿** - date in the past
 
-**Total queue entries that would be created: 146**
+**Total queue entries that would be created: 140**
