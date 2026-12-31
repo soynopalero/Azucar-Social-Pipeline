@@ -1,8 +1,8 @@
 # Social cadence - dry-run preview
 
-Generated 2026-12-30 13:45 PST - **nothing posted, queue untouched**
+Generated 2026-12-31 09:58 PST - **nothing posted, queue untouched**
 
-Eligible events: **16** - Skipped: **151**
+Eligible events: **17** - Skipped: **151**
 
 ## New Years Bash - 2026-12-31  (Marquee)
 1 posts x 2 platforms = **2** queue entries
@@ -152,6 +152,19 @@ Eligible events: **16** - Skipped: **151**
 | Tue Jan 19, 7:00 PM | evening |
 | Thu Jan 21, 11:00 AM | morning |
 | Sun Jan 24, 7:00 PM | evening |
+
+## Show Girls; A drag Show - 2027-01-29  (Marquee)
+7 posts x 2 platforms = **14** queue entries
+
+| When (Pacific) | Slot |
+|---|---|
+| Tue Jan 5, 7:00 PM | evening |
+| Tue Jan 12, 11:00 AM | morning |
+| Sun Jan 17, 7:00 PM | evening |
+| Thu Jan 21, 11:00 AM | morning |
+| Sun Jan 24, 7:00 PM | evening |
+| Tue Jan 26, 11:00 AM | morning |
+| Fri Jan 29, 7:00 PM | evening |
 
 ## Magic Hunks - 2027-02-19  (Marquee)
 7 posts x 2 platforms = **14** queue entries
@@ -322,4 +335,4 @@ Eligible events: **16** - Skipped: **151**
 - **Y2K Drag Show** - date in the past, phase = Cancelled
 - **🌿 JOTERÍA: La Plant House Edition 🌿** - date in the past
 
-**Total queue entries that would be created: 132**
+**Total queue entries that would be created: 146**
