@@ -644,16 +644,17 @@
       "scheduled_for_utc": "2027-01-01T19:00:00+00:00",
       "image_url": "https://soynopalero.github.io/Azucar-Social-Pipeline/media/cadence/13722561425_0.jpg",
       "caption": "📋 Everything you need to know before court's in session. The Hour of Slay and Judgment Drag Show hits Azucar THIS Saturday, hosted by The Honorable Judge Dominic Trix celebrating his criminal justice degree in the most iconic way possible. On trial: Beah Hazard, Mickey Van Hickey, Cherry Pop, Sr Night Haven Rexia, Phish Taco, and Puddlezz — full character performances, courtroom drama, Judge Judy-level verdicts. Doors open at 8PM, show starts 9PM sharp, so don't roll in fashionably late and miss opening arguments. Tickets are $10 online (grab 'em now, save that cash) or $15 at the door. This is 18+ only. Mark it, set the alarm, tell your people — court is officially in session. ⚖️🔥\n\n📅 Saturday, January 9th — Doors 8PM, Show 9PM\n📍 Azucar at Out & About — 327 W Lewis St, Pasco WA\n💵 $10 online / $15 at door\n🔞 18+\n#AzucarPasco #OutAndAbout #HourOfSlay #DragShowPasco #TriCitiesWA #PascoWA #GetYourTickets #JudgeDominicTrix",
-      "status": "pending",
+      "status": "posted",
       "created_at": "2026-12-05T06:48:04.352431+00:00",
-      "posted_at": null,
-      "result": null,
+      "posted_at": "2027-01-01T19:16:06.534171+00:00",
+      "result": "Instagram media id: 18161772262525811",
       "campaign": "cadence_the_hour_of_slay_and_judgment_drag_show",
       "monday_event_id": "13722561425",
       "event_date": "2027-01-09",
       "slot": "morning",
       "tier": "marquee",
-      "release_at_utc": "2027-01-01T19:13:00+00:00"
+      "release_at_utc": "2027-01-01T19:13:00+00:00",
+      "permalink": "https://www.instagram.com/p/DhqiADIjY5g/"
     },
     {
       "id": "20270101_190000_5763fa",
@@ -661,16 +662,17 @@
       "scheduled_for_utc": "2027-01-01T19:00:00+00:00",
       "image_url": "https://soynopalero.github.io/Azucar-Social-Pipeline/media/cadence/13722561425_0.jpg",
       "caption": "📋 Everything you need to know before court's in session. The Hour of Slay and Judgment Drag Show hits Azucar THIS Saturday, hosted by The Honorable Judge Dominic Trix celebrating his criminal justice degree in the most iconic way possible. On trial: Beah Hazard, Mickey Van Hickey, Cherry Pop, Sr Night Haven Rexia, Phish Taco, and Puddlezz — full character performances, courtroom drama, Judge Judy-level verdicts. Doors open at 8PM, show starts 9PM sharp, so don't roll in fashionably late and miss opening arguments. Tickets are $10 online (grab 'em now, save that cash) or $15 at the door. This is 18+ only. Mark it, set the alarm, tell your people — court is officially in session. ⚖️🔥\n\n📅 Saturday, January 9th — Doors 8PM, Show 9PM\n📍 Azucar at Out & About — 327 W Lewis St, Pasco WA\n💵 $10 online / $15 at door\n🔞 18+\n#AzucarPasco #OutAndAbout #HourOfSlay #DragShowPasco #TriCitiesWA #PascoWA #GetYourTickets #JudgeDominicTrix",
-      "status": "pending",
+      "status": "posted",
       "created_at": "2026-12-05T06:48:04.352431+00:00",
-      "posted_at": null,
-      "result": null,
+      "posted_at": "2027-01-01T19:15:53.729453+00:00",
+      "result": "Facebook post id: 1818500743611382",
       "campaign": "cadence_the_hour_of_slay_and_judgment_drag_show",
       "monday_event_id": "13722561425",
       "event_date": "2027-01-09",
       "slot": "morning",
       "tier": "marquee",
-      "release_at_utc": "2027-01-01T19:13:00+00:00"
+      "release_at_utc": "2027-01-01T19:13:00+00:00",
+      "permalink": "https://www.facebook.com/201644454280/posts/1818500756944714"
     },
     {
       "id": "20270105_030000_5afdd1",
