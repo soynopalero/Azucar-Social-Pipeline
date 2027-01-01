@@ -1,15 +1,8 @@
 # Social cadence - dry-run preview
 
-Generated 2026-12-31 13:40 PST - **nothing posted, queue untouched**
+Generated 2027-01-01 13:55 PST - **nothing posted, queue untouched**
 
-Eligible events: **17** - Skipped: **151**
-
-## New Years Bash - 2026-12-31  (Marquee)
-1 posts x 2 platforms = **2** queue entries
-
-| When (Pacific) | Slot |
-|---|---|
-| Thu Dec 31, 7:00 PM | evening |
+Eligible events: **16** - Skipped: **152**
 
 ## Wheel of Drag - 2027-01-02  (Marquee)
 1 posts x 2 platforms = **2** queue entries
@@ -62,11 +55,10 @@ Eligible events: **17** - Skipped: **151**
 | Fri Jan 8, 7:00 PM | evening |
 
 ## The hour of Slay and Judgment drag show - 2027-01-09  (Marquee)
-4 posts x 2 platforms = **8** queue entries
+3 posts x 2 platforms = **6** queue entries
 
 | When (Pacific) | Slot |
 |---|---|
-| Fri Jan 1, 11:00 AM | morning |
 | Mon Jan 4, 7:00 PM | evening |
 | Wed Jan 6, 11:00 AM | morning |
 | Sat Jan 9, 7:00 PM | evening |
@@ -138,11 +130,10 @@ Eligible events: **17** - Skipped: **151**
 | Fri Jan 22, 7:00 PM | evening |
 
 ## Puddlezz Playland The Freak Show Drag Show - 2027-01-24  (Marquee)
-7 posts x 2 platforms = **14** queue entries
+6 posts x 2 platforms = **12** queue entries
 
 | When (Pacific) | Slot |
 |---|---|
-| Thu Dec 31, 7:00 PM | evening |
 | Thu Jan 7, 11:00 AM | morning |
 | Tue Jan 12, 7:00 PM | evening |
 | Sat Jan 16, 11:00 AM | morning |
@@ -269,6 +260,7 @@ Eligible events: **17** - Skipped: **151**
 - **Mosh Night** - date in the past
 - **My Little Drag Show** - date in the past
 - **Naughty Drag Bingo** - date in the past, phase = Cancelled
+- **New Years Bash** - date in the past
 - **Next Gen Brunch** - date in the past, phase = Completed, no cadence set, no flyer, no price, no description, no age set
 - **Night Of Kings** - date in the past
 - **Night of Kings** - date in the past
@@ -332,4 +324,4 @@ Eligible events: **17** - Skipped: **151**
 - **Y2K Drag Show** - date in the past, phase = Cancelled
 - **🌿 JOTERÍA: La Plant House Edition 🌿** - date in the past
 
-**Total queue entries that would be created: 140**
+**Total queue entries that would be created: 134**

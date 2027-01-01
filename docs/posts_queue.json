@@ -7462,6 +7462,40 @@
       "slot": "morning",
       "tier": "marquee",
       "release_at_utc": "2027-01-29T19:54:00+00:00"
+    },
+    {
+      "id": "20270131_190000_a389e2",
+      "platform": "instagram",
+      "format": "story",
+      "scheduled_for_utc": "2027-01-31T19:00:00+00:00",
+      "image_url": "https://soynopalero.github.io/Azucar-Social-Pipeline/media/stories/13573473287_3394445381.jpg",
+      "caption": "",
+      "status": "pending",
+      "created_at": "2027-01-01T21:55:06.781086+00:00",
+      "posted_at": null,
+      "result": null,
+      "campaign": "story_magic_hunks",
+      "monday_event_id": "13573473287",
+      "event_date": "2027-02-19",
+      "slot": "morning",
+      "tier": "marquee"
+    },
+    {
+      "id": "20270131_190000_9be294",
+      "platform": "facebook",
+      "format": "story",
+      "scheduled_for_utc": "2027-01-31T19:00:00+00:00",
+      "image_url": "https://soynopalero.github.io/Azucar-Social-Pipeline/media/stories/13573473287_3394445381.jpg",
+      "caption": "",
+      "status": "pending",
+      "created_at": "2027-01-01T21:55:06.781086+00:00",
+      "posted_at": null,
+      "result": null,
+      "campaign": "story_magic_hunks",
+      "monday_event_id": "13573473287",
+      "event_date": "2027-02-19",
+      "slot": "morning",
+      "tier": "marquee"
     }
   ]
 }
