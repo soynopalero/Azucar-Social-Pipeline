@@ -4632,16 +4632,17 @@
       "scheduled_for_utc": "2027-01-02T03:00:00+00:00",
       "image_url": "https://soynopalero.github.io/Azucar-Social-Pipeline/media/cadence/13835684882_0.jpg",
       "caption": "📣 Mark it down: Drag Queen Karaoke hits Azucar this Wednesday, hosted by Beah Hazard. Free entry, doors swing at 7PM, and the whole night's a mix of live drag performances and your friends grabbing the mic for karaoke in between. Bring cash for tips, bring your go-to song, bring your thirst — the bar's open and the night's long. No cover charge means no reason to sit this one out. 🎤🔥\n\n📅 Wednesday, January 6th — Starting at 7PM\n📍 Azucar at Out & About — 327 W Lewis St, Pasco WA\n💵 Free Entry\n🔞 21+\n#AzucarPasco #OutAndAbout #DragQueenKaraoke #BeahHazard #FreeEntry #PascoWA #TriCitiesWA #LatinxCommunity",
-      "status": "pending",
+      "status": "posted",
       "created_at": "2026-12-19T07:20:25.698601+00:00",
-      "posted_at": null,
-      "result": null,
+      "posted_at": "2027-01-02T04:50:57.336506+00:00",
+      "result": "Instagram media id: 18108002396390231",
       "campaign": "cadence_drag_queen_kareoke",
       "monday_event_id": "13835684882",
       "event_date": "2027-01-06",
       "slot": "evening",
       "tier": "marquee",
-      "release_at_utc": "2027-01-02T04:49:00+00:00"
+      "release_at_utc": "2027-01-02T04:49:00+00:00",
+      "permalink": "https://www.instagram.com/p/DhrjywRj1JA/"
     },
     {
       "id": "20270102_030000_fbf6ce",
@@ -4649,16 +4650,17 @@
       "scheduled_for_utc": "2027-01-02T03:00:00+00:00",
       "image_url": "https://soynopalero.github.io/Azucar-Social-Pipeline/media/cadence/13835684882_0.jpg",
       "caption": "📣 Mark it down: Drag Queen Karaoke hits Azucar this Wednesday, hosted by Beah Hazard. Free entry, doors swing at 7PM, and the whole night's a mix of live drag performances and your friends grabbing the mic for karaoke in between. Bring cash for tips, bring your go-to song, bring your thirst — the bar's open and the night's long. No cover charge means no reason to sit this one out. 🎤🔥\n\n📅 Wednesday, January 6th — Starting at 7PM\n📍 Azucar at Out & About — 327 W Lewis St, Pasco WA\n💵 Free Entry\n🔞 21+\n#AzucarPasco #OutAndAbout #DragQueenKaraoke #BeahHazard #FreeEntry #PascoWA #TriCitiesWA #LatinxCommunity",
-      "status": "pending",
+      "status": "posted",
       "created_at": "2026-12-19T07:20:25.698601+00:00",
-      "posted_at": null,
-      "result": null,
+      "posted_at": "2027-01-02T04:51:01.685461+00:00",
+      "result": "Facebook post id: 1818883003573156",
       "campaign": "cadence_drag_queen_kareoke",
       "monday_event_id": "13835684882",
       "event_date": "2027-01-06",
       "slot": "evening",
       "tier": "marquee",
-      "release_at_utc": "2027-01-02T04:49:00+00:00"
+      "release_at_utc": "2027-01-02T04:49:00+00:00",
+      "permalink": "https://www.facebook.com/201644454280/posts/1818883093573147"
     },
     {
       "id": "20270103_190000_7c29ba",
